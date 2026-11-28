@@ -4389,7 +4389,7 @@
     ]
    },
    "case_id": "SDI-00013",
-   "code_attempts": 2,
+   "code_attempts": 3,
    "coding": {
     "claims": [
      {
@@ -4460,8 +4460,8 @@
    "key": "k39",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": "A Tesla Model Y owner is raising concerns about the company’s Full Self-Driving software after their brand-new SUV suddenly stopped in the middle of an intersection. The driver says the vehicle had a green left-turn…",
-   "source_summary_publisher": "AOL.com",
+   "source_summary": "A Tesla Model Y owner in Quebec is reconsidering their confidence in the company’s Full Self-Driving (FSD) software after watching their vehicle travel straight through an intersection despite having a red light. The owner suspects…",
+   "source_summary_publisher": "Yahoo Autos",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZHlHVDg2Q05wNEdHLVQzVmwwOWJCSk41Y0pmaWc3R2I5ekNrbUVVZ09ndjFiMjM2TWVUR2VCTEZVdDFLaE9aLXlKNVhYZTV6dkxUOUo3WWR3SWlhNXFZbEZqeW9haEJ1ZFpLblkyUk0wUzNYUi1j?oc=5",
@@ -4479,10 +4479,19 @@
      "summary": "A Tesla Model Y owner is raising concerns about the company’s Full Self-Driving software after their brand-new SUV suddenly stopped in the middle of an intersection. The driver says the vehicle had a ...",
      "title": "Tesla Model Y's Full Self-Driving Stops Dead at Green Light, Owner Forced To Accelerate Through Intersection",
      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-ys-full-self-151848502.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTdGV3BUel80R0RrVGV4V3h1YWwzOUdOQmtKTldjLVJqMFRNd1BRWUZxVjdDS0RCVWlDQXByT3VwekYzclV4MERobVBENUw3UVk1cEFXeG5ZNXhnVzRRMVd2WGFYTkpxSlA5cjlHRE02V1Q1WTBqcGpLVl83cDh2NGdFRG9YZF8tRHMzNl94aVdIRkEyRlZxUTBn?oc=5",
+     "published": "2026-11-24T20:28:39Z",
+     "publisher": "Yahoo Autos",
+     "resolved": true,
+     "summary": "A Tesla Model Y owner in Quebec is reconsidering their confidence in the company’s Full Self-Driving (FSD) software after watching their vehicle travel straight through an intersection despite having a red light. The owner suspects…",
+     "title": "Tesla Model Y Owner Watches FSD Run Red Light: \"It Can't Interpret Green Turn Arrows\"",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-y-owner-watches-202839866.html"
     }
    ],
    "status": "published",
-   "updated": "2026-11-22T21:01:58Z"
+   "updated": "2026-11-28T18:16:08Z"
   },
   {
    "added": "2026-11-22T17:13:40Z",
@@ -23431,10 +23440,47 @@
    ],
    "status": "excluded",
    "updated": "2026-11-27T19:29:27Z"
+  },
+  {
+   "added": "2026-11-28T18:15:58Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report is a product-performance claim, not coverage of an identifiable incident.",
+   "headline": "Tesla FSD v15 is a whopping 25 TIMES better at handling SAFETY-CRITICAL situations on the road. And yes, that's 25 TIMES, not 25%! We're talking about those split-second moments when a driver might need to grab the wheel to prevent an accident. Tesla'",
+   "headline_publisher": "X",
+   "key": "k456",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKM0JBNTNvaVc2Z0hVTTVEVHFnMjlxQ21ZcG15U2R6N3R6NDJpNmtGdGV6Z19CbWhwOFJ3cm9nbmo0bU1VTlFRLXBvVDAtVVg1aXpSd0NNOGpfS1E3b1dpeWt4OWRlU1FNNktDQg?oc=5",
+     "published": "2026-11-25T06:30:00Z",
+     "publisher": "X",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla FSD v15 is a whopping 25 TIMES better at handling SAFETY-CRITICAL situations on the road. And yes, that's 25 TIMES, not 25%! We're talking about those split-second moments when a driver might need to grab the wheel to prevent an accident. Tesla'",
+     "url": "https://x.com/MarioNawfal/status/2125477083073683847/video/1"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-11-28T18:16:03Z"
   }
  ],
  "next_id": 80,
- "next_key": 455,
+ "next_key": 457,
  "retired": [
   {
    "case_id": "SDI-00061",
