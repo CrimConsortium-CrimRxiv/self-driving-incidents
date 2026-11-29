@@ -3762,33 +3762,33 @@
     ]
    },
    "case_id": "SDI-00011",
-   "code_attempts": 3,
+   "code_attempts": 4,
    "coding": {
     "claims": [
      {
       "claimant": "police",
-      "paraphrase": "State police reported that investigators determined self-driving mode was active at the time of the collision.",
+      "paraphrase": "Investigators determined the Tesla was activated in self-driving mode when it collided.",
       "quote": "Investigators determined the vehicle was activated in self-driving mode at the time of the collision.",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/",
       "topic": "automation_engaged"
      },
      {
       "claimant": "police",
-      "paraphrase": "Police reported a chemical test result of 0.14% blood alcohol content.",
-      "quote": "a certified chemical test put her blood alcohol content at 0.14%.",
-      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html",
+      "paraphrase": "Police said the driver failed standard field sobriety tests.",
+      "quote": "failed standard field sobriety tests",
+      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/",
       "topic": "driver_behavior"
      },
      {
       "claimant": "police",
-      "paraphrase": "A state police spokesperson said drivers remain responsible for their vehicles when using self-driving technology.",
-      "quote": "Ames emphasized drivers remain responsible for their vehicles, even when using self-driving technology.",
+      "paraphrase": "A state police spokesman said drivers remain responsible for their vehicles when using self-driving technology.",
+      "quote": "drivers remain responsible for their vehicles, even when using self-driving technology.",
       "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/",
       "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-11-24T20:42:21Z",
+    "coded_at": "2026-11-29T18:43:55Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "collision_with": {
@@ -3796,67 +3796,71 @@
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "coverage_stage": {
-      "quote": "The public docket in State of Indiana v. [name], case 84D05-2611-F6-005622",
+      "quote": "The case filed the next morning in Vigo Superior Court 5 is a felony case.",
       "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
      },
      "criminal_case_stage": {
-      "quote": "The public docket in State of Indiana v. [name], case 84D05-2611-F6-005622, opened Nov. 20 with three counts dated Nov. 19",
-      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+      "quote": "she was charged with",
+      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "criminal_charges": {
       "quote": "unlawful operation of a vehicle in a worksite, operating a vehicle with a blood alcohol content of more than 0.08 and operating a vehicle while intoxicated endangering a person.",
       "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "driver_condition_mentioned": {
-      "quote": "a certified chemical test put her blood alcohol content at 0.14%.",
-      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+      "quote": "blood alcohol content of 0.14%",
+      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "driver_seat_occupied": {
       "quote": "The woman behind the wheel",
       "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
      },
      "engagement_claimed_by": {
-      "quote": "According to Indiana State Police, troopers from the Putnamville Post",
+      "quote": "According to Indiana State Police",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "engagement_status": {
       "quote": "Investigators determined the vehicle was activated in self-driving mode at the time of the collision.",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
+     "fatalities": {
+      "quote": "No one was hurt",
+      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+     },
      "incident_date": {
-      "quote": "Thursday, November 19.",
-      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
+      "quote": "on Nov. 19",
+      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "incident_type": {
       "quote": "struck two activated arrow boards",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "injuries": {
-      "quote": "No injuries were reported.",
-      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
+      "quote": "No one was hurt",
+      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
      },
      "location_city": {
-      "quote": "on Interstate 70 in Vigo County.",
+      "quote": "in Vigo County",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "location_state_region": {
-      "quote": "Vigo County, Indiana.",
-      "source_url": "https://www.constructionequipment.com/safety-security/news/55420878/self-driving-car-hits-work-zone-equipment"
+      "quote": "VIGO COUNTY, Ind.",
+      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "police_action": {
-      "quote": "A Brazil woman was arrested on impaired driving and work zone charges Thursday night",
-      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
+      "quote": "Officers arrested",
+      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "responsibility_attributed_to": {
-      "quote": "Ames emphasized drivers remain responsible for their vehicles, even when using self-driving technology.",
+      "quote": "drivers remain responsible for their vehicles, even when using self-driving technology.",
       "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "road_type": {
-      "quote": "on Interstate 70 in Vigo County.",
+      "quote": "on Interstate 70",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "system_named": {
-      "quote": "in self-driving mode at the time of the collision.",
+      "quote": "self-driving mode",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "time_of_day": {
@@ -3864,15 +3868,15 @@
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "vehicle_make": {
-      "quote": "a 2016 Tesla had struck two activated arrow boards",
+      "quote": "a 2016 Tesla",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "vehicle_model_year": {
-      "quote": "a 2016 Tesla had struck two activated arrow boards",
+      "quote": "a 2016 Tesla",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      }
     },
-    "narrative": "Indiana State Police reported that a Tesla struck two arrow boards in an I-70 construction zone in Vigo County on November 19, 2026; investigators determined self-driving mode was active. Police said no injuries were reported and a chemical test showed the driver had a blood alcohol content of 0.14%. The driver was arrested and faced worksite and impaired-driving charges. A state police spokesperson said drivers remain responsible for their vehicles when using self-driving technology.",
+    "narrative": "Indiana State Police said a Tesla operating in self-driving mode struck two activated arrow boards on eastbound I-70 in Vigo County on November 19. Police reported no injuries and said the driver had a blood alcohol content of 0.14%; she was arrested and charged. A state police spokesman said drivers remain responsible for their vehicles when using self-driving technology.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -3889,11 +3893,11 @@
      },
      {
       "basis": "full_text",
-      "url": "https://www.constructionequipment.com/safety-security/news/55420878/self-driving-car-hits-work-zone-equipment"
+      "url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
      },
      {
       "basis": "full_text",
-      "url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+      "url": "https://www.goshennews.com/indiana/news/isp-self-driving-vehicle-hits-construction-equipment-driver-arrested/article_185712a8-547c-54f7-a1be-b8fbe4d025f7.html"
      }
     ],
     "text_basis": "full_text",
@@ -3904,7 +3908,7 @@
      ],
      "coverage_stage": "legal_proceeding",
      "criminal_case_stage": "charged",
-     "criminal_charges": "unlawful operation of a vehicle in a worksite; operating while intoxicated endangering a person; operating with a blood",
+     "criminal_charges": "Unlawful operation of a vehicle in a worksite; operating with a blood alcohol content over 0.08; operating while intoxic",
      "driver_condition_mentioned": [
       "alcohol_or_drugs"
      ],
@@ -3913,6 +3917,7 @@
       "police"
      ],
      "engagement_status": "confirmed_by_official_source",
+     "fatalities": 0,
      "incident_date": "2026-11-19",
      "incident_type": "collision",
      "injuries": 0,
@@ -4119,10 +4124,19 @@
      "summary": "The Tesla may have been steering. In Indiana, that changes nothing. State police say a 2016 Tesla was in self-driving mode when it ran into two lit arrow boards in an Interstate 70 work zone in Vigo C...",
      "title": "Police Say an Indiana Woman Tested at 0.14 After Her ‘Self-Driving’ Tesla Hit I-70 Work-Zone Arrow Boards — Now She Faces a Felony",
      "url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVV1OUVPVGgyMWpjOTZQeTJvaHVlZTR0NE03cWt5bGtqWE55SWhxSDJLZjZNcnBEOWEyc1VNd25nQ1ZRYzJMRWFRWjBuY3dzNllxWi1xX1ZwcTN0enpzeWMyZDNvOVhraWxiVGllTGF1LXZTNTQ2MUNnVVVmVXRyMHpxcWFaT3VMZTJ3Y2hucEtwenJLUHo1ZmhnR1dDNVZjV21xY2ZLTGhpN2xPaFFRd0tVWk5wQnlCV0lnVnZjVTVhRlFPTGo3eXVObmktaTN3NlNZaFZHb1VWNHRxVUFIaG1TZTVtR195ZHhxRTQ0QQ?oc=5",
+     "published": "2026-11-24T16:32:06Z",
+     "publisher": "Goshen News",
+     "resolved": true,
+     "summary": "A Brazil woman faces charges including operating while intoxicated after her Tesla vehicle in self-driving mode struck highway construction equipment Thursday night on Interstate 70 in Vigo County.",
+     "title": "ISP: Self-driving vehicle hits construction equipment, driver arrested",
+     "url": "https://www.goshennews.com/indiana/news/isp-self-driving-vehicle-hits-construction-equipment-driver-arrested/article_185712a8-547c-54f7-a1be-b8fbe4d025f7.html"
     }
    ],
    "status": "published",
-   "updated": "2026-11-24T20:42:21Z"
+   "updated": "2026-11-29T18:43:55Z"
   },
   {
    "added": "2026-11-22T17:09:35Z",
@@ -23477,10 +23491,47 @@
    ],
    "status": "excluded",
    "updated": "2026-11-28T18:16:03Z"
+  },
+  {
+   "added": "2026-11-29T18:43:29Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report covers a software-testing and legal dispute, not one identifiable incident.",
+   "headline": "Tesla threatens to call police over unauthorized FSD test; outlet refuses to pull footage",
+   "headline_publisher": "The Cool Down",
+   "key": "k457",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla warned a China-based EV news outlet over unauthorized Full Self-Driving tests, demanding footage removal and threatening possible police action in China.",
+   "source_summary_publisher": "The Cool Down",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmphYmtyaFcxSFR5dTU2YWFURWRlRUhsWkFTeE9MTU5haUZzM2pjbXBuUGE1a19NcG1STnhWVnJ1a3ZNbHMzSU1Rc2UtOGJON0lWTmN5YmZGX2h1YkVDU3dtb3p6bjl5c3NzNEtyc19Ma1lQdk9QN2J5VGlYcjMzSTFOZFBhaGFjM0R3?oc=5",
+     "published": "2026-11-28T18:39:00Z",
+     "publisher": "The Cool Down",
+     "resolved": true,
+     "summary": "Tesla warned a China-based EV news outlet over unauthorized Full Self-Driving tests, demanding footage removal and threatening possible police action in China.",
+     "title": "Tesla threatens to call police over unauthorized FSD test; outlet refuses to pull footage",
+     "url": "https://www.thecooldown.com/green-tech/tesla-fsd-unauthorized-testing-china-police/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-11-29T18:43:35Z"
   }
  ],
  "next_id": 80,
- "next_key": 457,
+ "next_key": 458,
  "retired": [
   {
    "case_id": "SDI-00061",
