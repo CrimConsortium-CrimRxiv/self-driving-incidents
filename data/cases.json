@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -123,6 +123,13 @@
      "publisher": "Yahoo Autos",
      "title": "Tesla Model Y Owner Watches FSD Run Red Light: \"It Can't Interpret Green Turn Arrows\"",
      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-y-owner-watches-202839866.html",
+     "published": "2026-11-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AOL.com",
+     "title": "Tesla Model Y Owner Watches FSD Run Red Light: \"It Can't Interpret Green Turn Arrows\"",
+     "url": "https://www.aol.com/articles/tesla-model-y-owner-watches-202839000.html",
      "published": "2026-11-24",
      "read_by_coder": "not_read"
     }
@@ -1612,10 +1619,10 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00079.html",
    "first_reported": "2026-11-25",
-   "last_reported": "2026-11-25",
+   "last_reported": "2026-11-30",
    "sort_date": "2026-11-01",
-   "headline": "My Tesla crash and the limits of self-driving",
-   "headline_publisher": "AOL",
+   "headline": "My Tesla crash and the limits of self-driving cars",
+   "headline_publisher": "Mediafeed on MSN",
    "source_summary": "Earlier this month, I hit a temporary barrier on the New Jersey Turnpike while driving home at night with Tesla’s Full Self-Driving (Supervised) engaged. I’d used the system plenty of times, and until the impact, […]…",
    "source_summary_publisher": "AOL.com",
    "auto": {
@@ -1628,10 +1635,10 @@
      }
     ]
    },
-   "narrative": "The driver said they hit a temporary barrier on the New Jersey Turnpike at night earlier in November while Full Self-Driving was engaged. They reported that the windshield cracked and that they walked away.",
+   "narrative": "The driver reported hitting a temporary barrier on the New Jersey Turnpike at night earlier in November 2026. The driver said Tesla Full Self-Driving (Supervised) was engaged and reported walking away from the crash.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-11-26T19:39:21Z",
+   "coded_at": "2026-11-30T23:26:58Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
    "unsupported_values_removed": 0,
@@ -1668,15 +1675,15 @@
     "civil_litigation": null,
     "regulator_involved": null,
     "responsibility_attributed_to": null,
-    "coverage_stage": "retrospective"
+    "coverage_stage": null
    },
    "evidence": {
     "incident_date": {
-     "quote": "Earlier this month, I hit a temporary barrier",
+     "quote": "Earlier this month",
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     },
     "incident_type": {
-     "quote": "I hit a temporary barrier on the New Jersey Turnpike",
+     "quote": "I hit a temporary barrier",
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     },
     "collision_with": {
@@ -1684,11 +1691,11 @@
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     },
     "vehicle_make": {
-     "quote": "with Tesla’s Full Self-Driving (Supervised) engaged",
+     "quote": "my Tesla",
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     },
     "location_state_region": {
-     "quote": "on the New Jersey Turnpike",
+     "quote": "New Jersey Turnpike",
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     },
     "road_type": {
@@ -1712,18 +1719,14 @@
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     },
     "driver_seat_occupied": {
-     "quote": "while driving home at night",
-     "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
-    },
-    "coverage_stage": {
-     "quote": "Since the crash, I’ve found myself thinking less about how many times a car has driven a route",
+     "quote": "while driving home",
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html"
     }
    },
    "claims": [
     {
      "claimant": "driver",
-     "paraphrase": "The driver said Full Self-Driving was engaged during the crash.",
+     "paraphrase": "The driver said Tesla Full Self-Driving (Supervised) was engaged during the crash.",
      "quote": "with Tesla’s Full Self-Driving (Supervised) engaged",
      "source_url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html",
      "topic": "automation_engaged"
@@ -1750,6 +1753,13 @@
      "url": "https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html",
      "published": "2026-11-25",
      "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Mediafeed on MSN",
+     "title": "My Tesla crash and the limits of self-driving cars",
+     "url": "https://www.msn.com/en-us/autos/general/my-tesla-crash-and-the-limits-of-self-driving-cars/ar-AA2ihD2R",
+     "published": "2026-11-30",
+     "read_by_coder": "summary"
     }
    ]
   },
@@ -2485,13 +2495,13 @@
      }
     ]
    },
-   "narrative": "On October 13, a Tesla entered a closed section of eastbound I-80 near Fairfield and struck a CHP patrol car, injuring two officers and the Tesla driver. The driver told investigators he was asleep and Full Self-Driving was on; the reports say investigators had not independently confirmed whether it was engaged at impact. CHP said investigators planned to download the vehicle data and onboard camera footage.",
+   "narrative": "The reports say a Tesla entered a closed section of eastbound I-80 near Fairfield and struck a parked CHP patrol car. CHP reported that two officers were seriously injured and the driver had minor injuries. The driver told investigators that Full Self-Driving was engaged and that he was asleep; reports say investigators planned to download vehicle data, and whether the system was active at impact had not been confirmed.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-11-22T21:04:49Z",
+   "coded_at": "2026-11-30T23:27:28Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
-   "unsupported_values_removed": 0,
+   "unsupported_values_removed": 1,
    "merged_ids": [],
    "variables": {
     "incident_date": "2026-10-13",
@@ -2504,13 +2514,13 @@
     "vehicle_model_year": null,
     "location_city": "Fairfield",
     "location_state_region": "California",
-    "location_country": "United States",
+    "location_country": null,
     "road_type": "highway_or_freeway",
     "time_of_day": "night",
     "system_named": [
      "full_self_driving"
     ],
-    "engagement_status": "claimed",
+    "engagement_status": null,
     "engagement_claimed_by": [
      "driver"
     ],
@@ -2530,9 +2540,7 @@
     "criminal_case_stage": null,
     "civil_litigation": null,
     "regulator_involved": null,
-    "responsibility_attributed_to": [
-     "driver"
-    ],
+    "responsibility_attributed_to": null,
     "coverage_stage": "follow_up_investigation"
    },
    "evidence": {
@@ -2541,106 +2549,87 @@
      "source_url": "https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html"
     },
     "incident_type": {
-     "quote": "The Tesla entered lanes that had been closed to traffic and struck the patrol vehicle",
+     "quote": "crashed into a patrol vehicle at the scene",
      "source_url": "https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html"
     },
     "collision_with": {
-     "quote": "hit the back of a Dodge Charger patrol car parked inside it",
-     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
+     "quote": "struck the patrol vehicle occupied by two officers",
+     "source_url": "https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html"
     },
     "vehicle_make": {
      "quote": "A Tesla drove into a four-lane closure",
      "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
     },
     "location_city": {
-     "quote": "near Fairfield, California",
-     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
-    },
-    "location_state_region": {
-     "quote": "near Fairfield, California",
-     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
-    },
-    "location_country": {
-     "quote": "In the United States, Tesla no longer sells its driver-assist package",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
-    },
-    "road_type": {
      "quote": "eastbound Interstate 80 near Fairfield, California",
      "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
     },
-    "time_of_day": {
-     "quote": "just before midnight on Tuesday, October 13",
+    "location_state_region": {
+     "quote": "eastbound Interstate 80 near Fairfield, California",
      "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
+    },
+    "road_type": {
+     "quote": "on eastbound Interstate 80",
+     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
+    },
+    "time_of_day": {
+     "quote": "Just before midnight on October 13, 2026",
+     "source_url": "https://www.digitaltrends.com/cars/five-years-2-million-recalls-still-hitting-police-cars-the-fatal-flaw-inside-teslas-fsd/"
     },
     "system_named": {
-     "quote": "Full Self-Driving (Supervised)",
-     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
-    },
-    "engagement_status": {
-     "quote": "For now, the claim that Full Self-Driving was on comes from the driver.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
+     "quote": "Tesla’s Full Self-Driving (FSD) system engaged",
+     "source_url": "https://www.digitaltrends.com/cars/five-years-2-million-recalls-still-hitting-police-cars-the-fatal-flaw-inside-teslas-fsd/"
     },
     "engagement_claimed_by": {
-     "quote": "the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep.",
+     "quote": "the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep",
      "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
     },
     "driver_seat_occupied": {
-     "quote": "The 22-year-old Sacramento man at the wheel",
+     "quote": "The 22-year-old Sacramento man at the wheel told CHP",
      "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
     },
     "driver_condition_mentioned": {
-     "quote": "the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
+     "quote": "the car was in Full Self-Driving (Supervised) and that he was asleep",
+     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
     },
     "injuries": {
-     "quote": "Both officers were seriously injured, CHP said. The Tesla driver had minor injuries.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
+     "quote": "Both officers sustained serious injuries but are recovering, while the Tesla driver suffered minor injuries",
+     "source_url": "https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html"
     },
     "persons_harmed": {
-     "quote": "Both officers were seriously injured, CHP said. The Tesla driver had minor injuries.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
+     "quote": "Both officers sustained serious injuries but are recovering, while the Tesla driver suffered minor injuries",
+     "source_url": "https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html"
     },
     "police_action": {
-     "quote": "Both crashes are still under investigation.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
-    },
-    "responsibility_attributed_to": {
-     "quote": "Technology does not relieve drivers of their responsibility to safely operate their vehicles.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
+     "quote": "both crashes remain under investigation",
+     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
     },
     "coverage_stage": {
-     "quote": "investigators plan to download the Tesla's vehicle data and its onboard camera footage",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/"
+     "quote": "investigators plan to download the Tesla’s vehicle data and onboard camera footage",
+     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/"
     }
    },
    "claims": [
     {
      "claimant": "driver",
-     "paraphrase": "The driver told investigators Full Self-Driving was in use.",
-     "quote": "the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep.",
+     "paraphrase": "The driver told investigators that Full Self-Driving was engaged.",
+     "quote": "the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep",
      "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/",
      "topic": "automation_engaged"
     },
     {
      "claimant": "driver",
-     "paraphrase": "The driver told investigators he was asleep.",
-     "quote": "the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/",
+     "paraphrase": "The driver told investigators he had been asleep.",
+     "quote": "the car was in Full Self-Driving (Supervised) and that he was asleep",
+     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/",
      "topic": "driver_behavior"
     },
     {
      "claimant": "police",
-     "paraphrase": "CHP said the car did not react to the scene warnings.",
-     "quote": "the agency said the car didn’t react to the flares, the cones, or the emergency lights.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/",
+     "paraphrase": "CHP said the Tesla did not react to the flares, cones or emergency lights.",
+     "quote": "CHP said the Tesla did not react to the flares, the cones or the emergency lights",
+     "source_url": "https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/",
      "topic": "automation_performance"
-    },
-    {
-     "claimant": "police",
-     "paraphrase": "CHP said drivers remain responsible for safely operating their vehicles when using driver-assistance technology.",
-     "quote": "Technology does not relieve drivers of their responsibility to safely operate their vehicles.",
-     "source_url": "https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/",
-     "topic": "cause_or_responsibility"
     }
    ],
    "sources": [
@@ -2718,6 +2707,13 @@
      "publisher": "CBS News on MSN",
      "title": "Video shows Tesla hit CHP car on I-80 in Fairfield; driver says he slept with Full Self-Driving on",
      "url": "https://www.msn.com/en-us/news/other/video-shows-tesla-hit-chp-car-on-i-80-in-fairfield-driver-says-he-slept-with-full-self-driving-on/ar-AA2eo9Qx",
+     "published": "2026-10-16",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo",
+     "title": "California Tesla Driver Claims He Was Asleep Using Full Self-Driving Before Crash That Injured Two CHP Officers",
+     "url": "https://www.yahoo.com/news/us/articles/california-tesla-driver-claims-asleep-181440332.html",
      "published": "2026-10-16",
      "read_by_coder": "not_read"
     },

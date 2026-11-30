@@ -116,18 +116,17 @@ SDI-00009,criminal_charges,careless driving; reckless driving; failure to mainta
 SDI-00009,criminal_case_stage,charged,"is charged with failure to maintain her lane, careless driving and reckless driving",https://nj1015.com/tesla-driver-makeup-autopilot-crash/
 SDI-00009,responsibility_attributed_to,driver,"Police issued the Tesla driver summonses for careless driving, reckless driving and failure to maintain a lane.",https://www.yahoo.com/news/articles/tesla-autopilot-crashed-2-trucks-224014653.html
 SDI-00009,coverage_stage,initial_report,according to a statement from the department,https://www.yahoo.com/news/articles/tesla-autopilot-crashed-2-trucks-224014653.html
-SDI-00079,incident_date,2026-11,"Earlier this month, I hit a temporary barrier",https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00079,incident_type,collision,I hit a temporary barrier on the New Jersey Turnpike,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
+SDI-00079,incident_date,2026-11,Earlier this month,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
+SDI-00079,incident_type,collision,I hit a temporary barrier,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,collision_with,fixed_object,I hit a temporary barrier,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00079,vehicle_make,Tesla,with Tesla’s Full Self-Driving (Supervised) engaged,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00079,location_state_region,New Jersey,on the New Jersey Turnpike,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
+SDI-00079,vehicle_make,Tesla,my Tesla,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
+SDI-00079,location_state_region,New Jersey,New Jersey Turnpike,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,road_type,highway_or_freeway,on the New Jersey Turnpike,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,time_of_day,night,driving home at night,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,system_named,full_self_driving,Tesla’s Full Self-Driving (Supervised) engaged,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,engagement_status,claimed,with Tesla’s Full Self-Driving (Supervised) engaged,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,engagement_claimed_by,driver,I hit a temporary barrier,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00079,driver_seat_occupied,yes,while driving home at night,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00079,coverage_stage,retrospective,"Since the crash, I’ve found myself thinking less about how many times a car has driven a route",https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
+SDI-00079,driver_seat_occupied,yes,while driving home,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00020,incident_date,2026-10-30,"on October 30, 2026",https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,incident_type,collision,was involved in a minor collision with a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,collision_with,other,a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
@@ -176,24 +175,21 @@ SDI-00022,injuries,0,Nobody was hurt.,https://www.motorbiscuit.com/a-tesla-crash
 SDI-00022,police_action,citation_issued,Officers gave her a citation.,https://www.motorbiscuit.com/a-tesla-crashed-into-a-liquor-store-its-driver-said-she-was-using-self-driving/
 SDI-00022,coverage_stage,initial_report,"A Tesla smashed through the glass doors of a liquor store in Doral, Florida",https://www.motorbiscuit.com/a-tesla-crashed-into-a-liquor-store-its-driver-said-she-was-using-self-driving/
 SDI-00004,incident_date,2026-10-13,"The incident occurred on October 13, 2026",https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html
-SDI-00004,incident_type,collision,The Tesla entered lanes that had been closed to traffic and struck the patrol vehicle,https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html
-SDI-00004,collision_with,emergency_or_police_vehicle,hit the back of a Dodge Charger patrol car parked inside it,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,incident_type,collision,crashed into a patrol vehicle at the scene,https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html
+SDI-00004,collision_with,emergency_or_police_vehicle,struck the patrol vehicle occupied by two officers,https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html
 SDI-00004,vehicle_make,Tesla,A Tesla drove into a four-lane closure,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,location_city,Fairfield,"near Fairfield, California",https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,location_state_region,California,"near Fairfield, California",https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,location_country,United States,"In the United States, Tesla no longer sells its driver-assist package",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,road_type,highway_or_freeway,"eastbound Interstate 80 near Fairfield, California",https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,time_of_day,night,"just before midnight on Tuesday, October 13",https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,system_named,full_self_driving,Full Self-Driving (Supervised),https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,engagement_status,claimed,"For now, the claim that Full Self-Driving was on comes from the driver.",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,engagement_claimed_by,driver,"the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep.",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,driver_seat_occupied,yes,The 22-year-old Sacramento man at the wheel,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
-SDI-00004,driver_condition_mentioned,asleep_or_drowsy; not_supervising,"the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep.",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,injuries,3,"Both officers were seriously injured, CHP said. The Tesla driver had minor injuries.",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,persons_harmed,subject_vehicle_driver; emergency_or_road_worker,"Both officers were seriously injured, CHP said. The Tesla driver had minor injuries.",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,police_action,investigating,Both crashes are still under investigation.,https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,responsibility_attributed_to,driver,Technology does not relieve drivers of their responsibility to safely operate their vehicles.,https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
-SDI-00004,coverage_stage,follow_up_investigation,investigators plan to download the Tesla's vehicle data and its onboard camera footage,https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
+SDI-00004,location_city,Fairfield,"eastbound Interstate 80 near Fairfield, California",https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,location_state_region,California,"eastbound Interstate 80 near Fairfield, California",https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,road_type,highway_or_freeway,on eastbound Interstate 80,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,time_of_day,night,"Just before midnight on October 13, 2026",https://www.digitaltrends.com/cars/five-years-2-million-recalls-still-hitting-police-cars-the-fatal-flaw-inside-teslas-fsd/
+SDI-00004,system_named,full_self_driving,Tesla’s Full Self-Driving (FSD) system engaged,https://www.digitaltrends.com/cars/five-years-2-million-recalls-still-hitting-police-cars-the-fatal-flaw-inside-teslas-fsd/
+SDI-00004,engagement_claimed_by,driver,"the driver, a 22-year-old Sacramento man, told investigators the car was in Full Self-Driving and he was asleep",https://theautowire.com/2026/10/20/tesla-fsd-driver-asleep-chp-cruiser-i-80-fairfield/
+SDI-00004,driver_seat_occupied,yes,The 22-year-old Sacramento man at the wheel told CHP,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,driver_condition_mentioned,asleep_or_drowsy; not_supervising,the car was in Full Self-Driving (Supervised) and that he was asleep,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,injuries,3,"Both officers sustained serious injuries but are recovering, while the Tesla driver suffered minor injuries",https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html
+SDI-00004,persons_harmed,subject_vehicle_driver; emergency_or_road_worker,"Both officers sustained serious injuries but are recovering, while the Tesla driver suffered minor injuries",https://www.livemint.com/news/us-news/tesla-driver-allegedly-asleep-with-full-self-driving-on-video-shows-car-crashing-into-police-vehicle-in-california-11792266778538.html
+SDI-00004,police_action,investigating,both crashes remain under investigation,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
+SDI-00004,coverage_stage,follow_up_investigation,investigators plan to download the Tesla’s vehicle data and onboard camera footage,https://evxl.co/2026/10/20/tesla-fsd-driver-asleep-chp-patrol-car-i-80-fairfield/
 SDI-00026,incident_type,collision,A Tesla Cybercab was involved in a crash in Philadelphia this week,https://electrek.co/2026/10/07/tesla-cybercab-crash-philadelphia-door-panel/
 SDI-00026,vehicle_make,Tesla,A Tesla Cybercab was involved in a crash in Philadelphia this week,https://electrek.co/2026/10/07/tesla-cybercab-crash-philadelphia-door-panel/
 SDI-00026,vehicle_model,Cybercab,A Tesla Cybercab was involved in a crash in Philadelphia this week,https://electrek.co/2026/10/07/tesla-cybercab-crash-philadelphia-door-panel/
