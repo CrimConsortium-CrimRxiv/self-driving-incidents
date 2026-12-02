@@ -4611,41 +4611,41 @@
     ]
    },
    "case_id": "SDI-00014",
-   "code_attempts": 3,
+   "code_attempts": 4,
    "coding": {
     "claims": [
      {
-      "claimant": "witness",
-      "paraphrase": "The person sharing the footage said the Tesla was operating in self-driving mode.",
+      "claimant": "other",
+      "paraphrase": "A social media user said the Tesla was in self-driving mode during the event.",
       "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html",
       "topic": "automation_engaged"
      },
      {
-      "claimant": "witness",
-      "paraphrase": "The person sharing the footage said the Tesla detected a rapidly approaching vehicle and moved out of its path.",
-      "quote": "Anderson claiming the Tesla detected a rapidly approaching vehicle from behind and moved out of its path",
+      "claimant": "other",
+      "paraphrase": "The social media user said the Tesla detected the approaching car and moved aside.",
+      "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html",
       "topic": "automation_performance"
      },
      {
       "claimant": "news_outlet",
-      "paraphrase": "The report said available police information neither identified a Tesla as involved nor confirmed that its system made an evasive maneuver.",
+      "paraphrase": "The report said available police information did not identify a Tesla among the vehicles or confirm that its system performed the maneuver.",
       "quote": "the available police information does not identify a Tesla as one of the vehicles involved or confirm that its autonomous driving system performed an emergency evasive maneuver",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html",
       "topic": "automation_performance"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-11-23T22:06:21Z",
+    "coded_at": "2026-12-02T08:02:10Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "collision_with": {
-      "quote": "a Toyota Camry, Honda Civic, and Jeep Cherokee",
+      "quote": "a serious November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic, and Jeep Cherokee",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "engagement_claimed_by": {
-      "quote": "Anderson claiming the Tesla detected a rapidly approaching vehicle from behind and moved out of its path while operating in self-driving mode",
+      "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "engagement_status": {
@@ -4653,37 +4653,45 @@
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "incident_date": {
-      "quote": "serious November 4 collision in Pleasant Grove",
+      "quote": "a serious November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic, and Jeep Cherokee",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "incident_type": {
-      "quote": "serious November 4 collision",
+      "quote": "a serious November 4 collision in Pleasant Grove",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "injuries": {
-      "quote": "the individual was airlifted to a hospital in extremely critical condition",
+      "quote": "the Camry driver was described as being in extremely critical condition",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "location_city": {
       "quote": "the incident occurred in Pleasant Grove, Utah",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
+     "location_country": {
+      "quote": "the incident occurred in Pleasant Grove, Utah",
+      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
+     },
      "location_state_region": {
-      "quote": "Pleasant Grove, Utah",
+      "quote": "the incident occurred in Pleasant Grove, Utah",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "system_named": {
-      "quote": "operating in self-driving mode",
+      "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      },
      "vehicle_make": {
-      "quote": "a Tesla driven by her brother's friend",
+      "quote": "a Tesla moving out of the path of a speeding vehicle",
       "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
      }
     },
-    "narrative": "Reports describe a November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic and Jeep Cherokee; the Camry driver was reported to have been airlifted in extremely critical condition. A person sharing video said a Tesla was in self-driving mode and moved aside from a rapidly approaching car, but the reports say available police information does not identify a Tesla as involved or confirm the system made the maneuver.",
+    "narrative": "Reports describe a video said to show a Tesla moving aside as a speeding car approached before a collision in Pleasant Grove on November 4, 2026. A social media user said the Tesla was in self-driving mode and that it moved to avoid the approaching car. The report says available police information did not identify a Tesla as involved or confirm that its system performed the maneuver; the Camry driver was described as being in extremely critical condition.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://www.freepressjournal.in/tech/viral-video-tesla-appears-to-dodge-speeding-car-moments-before-fatal-crash-in-utah-self-driving-tech-gets-credit"
+     },
      {
       "basis": "full_text",
       "url": "https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/"
@@ -4704,13 +4712,14 @@
       "passenger_vehicle"
      ],
      "engagement_claimed_by": [
-      "witness"
+      "other"
      ],
      "engagement_status": "claimed",
      "incident_date": "2026-11-04",
      "incident_type": "collision",
      "injuries": 1,
      "location_city": "Pleasant Grove",
+     "location_country": "United States",
      "location_state_region": "Utah",
      "system_named": [
       "unspecified"
@@ -4752,10 +4761,18 @@
      "summary": "Self-driving technology remains a controversial subject among motorists, but one Tesla owner’s experience during a serious Utah crash has sparked renewed interest in the system’s potential safety benefits.",
      "title": "Tesla Driver Credits Self-Driving Technology for Avoiding High-Speed Collision: \"No Safer Car\"",
      "url": "https://www.aol.com/articles/tesla-driver-credits-self-driving-231452000.html"
+    },
+    {
+     "published": "2026-11-13T01:57:00Z",
+     "publisher": "Free Press Journal",
+     "resolved": true,
+     "summary": "Footage shared on X appears to show a Tesla shifting out of the path of a fast-approaching car shortly before that car crashed. The claim that Full Self-Driving (FSD) detected the threat and acted has ...",
+     "title": "Viral Video: Tesla Appears To Dodge Speeding Car Moments Before Fatal Crash In Utah; Self-Driving Tech Gets Credit",
+     "url": "https://www.freepressjournal.in/tech/viral-video-tesla-appears-to-dodge-speeding-car-moments-before-fatal-crash-in-utah-self-driving-tech-gets-credit"
     }
    ],
    "status": "published",
-   "updated": "2026-11-23T22:06:21Z"
+   "updated": "2026-12-02T08:02:10Z"
   },
   {
    "added": "2026-11-22T17:13:40Z",
@@ -23513,16 +23530,16 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Not about one identifiable incident. The report covers a software-testing and legal dispute, not one identifiable incident.",
+   "exclusion_reason": "Not about one identifiable incident. The reports focus on Tesla’s dispute over unauthorized FSD testing, not on a specific incident.",
    "headline": "Tesla threatens to call police over unauthorized FSD test; outlet refuses to pull footage",
    "headline_publisher": "The Cool Down",
    "key": "k457",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": "Tesla warned a China-based EV news outlet over unauthorized Full Self-Driving tests, demanding footage removal and threatening possible police action in China.",
-   "source_summary_publisher": "The Cool Down",
+   "source_summary": "While Tesla had concerns about the FSD version not yet being approved for use there, the issue raises questions about consumers' access to independent comparisons.",
+   "source_summary_publisher": "Yahoo Autos",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmphYmtyaFcxSFR5dTU2YWFURWRlRUhsWkFTeE9MTU5haUZzM2pjbXBuUGE1a19NcG1STnhWVnJ1a3ZNbHMzSU1Rc2UtOGJON0lWTmN5YmZGX2h1YkVDU3dtb3p6bjl5c3NzNEtyc19Ma1lQdk9QN2J5VGlYcjMzSTFOZFBhaGFjM0R3?oc=5",
@@ -23532,10 +23549,19 @@
      "summary": "Tesla warned a China-based EV news outlet over unauthorized Full Self-Driving tests, demanding footage removal and threatening possible police action in China.",
      "title": "Tesla threatens to call police over unauthorized FSD test; outlet refuses to pull footage",
      "url": "https://www.thecooldown.com/green-tech/tesla-fsd-unauthorized-testing-china-police/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzVYcW1kSmFDemZoaW1WTThpQW04U1gzaXVYYWNoZXNsWU5HM09YdmFyMGJMbHpXU0RuTmlPTlZyWURtbzlYaHFfZEZYMlpCQjA4QWlQTDdkRm5uSGNQdmJMNFc0d09CRWtsRmdCRDhkblZ6alF2VW90UVlCS3lSb05MMFlvVkJZTEh5TW8zLXM3eHVFd21fOHItTmRoUTdI?oc=5",
+     "published": "2026-11-28T18:39:00Z",
+     "publisher": "Yahoo Autos",
+     "resolved": true,
+     "summary": "While Tesla had concerns about the FSD version not yet being approved for use there, the issue raises questions about consumers' access to independent comparisons.",
+     "title": "Tesla threatens to call police over unauthorized FSD test; outlet refuses to pull footage",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-threatens-call-police-over-183900300.html"
     }
    ],
    "status": "excluded",
-   "updated": "2026-11-29T18:43:35Z"
+   "updated": "2026-12-02T08:01:47Z"
   },
   {
    "added": "2026-11-30T23:26:36Z",
@@ -23610,10 +23636,454 @@
    ],
    "status": "excluded",
    "updated": "2026-11-30T23:26:44Z"
+  },
+  {
+   "added": "2026-12-02T08:00:26Z",
+   "auto": {
+    "location": "Utah",
+    "model": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00081",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report says the driver was using Autopilot when the crash happened.",
+      "quote": "while using the vehicle's semi-autonomous function",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
+      "topic": "automation_engaged"
+     },
+     {
+      "claimant": "plaintiff_or_plaintiff_lawyer",
+      "paraphrase": "The driver said she tried to brake, but the car's brakes did not work.",
+      "quote": "she tried to brake when she saw the stopped cars, but that the car's brakes did not work",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
+      "topic": "automation_performance"
+     },
+     {
+      "claimant": "police",
+      "paraphrase": "Police suggested the Tesla sped back up after the vehicle ahead changed lanes and did not notice stopped cars.",
+      "quote": "the Tesla automatically sped up to its preset speed of 60 mph (97 kph) without noticing the stopped cars ahead",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
+      "topic": "automation_performance"
+     },
+     {
+      "claimant": "police",
+      "paraphrase": "The report says the driver told police she had been looking at her phone before the crash.",
+      "quote": "she told police she was looking at her phone before the crash",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
+      "topic": "driver_behavior"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-02T08:01:22Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "civil_litigation": {
+      "quote": "has sued the company",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "collision_with": {
+      "quote": "slammed her Tesla into a stopped firetruck at a red light",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "coverage_stage": {
+      "quote": "has sued the company",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "driver_condition_mentioned": {
+      "quote": "the final police report said she told police she was looking at her phone before the crash",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "driver_seat_occupied": {
+      "quote": "A Utah driver who slammed her Tesla",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "engagement_claimed_by": {
+      "quote": "while using the vehicle's semi-autonomous function",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "engagement_status": {
+      "quote": "while using the vehicle's semi-autonomous function",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "incident_date": {
+      "quote": "The accident happened May 11 in the Salt Lake City suburb of South Jordan.",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "incident_type": {
+      "quote": "crashing in Autopilot mode",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "injuries": {
+      "quote": "broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout. The firetruck's driver suffered injuries but was not hospitalized.",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "location_city": {
+      "quote": "The accident happened May 11 in the Salt Lake City suburb of South Jordan.",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "location_state_region": {
+      "quote": "A Utah driver who slammed her Tesla",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "persons_harmed": {
+      "quote": "broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout. The firetruck's driver suffered injuries but was not hospitalized.",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "police_action": {
+      "quote": "was charged with a misdemeanor traffic citation for failure to keep a proper lookout",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "regulator_involved": {
+      "quote": "The National Highway Traffic Safety Administration is still investigating the Utah crash",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "responsibility_attributed_to": {
+      "quote": "failure to keep a proper lookout",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "road_type": {
+      "quote": "into a stopped firetruck at a red light",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "system_named": {
+      "quote": "Utah driver sues Tesla after crashing in Autopilot mode",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "vehicle_make": {
+      "quote": "her Tesla into a stopped firetruck",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     },
+     "vehicle_model": {
+      "quote": "when she purchased the Model S",
+      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     }
+    },
+    "narrative": "The report says a Tesla Model S struck a stopped firetruck at a red light in South Jordan on May 11, 2018; the driver and the firetruck driver were injured. It reports that Autopilot was in use, that the driver was cited for failure to keep a proper lookout, and that police suggested the Tesla sped up after the vehicle ahead changed lanes. The driver sued Tesla, and the National Highway Traffic Safety Administration was investigating the crash.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "civil_litigation": "lawsuit_filed",
+     "collision_with": [
+      "emergency_or_police_vehicle"
+     ],
+     "coverage_stage": "legal_proceeding",
+     "driver_condition_mentioned": [
+      "distracted",
+      "not_supervising"
+     ],
+     "driver_seat_occupied": "yes",
+     "engagement_claimed_by": [
+      "news_outlet"
+     ],
+     "engagement_status": "claimed",
+     "incident_date": "2018-05-11",
+     "incident_type": "collision",
+     "injuries": 2,
+     "location_city": "South Jordan",
+     "location_state_region": "Utah",
+     "persons_harmed": [
+      "subject_vehicle_driver",
+      "emergency_or_road_worker"
+     ],
+     "police_action": "citation_issued",
+     "regulator_involved": [
+      "nhtsa"
+     ],
+     "responsibility_attributed_to": [
+      "driver"
+     ],
+     "road_type": "intersection",
+     "system_named": [
+      "autopilot"
+     ],
+     "vehicle_make": "Tesla",
+     "vehicle_model": "Model S"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Utah driver sues Tesla after crashing in Autopilot mode",
+   "headline_publisher": "The Herald Journal",
+   "key": "k461",
+   "maker": "Tesla",
+   "needs_coding": true,
+   "source_summary": "A Utah driver who slammed her Tesla into a stopped firetruck at a red light earlier this year while using the vehicle's semi-autonomous function has ...",
+   "source_summary_publisher": "The Herald Journal",
+   "sources": [
+    {
+     "published": "2018-09-05T19:00:00Z",
+     "publisher": "The Herald Journal",
+     "resolved": true,
+     "summary": "A Utah driver who slammed her Tesla into a stopped firetruck at a red light earlier this year while using the vehicle's semi-autonomous function has ...",
+     "title": "Utah driver sues Tesla after crashing in Autopilot mode",
+     "url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+    },
+    {
+     "published": "2018-05-24T17:35:00Z",
+     "publisher": "The Herald Journal",
+     "resolved": true,
+     "summary": "A Tesla that crashed while in Autopilot mode in Utah this month accelerated in the seconds before it smashed into a stopped firetruck, according to ...",
+     "title": "Tesla in Autopilot sped up before Utah crash",
+     "url": "https://www.hjnews.com/news/regional/tesla-in-autopilot-sped-up-before-utah-crash/article_25b25449-5885-5037-8108-766d25f9f178.html"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-02T08:01:42Z"
+  },
+  {
+   "added": "2026-12-02T08:00:26Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report covers 11 separate crashes and does not focus on one identifiable event.",
+   "headline": "NHTSA Investigating Tesla Autopilot–Related Crashes with Emergency Vehicles",
+   "headline_publisher": "Yahoo Finance",
+   "key": "k462",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "The National Highway Traffic Safety Administration (NHTSA) is looking at 11 crashes in nine states, but 765,000 Tesla Model Y, Model X, Model S and Model 3 electric vehicles could be affected by a ...",
+   "source_summary_publisher": "Yahoo Finance",
+   "sources": [
+    {
+     "published": "2021-08-16T13:15:00Z",
+     "publisher": "Yahoo Finance",
+     "resolved": true,
+     "summary": "The National Highway Traffic Safety Administration (NHTSA) is looking at 11 crashes in nine states, but 765,000 Tesla Model Y, Model X, Model S and Model 3 electric vehicles could be affected by a ...",
+     "title": "NHTSA Investigating Tesla Autopilot–Related Crashes with Emergency Vehicles",
+     "url": "https://finance.yahoo.com/news/nhtsa-investigating-tesla-autopilot-related-201500408.html"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-02T08:00:52Z"
+  },
+  {
+   "added": "2026-12-02T08:00:26Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The headline reports lobbying spending amid general Autopilot crash scrutiny, not a specific incident.",
+   "headline": "Tesla reports $650,000 lobbying spend amid Autopilot crash scrutiny",
+   "headline_publisher": "MSN",
+   "key": "k463",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "published": "2026-10-27T02:18:00Z",
+     "publisher": "MSN",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla reports $650,000 lobbying spend amid Autopilot crash scrutiny",
+     "url": "https://www.msn.com/en-us/autos/general/tesla-reports-650-000-lobbying-spend-amid-autopilot-crash-scrutiny/ar-AA2g9w9W"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-02T08:00:49Z"
+  },
+  {
+   "added": "2026-12-02T08:00:26Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00080",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "driver",
+      "paraphrase": "The driver’s account says Full Self-Driving was involved while the car attempted to park.",
+      "quote": "the car was trying to park itself when it hit the pillar",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/",
+      "topic": "automation_engaged"
+     },
+     {
+      "claimant": "driver",
+      "paraphrase": "The driver’s account says the car hit a concrete pillar while attempting to park.",
+      "quote": "the car was trying to park itself when it hit the pillar",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/",
+      "topic": "automation_performance"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-02T08:00:40Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "collision_with": {
+      "quote": "scraped against a concrete pillar",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "coverage_stage": {
+      "quote": "shared the incident in a video asking other Tesla owners for advice",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "engagement_claimed_by": {
+      "quote": "A Dallas woman who had owned her Tesla for less than two months says the car scraped against a concrete pillar",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "engagement_status": {
+      "quote": "the car was trying to park itself when it hit the pillar",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "incident_type": {
+      "quote": "the car was trying to park itself when it hit the pillar",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "location_city": {
+      "quote": "A Dallas woman",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "road_type": {
+      "quote": "park in her garage",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "system_named": {
+      "quote": "using Full Self-Driving to park in her garage",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "vehicle_make": {
+      "quote": "A Dallas woman who had owned her Tesla for less than two months",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     },
+     "vehicle_model": {
+      "quote": "She tagged the post with the Model Y",
+      "source_url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     }
+    },
+    "narrative": "The report says a Dallas Tesla owner’s car scraped a concrete pillar in her garage while attempting to park using Full Self-Driving, according to her account. It says she submitted a service request and that the report could not independently verify Tesla’s side.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "collision_with": [
+      "fixed_object"
+     ],
+     "coverage_stage": "initial_report",
+     "engagement_claimed_by": [
+      "driver"
+     ],
+     "engagement_status": "claimed",
+     "incident_type": "low_speed_or_parking_manoeuvre",
+     "location_city": "Dallas",
+     "road_type": "parking_lot_or_driveway",
+     "system_named": [
+      "full_self_driving"
+     ],
+     "vehicle_make": "Tesla",
+     "vehicle_model": "Model Y"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Tesla full self-driving hits pillar in garage: What happened?",
+   "headline_publisher": "Attack of the Fanboy",
+   "key": "k464",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "A Dallas woman who had owned her Tesla for less than two months says the car scraped against a concrete pillar while using Full Self-Driving to park in…",
+   "source_summary_publisher": "Attack of the Fanboy",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaFd3WTBLVFNEOXhjNHByeGZWZGRJZFJVbGhXUmp5dFotSlBVbkJ3enhleVhwNGI3aGJaSGlOb3Z5cFhCc3ZGeHh2YUloNFhTcnZIcThBQldnXzBSSVhBU0drbW45SkQyaTRUendOazIxdFlhMWU4d1hoZHR5b3BtUlV1aF85S0NEM3pWRlhGVzBibm5VbWUxaVRjN09UWTRYNkl5TElHRDNSU3FySFBZRU9lVEVJUlJJRDdxRm1YUVp0VWFOTkFsWE1sZHFYM2o3RnM5ZEpiOVczX2F3Q2ZhaXdPUnV6ZGZ4SEpUbndzc21fYjJ2SkVKcnFWMVVGdXBSd1lfRW5VelpsZU13T3c?oc=5",
+     "published": "2026-12-01T14:45:00Z",
+     "publisher": "Attack of the Fanboy",
+     "resolved": true,
+     "summary": "A Dallas woman who had owned her Tesla for less than two months says the car scraped against a concrete pillar while using Full Self-Driving to park in…",
+     "title": "Tesla full self-driving hits pillar in garage: What happened?",
+     "url": "https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-02T08:00:40Z"
+  },
+  {
+   "added": "2026-12-02T08:00:26Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report focuses on a driving milestone and mentions a rear-end collision only in passing.",
+   "headline": "Critics Slam Tesla's Gamification Of FSD As Driver Hits 25,000-Mile Streak",
+   "headline_publisher": "InsideEVs",
+   "key": "k465",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "A driver just surpassed 25,000 miles while operating on Tesla's Full Self-Driving software, but some critics argue that the gamification is dangerous.",
+   "source_summary_publisher": "InsideEVs",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55QWFadW5ERDhEVGlMYWFaS0w2Um4xZ2RURHE2TGN3WDVwdldKSVJHZndxZWF0WVd5WUVBOWtqdF96VG5BeTJHUnhXcmhSbTN3Y0JRakF4X25kQWc5djRQMC1aSUd1dTNOT3N5ekRn?oc=5",
+     "published": "2026-12-01T18:00:55Z",
+     "publisher": "InsideEVs",
+     "resolved": true,
+     "summary": "A driver just surpassed 25,000 miles while operating on Tesla's Full Self-Driving software, but some critics argue that the gamification is dangerous.",
+     "title": "Critics Slam Tesla's Gamification Of FSD As Driver Hits 25,000-Mile Streak",
+     "url": "https://insideevs.com/news/804844/tesla-fsd-streak-25k-miles/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-02T08:00:46Z"
   }
  ],
- "next_id": 80,
- "next_key": 460,
+ "next_id": 82,
+ "next_key": 466,
  "retired": [
   {
    "case_id": "SDI-00061",
