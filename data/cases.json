@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -17,8 +17,8 @@
    "source_summary": "A Dallas woman who had owned her Tesla for less than two months says the car scraped against a concrete pillar while using Full Self-Driving to park in…",
    "source_summary_publisher": "Attack of the Fanboy",
    "auto": {
-    "model": null,
     "location": null,
+    "model": null,
     "tags": [
      {
       "key": "fsd",
@@ -425,7 +425,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00011.html",
    "first_reported": "2026-11-20",
-   "last_reported": "2026-11-24",
+   "last_reported": "2026-12-02",
    "sort_date": "2026-11-19",
    "headline": "Woman arrested after self-driving Tesla crashes into construction equipment while she was allegedly intoxicated in western Indiana",
    "headline_publisher": "WTHR",
@@ -743,6 +743,13 @@
      "url": "https://www.goshennews.com/indiana/news/isp-self-driving-vehicle-hits-construction-equipment-driver-arrested/article_185712a8-547c-54f7-a1be-b8fbe4d025f7.html",
      "published": "2026-11-24",
      "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Yahoo",
+     "title": "Driver Faces Felony Charge After Tesla In FSD Mode Hits I-70 Work Zone Signs In Indiana",
+     "url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html",
+     "published": "2026-12-02",
+     "read_by_coder": "not_read"
     }
    ]
   },
@@ -12572,6 +12579,128 @@
    ]
   },
   {
+   "case_id": "SDI-00082",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00082.html",
+   "first_reported": "2022-01-19",
+   "last_reported": "2022-01-19",
+   "sort_date": "2022-01-19",
+   "headline": "Tesla driver is first person to be charged in a fatal crash involving Autopilot",
+   "headline_publisher": "NBC News",
+   "source_summary": "A Tesla driver was charged with vehicular manslaughter after he said his car was on Autopilot when it crashed into another vehicle and killed two people. NBC News' Jake Ward has the details on Tesla's ...",
+   "source_summary_publisher": "NBC News",
+   "auto": {
+    "model": null,
+    "location": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The report says a Tesla crashed into another vehicle, killing two people. It reports that the driver was charged with vehicular manslaughter and said the car was on Autopilot.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-03T12:39:37Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": "collision",
+    "collision_with": null,
+    "vehicle_make": "Tesla",
+    "vehicle_model": null,
+    "vehicle_model_year": null,
+    "location_city": null,
+    "location_state_region": null,
+    "location_country": null,
+    "road_type": null,
+    "time_of_day": null,
+    "system_named": [
+     "autopilot"
+    ],
+    "engagement_status": "claimed",
+    "engagement_claimed_by": [
+     "driver"
+    ],
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": 2,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": "Vehicular manslaughter",
+    "criminal_case_stage": "charged",
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": "legal_proceeding"
+   },
+   "evidence": {
+    "incident_type": {
+     "quote": "crashed into another vehicle",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "vehicle_make": {
+     "quote": "A Tesla driver",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "system_named": {
+     "quote": "on Autopilot",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "engagement_status": {
+     "quote": "after he said his car was on Autopilot",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "engagement_claimed_by": {
+     "quote": "he said his car was on Autopilot",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "fatalities": {
+     "quote": "killed two people",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "criminal_charges": {
+     "quote": "charged with vehicular manslaughter",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "criminal_case_stage": {
+     "quote": "was charged with vehicular manslaughter",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    },
+    "coverage_stage": {
+     "quote": "was charged with vehicular manslaughter",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "driver",
+     "paraphrase": "The driver said the car was on Autopilot when it crashed.",
+     "quote": "he said his car was on Autopilot when it crashed",
+     "source_url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700",
+     "topic": "automation_engaged"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "title": "Tesla driver is first person to be charged in a fatal crash involving Autopilot",
+     "url": "https://www.nbcnews.com/now/video/tesla-driver-is-first-person-to-be-charged-in-a-fatal-crash-involving-autopilot-131300421700",
+     "published": "2022-01-19",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
+  {
    "case_id": "SDI-00001",
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00001.html",
@@ -13104,8 +13233,8 @@
    "source_summary": "A Utah driver who slammed her Tesla into a stopped firetruck at a red light earlier this year while using the vehicle's semi-autonomous function has ...",
    "source_summary_publisher": "The Herald Journal",
    "auto": {
-    "model": null,
     "location": "Utah",
+    "model": null,
     "tags": [
      {
       "key": "autopilot",
@@ -13113,13 +13242,13 @@
      }
     ]
    },
-   "narrative": "The report says a Tesla Model S struck a stopped firetruck at a red light in South Jordan on May 11, 2018; the driver and the firetruck driver were injured. It reports that Autopilot was in use, that the driver was cited for failure to keep a proper lookout, and that police suggested the Tesla sped up after the vehicle ahead changed lanes. The driver sued Tesla, and the National Highway Traffic Safety Administration was investigating the crash.",
+   "narrative": "The reports say a Tesla Model S struck a stopped firetruck at a red light in South Jordan on May 11, 2018, while using its semi-autonomous function. The Tesla driver broke her foot, and the firetruck driver was injured; the Tesla driver received a misdemeanor traffic citation. The driver sued Tesla, alleging that salespeople had described Autopilot as able to stop for objects in its path. Police cited a report that she had been looking at her phone and that the Tesla accelerated before impact.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-02T08:01:22Z",
+   "coded_at": "2026-12-03T12:39:59Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
-   "unsupported_values_removed": 0,
+   "unsupported_values_removed": 1,
    "merged_ids": [],
    "variables": {
     "incident_date": "2018-05-11",
@@ -13151,17 +13280,18 @@
     "injuries": 2,
     "persons_harmed": [
      "subject_vehicle_driver",
-     "emergency_or_road_worker"
+     "other_vehicle_occupant"
     ],
     "police_action": "citation_issued",
-    "criminal_charges": null,
+    "criminal_charges": "Failure to keep a proper lookout",
     "criminal_case_stage": null,
     "civil_litigation": "lawsuit_filed",
     "regulator_involved": [
      "nhtsa"
     ],
     "responsibility_attributed_to": [
-     "driver"
+     "driver",
+     "automation_or_manufacturer"
     ],
     "coverage_stage": "legal_proceeding"
    },
@@ -13171,15 +13301,15 @@
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "incident_type": {
-     "quote": "crashing in Autopilot mode",
+     "quote": "A Utah driver who slammed her Tesla into a stopped firetruck at a red light",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "collision_with": {
-     "quote": "slammed her Tesla into a stopped firetruck at a red light",
+     "quote": "slammed her Tesla into a stopped firetruck",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "vehicle_make": {
-     "quote": "her Tesla into a stopped firetruck",
+     "quote": "her Tesla",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "vehicle_model": {
@@ -13199,7 +13329,7 @@
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "system_named": {
-     "quote": "Utah driver sues Tesla after crashing in Autopilot mode",
+     "quote": "while using the vehicle's semi-autonomous function",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "engagement_status": {
@@ -13215,19 +13345,23 @@
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "driver_condition_mentioned": {
-     "quote": "the final police report said she told police she was looking at her phone before the crash",
+     "quote": "Car data showed Lommatzsch did not touch the steering wheel for 80 seconds before the crash, the report said.",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "injuries": {
-     "quote": "broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout. The firetruck's driver suffered injuries but was not hospitalized.",
+     "quote": "Lommatzsch broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout. The firetruck's driver suffered injuries but was not hospitalized.",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "persons_harmed": {
-     "quote": "broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout. The firetruck's driver suffered injuries but was not hospitalized.",
+     "quote": "Lommatzsch broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout. The firetruck's driver suffered injuries but was not hospitalized.",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "police_action": {
-     "quote": "was charged with a misdemeanor traffic citation for failure to keep a proper lookout",
+     "quote": "Lommatzsch broke her foot and was charged with a misdemeanor traffic citation for failure to keep a proper lookout.",
+     "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
+    },
+    "criminal_charges": {
+     "quote": "a misdemeanor traffic citation for failure to keep a proper lookout",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "civil_litigation": {
@@ -13239,42 +13373,42 @@
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "responsibility_attributed_to": {
-     "quote": "failure to keep a proper lookout",
+     "quote": "Police suggested that the car was following another vehicle and dropped its speed to 55 mph (89 kph) to match the leading vehicle.",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     },
     "coverage_stage": {
-     "quote": "has sued the company",
+     "quote": "A Utah driver who slammed her Tesla into a stopped firetruck at a red light earlier this year while using the vehicle's semi-autonomous function has sued the company",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html"
     }
    },
    "claims": [
     {
-     "claimant": "news_outlet",
-     "paraphrase": "The report says the driver was using Autopilot when the crash happened.",
-     "quote": "while using the vehicle's semi-autonomous function",
-     "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
-     "topic": "automation_engaged"
-    },
-    {
      "claimant": "plaintiff_or_plaintiff_lawyer",
-     "paraphrase": "The driver said she tried to brake, but the car's brakes did not work.",
-     "quote": "she tried to brake when she saw the stopped cars, but that the car's brakes did not work",
+     "paraphrase": "The driver alleged that Tesla salespeople told her she could touch the steering wheel only occasionally while using Autopilot.",
+     "quote": "Tesla salespeople told her in 2016 when she purchased the Model S that she could just touch the steering wheel occasionally while using the Autopilot mode.",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
-     "topic": "automation_performance"
+     "topic": "other"
     },
     {
-     "claimant": "police",
-     "paraphrase": "Police suggested the Tesla sped back up after the vehicle ahead changed lanes and did not notice stopped cars.",
-     "quote": "the Tesla automatically sped up to its preset speed of 60 mph (97 kph) without noticing the stopped cars ahead",
-     "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
-     "topic": "automation_performance"
-    },
-    {
-     "claimant": "police",
-     "paraphrase": "The report says the driver told police she had been looking at her phone before the crash.",
-     "quote": "she told police she was looking at her phone before the crash",
+     "claimant": "manufacturer",
+     "paraphrase": "Tesla said drivers using Autopilot must keep their hands on the wheel and maintain control.",
+     "quote": "drivers are continuously reminded of their responsibility to keep their hands on the wheel and maintain control of the vehicle at all times",
      "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
      "topic": "driver_behavior"
+    },
+    {
+     "claimant": "police",
+     "paraphrase": "The final police report said the driver told police she had been looking at her phone before the crash.",
+     "quote": "the final police report said she told police she was looking at her phone before the crash.",
+     "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
+     "topic": "driver_behavior"
+    },
+    {
+     "claimant": "police",
+     "paraphrase": "Police said the Tesla likely sped up to its preset speed after the vehicle ahead changed lanes, without noticing the stopped cars.",
+     "quote": "They say the leading vehicle then likely changed lanes and the Tesla automatically sped up to its preset speed of 60 mph (97 kph) without noticing the stopped cars ahead.",
+     "source_url": "https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html",
+     "topic": "automation_performance"
     }
    ],
    "sources": [
@@ -13283,7 +13417,7 @@
      "title": "Tesla in Autopilot sped up before Utah crash",
      "url": "https://www.hjnews.com/news/regional/tesla-in-autopilot-sped-up-before-utah-crash/article_25b25449-5885-5037-8108-766d25f9f178.html",
      "published": "2018-05-24",
-     "read_by_coder": "not_read"
+     "read_by_coder": "summary"
     },
     {
      "publisher": "The Herald Journal",
