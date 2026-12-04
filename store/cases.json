@@ -3746,12 +3746,12 @@
     ]
    },
    "case_id": "SDI-00011",
-   "code_attempts": 4,
+   "code_attempts": 5,
    "coding": {
     "claims": [
      {
       "claimant": "police",
-      "paraphrase": "Investigators determined the Tesla was activated in self-driving mode when it collided.",
+      "paraphrase": "Indiana State Police investigators determined that the vehicle was in self-driving mode at the time of the collision.",
       "quote": "Investigators determined the vehicle was activated in self-driving mode at the time of the collision.",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/",
       "topic": "automation_engaged"
@@ -3765,14 +3765,14 @@
      },
      {
       "claimant": "police",
-      "paraphrase": "A state police spokesman said drivers remain responsible for their vehicles when using self-driving technology.",
-      "quote": "drivers remain responsible for their vehicles, even when using self-driving technology.",
-      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/",
+      "paraphrase": "A state police spokesperson said drivers remain responsible when using technology that steers the car.",
+      "quote": "drivers are responsible for what happens behind the wheel even when they use technology that steers the car.",
+      "source_url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html",
       "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-11-29T18:43:55Z",
+    "coded_at": "2026-12-04T19:06:09Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "collision_with": {
@@ -3780,8 +3780,8 @@
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "coverage_stage": {
-      "quote": "The case filed the next morning in Vigo Superior Court 5 is a felony case.",
-      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+      "quote": "The case is listed as pending.",
+      "source_url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html"
      },
      "criminal_case_stage": {
       "quote": "she was charged with",
@@ -3792,11 +3792,11 @@
       "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "driver_condition_mentioned": {
-      "quote": "blood alcohol content of 0.14%",
+      "quote": "failed standard field sobriety tests",
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "driver_seat_occupied": {
-      "quote": "The woman behind the wheel",
+      "quote": "woman behind the wheel",
       "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
      },
      "engagement_claimed_by": {
@@ -3828,16 +3828,16 @@
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      },
      "location_state_region": {
-      "quote": "VIGO COUNTY, Ind.",
-      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
+      "quote": "VIGO COUNTY, Indiana",
+      "source_url": "https://oecd.ai/en/incidents/2026-11-20-92bc"
      },
      "police_action": {
       "quote": "Officers arrested",
       "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
      },
      "responsibility_attributed_to": {
-      "quote": "drivers remain responsible for their vehicles, even when using self-driving technology.",
-      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
+      "quote": "drivers are responsible for what happens behind the wheel even when they use technology that steers the car.",
+      "source_url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html"
      },
      "road_type": {
       "quote": "on Interstate 70",
@@ -3860,7 +3860,7 @@
       "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
      }
     },
-    "narrative": "Indiana State Police said a Tesla operating in self-driving mode struck two activated arrow boards on eastbound I-70 in Vigo County on November 19. Police reported no injuries and said the driver had a blood alcohol content of 0.14%; she was arrested and charged. A state police spokesman said drivers remain responsible for their vehicles when using self-driving technology.",
+    "narrative": "Indiana State Police said the Tesla was activated in self-driving mode when it struck arrow boards in an I-70 work zone in Vigo County on November 19. Police reported that the driver failed field sobriety tests and had a blood alcohol result of 0.14%; the reports say no one was hurt. The driver was arrested and faces work-zone and impaired-driving charges.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -3881,7 +3881,7 @@
      },
      {
       "basis": "full_text",
-      "url": "https://www.goshennews.com/indiana/news/isp-self-driving-vehicle-hits-construction-equipment-driver-arrested/article_185712a8-547c-54f7-a1be-b8fbe4d025f7.html"
+      "url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html"
      }
     ],
     "text_basis": "full_text",
@@ -3892,7 +3892,7 @@
      ],
      "coverage_stage": "legal_proceeding",
      "criminal_case_stage": "charged",
-     "criminal_charges": "Unlawful operation of a vehicle in a worksite; operating with a blood alcohol content over 0.08; operating while intoxic",
+     "criminal_charges": "Unlawful operation of a vehicle in a worksite; operating a vehicle with a blood alcohol content of more than 0.08; opera",
      "driver_condition_mentioned": [
       "alcohol_or_drugs"
      ],
@@ -3925,7 +3925,7 @@
    "headline_publisher": "WTHR",
    "key": "k32",
    "maker": "Tesla",
-   "needs_coding": true,
+   "needs_coding": false,
    "source_summary": "A 57-year-old woman in Vigo County, Indiana, was arrested after her Tesla, operating in self-driving mode, crashed into construction equipment on Interstate 70. The driver was intoxicated, failed sobriety tests, and faces multiple charges.",
    "source_summary_publisher": "OECD AI Policy Observatory",
    "sources": [
@@ -4129,7 +4129,7 @@
     }
    ],
    "status": "published",
-   "updated": "2026-12-03T12:39:30Z"
+   "updated": "2026-12-04T19:06:09Z"
   },
   {
    "added": "2026-11-22T17:09:35Z",
@@ -24333,10 +24333,56 @@
    ],
    "status": "excluded",
    "updated": "2026-12-03T12:39:08Z"
+  },
+  {
+   "added": "2026-12-04T19:05:42Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The reports cover product and software claims, not a specific incident.",
+   "headline": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+   "headline_publisher": "Yahoo Finance",
+   "key": "k471",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla (TSLA) CEO Elon Musk tells shareholders today that the company now has 1.7 million paid Full Self-Driving (FSD) customers, predicting that its rebranded 'Superintelligence' version 15 software will soon allow drivers to sleep on the…",
+   "source_summary_publisher": "Yahoo Finance",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1NjWXBhYmdQN0dTYkViVnNJTFlIRnJkR3pNbFpidU1BdXNiWGVSYkhVX09NT3hISkF5NldTME5tZEp5RzQ4VG92ZVNSbC13UVc4TjgxS29rcmhQMnRpU3B1WmUxSU9OWEhJalZFX1hUZkpTR0R5bUwzbmdhZk1lNTlTV0tzLUdXOXdYVU52WEVUcC1DNGJQczZRVTNWdXVFNzYwLWFBS0hzTXliYTRJSDgxN290UGxtalhxMUhiVXgybnc?oc=5",
+     "published": "2026-12-03T22:11:17Z",
+     "publisher": "Yahoo Finance",
+     "resolved": true,
+     "summary": "Tesla (TSLA) CEO Elon Musk tells shareholders today that the company now has 1.7 million paid Full Self-Driving (FSD) customers, predicting that its rebranded 'Superintelligence' version 15 software will soon allow drivers to sleep on the…",
+     "title": "Elon Musk on Tesla FSD: Soon you can 'fall asleep and wake up' at the destination",
+     "url": "https://finance.yahoo.com/video/elon-musk-on-tesla-fsd-soon-you-can-fall-asleep-and-wake-up-at-the-destination-221117618.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEE1dFF1TGtpNl96dzY1aXlkNDRYSUpucXh2akc4Uk9ReHN1LUhjandQRWU3TWpNRTVrbzB4VF9SQWstVE5YQk15VnlxRGx6SEx1S0ttXzhqVFlKbGFuN2RQNzJ6WG1RNWlXUEdOem9CZDNWdXk2SWZ5M2hldUFGcTRjWW9IVXg3Nk40SV9FaU04a2tTTVBOMExfc1RyZEsyczhXV251bmlidWtvTGNTMi1Tc1NzQk9meVR3cEhDM0FpVm5uT1pn?oc=5",
+     "published": "2026-12-03T22:13:34Z",
+     "publisher": "Yahoo Finance",
+     "resolved": true,
+     "summary": "Tesla (TSLA) CEO Elon Musk tells shareholders today that the company now has 1.7 million paid Full Self-Driving (FSD) customers, predicting that its rebranded 'Superintelligence' version 15 software will soon allow drivers to sleep on the…",
+     "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+     "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-04T19:05:47Z"
   }
  ],
  "next_id": 83,
- "next_key": 471,
+ "next_key": 472,
  "retired": [
   {
    "case_id": "SDI-00061",

@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -441,10 +441,10 @@
      }
     ]
    },
-   "narrative": "Indiana State Police said a Tesla operating in self-driving mode struck two activated arrow boards on eastbound I-70 in Vigo County on November 19. Police reported no injuries and said the driver had a blood alcohol content of 0.14%; she was arrested and charged. A state police spokesman said drivers remain responsible for their vehicles when using self-driving technology.",
+   "narrative": "Indiana State Police said the Tesla was activated in self-driving mode when it struck arrow boards in an I-70 work zone in Vigo County on November 19. Police reported that the driver failed field sobriety tests and had a blood alcohol result of 0.14%; the reports say no one was hurt. The driver was arrested and faces work-zone and impaired-driving charges.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-11-29T18:43:55Z",
+   "coded_at": "2026-12-04T19:06:09Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
    "unsupported_values_removed": 0,
@@ -478,7 +478,7 @@
     "injuries": 0,
     "persons_harmed": null,
     "police_action": "arrest_made",
-    "criminal_charges": "Unlawful operation of a vehicle in a worksite; operating with a blood alcohol content over 0.08; operating while intoxic",
+    "criminal_charges": "Unlawful operation of a vehicle in a worksite; operating a vehicle with a blood alcohol content of more than 0.08; opera",
     "criminal_case_stage": "charged",
     "civil_litigation": null,
     "regulator_involved": null,
@@ -513,8 +513,8 @@
      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
     },
     "location_state_region": {
-     "quote": "VIGO COUNTY, Ind.",
-     "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
+     "quote": "VIGO COUNTY, Indiana",
+     "source_url": "https://oecd.ai/en/incidents/2026-11-20-92bc"
     },
     "road_type": {
      "quote": "on Interstate 70",
@@ -537,11 +537,11 @@
      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
     },
     "driver_seat_occupied": {
-     "quote": "The woman behind the wheel",
+     "quote": "woman behind the wheel",
      "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
     },
     "driver_condition_mentioned": {
-     "quote": "blood alcohol content of 0.14%",
+     "quote": "failed standard field sobriety tests",
      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/"
     },
     "fatalities": {
@@ -565,18 +565,18 @@
      "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
     },
     "responsibility_attributed_to": {
-     "quote": "drivers remain responsible for their vehicles, even when using self-driving technology.",
-     "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/"
+     "quote": "drivers are responsible for what happens behind the wheel even when they use technology that steers the car.",
+     "source_url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html"
     },
     "coverage_stage": {
-     "quote": "The case filed the next morning in Vigo Superior Court 5 is a felony case.",
-     "source_url": "https://www.yahoo.com/news/us/articles/police-indiana-woman-tested-0-140019189.html"
+     "quote": "The case is listed as pending.",
+     "source_url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html"
     }
    },
    "claims": [
     {
      "claimant": "police",
-     "paraphrase": "Investigators determined the Tesla was activated in self-driving mode when it collided.",
+     "paraphrase": "Indiana State Police investigators determined that the vehicle was in self-driving mode at the time of the collision.",
      "quote": "Investigators determined the vehicle was activated in self-driving mode at the time of the collision.",
      "source_url": "https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/",
      "topic": "automation_engaged"
@@ -590,9 +590,9 @@
     },
     {
      "claimant": "police",
-     "paraphrase": "A state police spokesman said drivers remain responsible for their vehicles when using self-driving technology.",
-     "quote": "drivers remain responsible for their vehicles, even when using self-driving technology.",
-     "source_url": "https://www.wthitv.com/2026/11/20/woman-facing-dui-charges-after-tesla-self-driving-mode-crash-vigo-county-construction-zone/",
+     "paraphrase": "A state police spokesperson said drivers remain responsible when using technology that steers the car.",
+     "quote": "drivers are responsible for what happens behind the wheel even when they use technology that steers the car.",
+     "source_url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html",
      "topic": "cause_or_responsibility"
     }
    ],
@@ -742,14 +742,14 @@
      "title": "ISP: Self-driving vehicle hits construction equipment, driver arrested",
      "url": "https://www.goshennews.com/indiana/news/isp-self-driving-vehicle-hits-construction-equipment-driver-arrested/article_185712a8-547c-54f7-a1be-b8fbe4d025f7.html",
      "published": "2026-11-24",
-     "read_by_coder": "full_text"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "Yahoo",
      "title": "Driver Faces Felony Charge After Tesla In FSD Mode Hits I-70 Work Zone Signs In Indiana",
      "url": "https://www.yahoo.com/news/us/articles/driver-faces-felony-charge-tesla-132551859.html",
      "published": "2026-12-02",
-     "read_by_coder": "not_read"
+     "read_by_coder": "full_text"
     }
    ]
   },
@@ -12590,8 +12590,8 @@
    "source_summary": "A Tesla driver was charged with vehicular manslaughter after he said his car was on Autopilot when it crashed into another vehicle and killed two people. NBC News' Jake Ward has the details on Tesla's ...",
    "source_summary_publisher": "NBC News",
    "auto": {
-    "model": null,
     "location": null,
+    "model": null,
     "tags": [
      {
       "key": "autopilot",
