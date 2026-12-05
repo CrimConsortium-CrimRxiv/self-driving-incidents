@@ -24266,16 +24266,16 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Not about one identifiable incident. The reports concern criticism of Tesla Robotaxi safety statistics, not one identifiable incident.",
-   "headline": "Tesla’s 10 million robotaxi miles under fire: Dan O’Dowd slams Elon Musk, suggests human drivers are safer — don’t be fooled by Elon Musk and Tesla’s propaganda",
-   "headline_publisher": "Benzinga on MSN",
+   "exclusion_reason": "Not about one identifiable incident. The reports discuss Tesla Robotaxi safety statistics and criticism, not one identifiable incident.",
+   "headline": "Tesla’s 10 Million Robotaxi Miles Under Fire: Dan O’Dowd Slams Elon Musk, Suggests Human Drivers Are Safer — ‘Don’t Be Fooled by Elon Musk and Tesla’s Propaganda’",
+   "headline_publisher": "Yahoo Autos",
    "key": "k469",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": "Entrepreneur and The Dawn Project founder Dan O’Dowd criticized Tesla Inc.’s (NASDAQ:TSLA) Robotaxi safety record, arguing that the service’s reported crash frequency compares unfavorably with the ...",
-   "source_summary_publisher": "Benzinga on MSN",
+   "source_summary": "Quick Read Tesla’s claim that its robotaxis have logged 10 million miles is facing criticism from Dan O’Dowd, a longtime critic of the company’s autonomous-driving technology, who called the milestone misleading.",
+   "source_summary_publisher": "Yahoo Autos",
    "sources": [
     {
      "published": "2026-12-03T02:03:00Z",
@@ -24293,10 +24293,19 @@
      "summary": "",
      "title": "Tesla’s 10 Million Robotaxi Miles Under Fire: Dan O’Dowd Slams Elon Musk, Suggests Human Drivers Are Safe",
      "url": "https://www.benzinga.com/markets/tech/26/12/63820847/tesla-10-million-robotaxi-miles-under-fire-dan-odowd-slams-elon-musk-propaganda"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0NJbWE4Q09IbThXRVRGdmQ5QjBLUVhLRXA5UkZ5ZG95cFNPZjRsYUhRRU43aU5RRUtnRnpuUmFsVmZwTk1XMGVvWHdrakMwU0RuWGtvWXFMbFVuWm1VdzVpRlZpbk1td2xlQUZXUGtfODk1OWF1Q2ZMTzd0MkVBdktvRGs0Z1EwMV9CekkwOUZ4Vk5FTFl6MlliYnFlMWc?oc=5",
+     "published": "2026-12-04T21:30:08Z",
+     "publisher": "Yahoo Autos",
+     "resolved": true,
+     "summary": "Quick Read Tesla’s claim that its robotaxis have logged 10 million miles is facing criticism from Dan O’Dowd, a longtime critic of the company’s autonomous-driving technology, who called the milestone misleading.",
+     "title": "Tesla’s 10 Million Robotaxi Miles Under Fire: Dan O’Dowd Slams Elon Musk, Suggests Human Drivers Are Safer — ‘Don’t Be Fooled by Elon Musk and Tesla’s Propaganda’",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-10-million-robotaxi-miles-213008590.html"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-03T12:39:04Z"
+   "updated": "2026-12-05T18:48:18Z"
   },
   {
    "added": "2026-12-03T12:38:59Z",
