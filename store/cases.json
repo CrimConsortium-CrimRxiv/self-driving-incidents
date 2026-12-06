@@ -24388,10 +24388,47 @@
    ],
    "status": "excluded",
    "updated": "2026-12-04T19:05:47Z"
+  },
+  {
+   "added": "2026-12-06T18:44:21Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report concerns aggregate fleet safety statistics, not one identifiable incident.",
+   "headline": "Tesla FSD Europe Safety Data: 3x Fewer Collisions",
+   "headline_publisher": "shattered.io",
+   "key": "k472",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla reports FSD covered 226M km in 12 EU countries with 3x fewer collisions. Here is what the data shows and what it leaves unconfirmed.",
+   "source_summary_publisher": "shattered.io",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzFRQTJTZW9ndWs3OXVIanJyeEI0bkltR0hrLS1KbFR4SEZYNHVuSVJxRnk0U1RqdmRaaG91ZEF5TWZHMTB1eUJHaVUzdjVucXBoaG53WWlLZ3dZT1BlLTRDQXpRN3BhVGVtRmhnV0JEMXlBOTVhRlNlcm1telF6YjVVNnc2WXNfd3lnUEd5dnlPNVRXdjlz?oc=5",
+     "published": "2026-12-06T12:01:26Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "Tesla reports FSD covered 226M km in 12 EU countries with 3x fewer collisions. Here is what the data shows and what it leaves unconfirmed.",
+     "title": "Tesla FSD Europe Safety Data: 3x Fewer Collisions",
+     "url": "https://shattered.io/tesla-fsd-europe-226-million-km-3x-fewer-collisions-12-countries-dec-6/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-06T18:44:26Z"
   }
  ],
  "next_id": 83,
- "next_key": 472,
+ "next_key": 473,
  "retired": [
   {
    "case_id": "SDI-00061",
