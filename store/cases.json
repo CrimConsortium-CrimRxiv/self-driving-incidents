@@ -24425,10 +24425,461 @@
    ],
    "status": "excluded",
    "updated": "2026-12-06T18:44:26Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": "Austin",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report discusses fleet-wide crash statistics and Tesla’s self-driving technology, not one identifiable incident.",
+   "headline": "Musk says the ‘acid test’ for Tesla’s self-driving is sleeping through your commute. His Austin robotaxis crash four times more than humans.",
+   "headline_publisher": "thenextweb.com",
+   "key": "k473",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Musk calls sleeping through your commute the “acid test” for Tesla FSD. His Austin robotaxis crash four times more often than human drivers, and 4 million HW3 Teslas cannot achieve unsupervised ...",
+   "source_summary_publisher": "thenextweb.com",
+   "sources": [
+    {
+     "published": "2026-06-10T23:58:00Z",
+     "publisher": "thenextweb.com",
+     "resolved": true,
+     "summary": "Musk calls sleeping through your commute the “acid test” for Tesla FSD. His Austin robotaxis crash four times more often than human drivers, and 4 million HW3 Teslas cannot achieve unsupervised ...",
+     "title": "Musk says the ‘acid test’ for Tesla’s self-driving is sleeping through your commute. His Austin robotaxis crash four times more than humans.",
+     "url": "https://thenextweb.com/news/tesla-fsd-acid-test-sleep-car-musk-robotaxi-reality"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:40Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": "Germany",
+    "model": null,
+    "tags": [
+     {
+      "key": "summon",
+      "label": "Summon mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report concerns diplomatic action over a strike near an embassy, not an automated-driving incident.",
+   "headline": "Germany summons Russian ambassador over strike near Kyiv embassy",
+   "headline_publisher": "Around Prague",
+   "key": "k474",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9tUkl1cWtQMERBNlpjMnRoaGlqVXVuWFd1SXlQbTZSalJ0d3pMYWdmVnVVSFU4a3h2R1FKbGZWckJkcGh2RGRoeEE1U2NoUjU2NzhVM0YxRWZDOS1CbnVkak5BeEFNUTBnaEg1c2t5ekRVZjRjU2JRamNPSzNzc2FkMDV2dkhPbzV1YTZOTG5wN2l1YXdidEhEV05BX3c2ZjFwVUkwUjBZTVY5ejl3ZW9zQUlkQWMwYlVKUA?oc=5",
+     "published": "2026-12-03T23:08:06Z",
+     "publisher": "Around Prague",
+     "resolved": true,
+     "summary": "",
+     "title": "Germany summons Russian ambassador over strike near Kyiv embassy",
+     "url": "https://aroundprague.cz/en/news/war-in-ukraine/berlin-summons-russian-ambassador-after-drone-strike-near-embassy-in-kyiv"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:38Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": "Georgia",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "No automated-driving feature in question. The report centers on one DUI arrest, and the self-driving-car remark is sarcastic commentary rather than a claim about the incident.",
+   "headline": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
+   "headline_publisher": "College Sports Network",
+   "key": "k475",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWlzVDZXVG1ObjBMbExpMnBseVE0YU44aHZwWFVRV2VLbkstVEtSdFNvRmpPc0hTNkdHMXV3cWZMUUk3Y0ZScHQwWEs1ai1nVjVYWlVWSmo5NkN2Vk1PeUotSWZIbWpuVzFHSEJvb0ZDZzN5U1ZPT2J5TVFWRjY4YTItM0hfUFgtVnUtLVFyZzZYUFczUFRaVDBmeEhDT1Fm?oc=5",
+     "published": "2026-12-05T15:52:55Z",
+     "publisher": "College Sports Network",
+     "resolved": true,
+     "summary": "",
+     "title": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
+     "url": "https://collegefootballnetwork.com/clay-travis-mocks-georgia-bulldogs-after-gabe-harris-dui-arrest/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:35Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Other maker (Waymo).",
+   "headline": "Man Gets In Waymo. Then The Self-Driving Car Gets Pulled Over: 'Who Even Gets The Ticket?'",
+   "headline_publisher": "Motor1.com",
+   "key": "k477",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51b3g3bVJ3b2x5X3ZZdWNjRGJRX1A2WWd3d1VwazZ2dEFiWFRYSmU1bkVmQy04V3JPaFUtSHZxbWpFWUdBanRZdW1lNU9NSkVKQWZDWXVDQ25mX3ktYUZXQ2RFX2VoV0U?oc=5",
+     "published": "2026-12-07T05:38:09Z",
+     "publisher": "Motor1.com",
+     "resolved": true,
+     "summary": "",
+     "title": "Man Gets In Waymo. Then The Self-Driving Car Gets Pulled Over: 'Who Even Gets The Ticket?'",
+     "url": "https://www.motor1.com/news/794346/waymo-traffic-ticket/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:06Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": "South Korea",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The reports concern regulatory applications and investigations, not one identifiable incident.",
+   "headline": "Tesla Resubmits FSD Exemption Request to South Korea's Transport Ministry Two Weeks After Rejection — But NHTSA Defect Probe Data Is Missing Again",
+   "headline_publisher": "BigGo Finance",
+   "key": "k478",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla has resubmitted a request to South Korea's Ministry of Land, Infrastructure and Transport for an exemption allowing FSD use in its China-made…",
+   "source_summary_publisher": "BigGo Finance",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SYW9UbjY0NU82RHR3LTRBTTdSanA2Z2NkVmRoTGJTc0wtbGdKalJRajM3WWVtQWZvZVdGZGo1UGRUQV9oNTVtMDgxNDVLUEhMWjgzMHFtN184ZUpBTkItdWdpN3BqcmF4ZnFUU2V3?oc=5",
+     "published": "2026-12-07T08:34:56Z",
+     "publisher": "news.sbs.co.kr",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Re-applies for FSD Approval Two Weeks After Rejection... Omits U.S. Defect Investigation Data Requested by Ministry",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881599"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ydFczanFENlVMTTAzeDhudkREaDBhcXUtMDV0UTJSZXVBNG82NmI5LUdlYmhIVFBadjJJT0Z2UWRIeXBEckpTbVUyNEhuZDNwcFpHWElFaGFUNHUzRkozUEFNYlJ2NGNGWHkzOTZvYi1YakhRVmc?oc=5",
+     "published": "2026-12-07T09:15:00Z",
+     "publisher": "BigGo Finance",
+     "resolved": true,
+     "summary": "Tesla has resubmitted a request to South Korea's Ministry of Land, Infrastructure and Transport for an exemption allowing FSD use in its China-made…",
+     "title": "Tesla Resubmits FSD Exemption Request to South Korea's Transport Ministry Two Weeks After Rejection — But NHTSA Defect Probe Data Is Missing Again",
+     "url": "https://finance.biggo.com/news/1ec982cd-429e-4376-9db5-2cc460a14d2d"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:10Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": null,
+    "model": "Tesla Cybertruck",
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00083",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "driver",
+      "paraphrase": "The owner said FSD was engaged as the truck exited the garage.",
+      "quote": "Today, while my Cybertruck was exiting my garage with FSD (Supervised) engaged",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+      "topic": "automation_engaged"
+     },
+     {
+      "claimant": "driver",
+      "paraphrase": "The owner attributed the crash to FSD.",
+      "quote": "even though FSD caused the crash.",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+      "topic": "cause_or_responsibility"
+     },
+     {
+      "claimant": "other",
+      "paraphrase": "A fellow Cybertruck owner’s proposed rewrite said the driver failed to supervise FSD.",
+      "quote": "I failed to properly supervise FSD and, regrettably, struck the garage structure",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+      "topic": "driver_behavior"
+     },
+     {
+      "claimant": "other",
+      "paraphrase": "A fellow Cybertruck owner’s proposed rewrite placed responsibility on the driver.",
+      "quote": "places full responsibility for the FSD accident on the Cybertruck driver.",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+      "topic": "cause_or_responsibility"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-07T23:51:23Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "collision_with": {
+      "quote": "it struck the garage structure, damaging the exterior mirror.",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "coverage_stage": {
+      "quote": "A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage.",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "engagement_claimed_by": {
+      "quote": "The owner states the truck was in full self-driving mode",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "engagement_status": {
+      "quote": "The owner states the truck was in full self-driving mode",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "incident_date": {
+      "quote": "Today, while my Cybertruck was exiting my garage with FSD (Supervised) engaged, it struck the garage structure, damaging the exterior mirror.",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "incident_type": {
+      "quote": "while my Cybertruck was exiting my garage with FSD (Supervised) engaged",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "location_state_region": {
+      "quote": "A Cybertruck owner from North Carolina",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "responsibility_attributed_to": {
+      "quote": "places full responsibility for the FSD accident on the Cybertruck driver.",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "road_type": {
+      "quote": "while my Cybertruck was exiting my garage",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "system_named": {
+      "quote": "FSD (Supervised) engaged",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "vehicle_make": {
+      "quote": "Tesla is refusing to pay for the damage to his truck",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     },
+     "vehicle_model": {
+      "quote": "my Cybertruck was exiting my garage",
+      "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     }
+    },
+    "narrative": "The owner said the Cybertruck was exiting a garage with FSD (Supervised) engaged when it struck the garage structure and damaged its exterior mirror. The owner said FSD caused the crash and reported that Tesla said the repair would be an out-of-pocket expense. Another Cybertruck owner’s proposed rewrite said the driver had failed to supervise the system and was responsible.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "collision_with": [
+      "fixed_object"
+     ],
+     "coverage_stage": "initial_report",
+     "engagement_claimed_by": [
+      "driver"
+     ],
+     "engagement_status": "claimed",
+     "incident_date": "2026-12-07",
+     "incident_type": "low_speed_or_parking_manoeuvre",
+     "location_state_region": "North Carolina",
+     "responsibility_attributed_to": [
+      "driver"
+     ],
+     "road_type": "parking_lot_or_driveway",
+     "system_named": [
+      "full_self_driving"
+     ],
+     "vehicle_make": "Tesla",
+     "vehicle_model": "Cybertruck"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "A Tesla Cybertruck Owner Says FSD Crashed His Truck & Now Tesla Is Refusing To Accept Responsibility For The Damage. He Adds, “I Immediately Reported The Incident To Tesla, but The Company Said I Have To Pay For The Repairs”",
+   "headline_publisher": "Torque News",
+   "key": "k479",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage. He believes this is Tesla’s responsibility, but the EV maker is refusing to take responsibility.",
+   "source_summary_publisher": "Torque News",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGxsS0VmcHVJWXZuOHM2SGZjVm4tU3A3UlRDa00zZ3pIODM5QVBYUTlzek90M1VmeW9lR3dUUzNHem5vN1VhYzQ4VDZTemlrbDNXa0xNMWI3aEhwa3RDZWg1QUZkcnUyQjBFU1BvRmhIclA1eXlCVllLd1ljTnVoYUIyRXBmUm1NellLREhqY3dVU2pEaFY0Qm9hek0wSE50WTg0N19TeTk0RVJpRnkweExpbDBHQTVCaHRVVkN0ZGQ?oc=5",
+     "published": "2026-12-07T12:24:33Z",
+     "publisher": "Torque News",
+     "resolved": true,
+     "summary": "A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage. He believes this is Tesla’s responsibility, but the EV maker is refusing to take responsibility.",
+     "title": "A Tesla Cybertruck Owner Says FSD Crashed His Truck & Now Tesla Is Refusing To Accept Responsibility For The Damage. He Adds, “I Immediately Reported The Incident To Tesla, but The Company Said I Have To Pay For The Repairs”",
+     "url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-07T23:51:23Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": "China",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The reports describe separate red-light, guardrail-contact, lane-marking and other driving events during China testing, without one clear main incident.",
+   "headline": "Tesla’s FSD V14 rollout hits guardrail scrape and traffic violations in China [Video]",
+   "headline_publisher": "CarNewsChina.com",
+   "key": "k480",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla FSD ran a red light and scraped a guardrail in a China road test. See exactly what went wrong and what it means for the self-driving rollout there.",
+   "source_summary_publisher": "shattered.io",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDhkNll4X3hfeWZxUXVSUzFvX1JjMlNVZGRBV3RIUnlxYl9ucGtPT3NseXdEU1Rnb1M0bmM0WG9zWmo5REg5RFV0eWNJRWVKRzJPS2FQVzkzalE2bjBMRngzWW84UDNCckVNSHlpNmJqM0V5bGFSX01YaGYzTU5oR1FsRGF6Z3lDTF83NzhoWXlFNzMyUG5kNlYtVGpneWlQ?oc=5",
+     "published": "2026-12-07T14:21:00Z",
+     "publisher": "Electric Vehicles",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla FSD Runs Red Light, Scrapes Guardrail in First China Tests",
+     "url": "https://eletric-vehicles.com/tesla/tesla-fsd-runs-red-light-scrapes-guardrail-in-first-china-tests/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjVKSno0ZEdFclQ3ZWl1UWNta2xzSTREUmI5NFNxeEluLTNRTi1SZ3ZfcGZEalI0Wk1pZzZNcXEyTW9GMTFEQkMwWVhrZ1I0a08yc0xZVF81cXUzWGVENjQtTS16VXloMGgyRk9XSlE3OWVrcnkzUGVsd18wWEZ1UnRKcjU3eGJPWno4?oc=5",
+     "published": "2026-12-07T15:04:34Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "Tesla FSD ran a red light and scraped a guardrail in a China road test. See exactly what went wrong and what it means for the self-driving rollout there.",
+     "title": "Tesla FSD China Test: 1 Red Light Run, 1 Guardrail Scrape",
+     "url": "https://shattered.io/tesla-fsd-v14-3-8-red-light-guardrail-china-first-tests-dec-7/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUZLRzlrTXF4RXE0Y3ltLWpnUkwxTHZhblVUcEZzWE9VMDdlX1BHMFAtaFFMTU1qNndiVnRnZzZzOHJycGd3U096NzcwaDZXTXdTUzE5bFdhNkhncmQ1NG1XSFpGc3lFbklLdVlrR2R5QUxFcWdGaGhrSGV3N2V0OVNlM25tekNyajFlM1NDSWFLM0hvZjQ2Y3RsY2QzdU1EYXBfQUhhWHFOWFBGbGdDSllYQQ?oc=5",
+     "published": "2026-12-07T02:48:00Z",
+     "publisher": "CarNewsChina.com",
+     "resolved": true,
+     "summary": "Tesla’s 64,000-yuan (9,600 USD) FSD V14 rollout in China faces scrutiny after footage shows a guardrail scrape and traffic errors.",
+     "title": "Tesla’s FSD V14 rollout hits guardrail scrape and traffic violations in China [Video]",
+     "url": "https://carnewschina.com/2026/12/07/teslas-fsd-v14-rollout-hits-guardrail-scrape-and-traffic-violations-in-china/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZFhCZlVwRjRoQ2xLbUpjcWlhOVFWM1Azckd6cm1ndFZoN2ZLcFBUbjc4OGRCakZqVEVRbEFZSFF6MWZ2di1fUFQtdmpQTndnRVk3dGh6SlJDblpORTc1SlBYdU9pQ3JHZkdyWDhtU3BrQm1JajQ0WVFjSVRjc0o0aEk5czhTYVlvV2dpVkJ2TDg?oc=5",
+     "published": "2026-12-07T21:19:00Z",
+     "publisher": "EVXL.co",
+     "resolved": true,
+     "summary": "A 42HOW Model 3 on FSD v14.3.8 ran a red light and crossed a solid line in Shanghai. Tesla's China page says the driver is always responsible.",
+     "title": "Tesla FSD Ran a Red Light in China, and Tesla Puts It on the Driver",
+     "url": "https://evxl.co/2026/12/07/tesla-fsd-china-red-light-shanghai-42how-driver-responsible/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:29Z"
+  },
+  {
+   "added": "2026-12-07T23:50:50Z",
+   "auto": {
+    "location": "China",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The headline refers to clips of multiple kinds of mistakes rather than one identifiable incident.",
+   "headline": "Tesla's FSD launch in China draws clips of red-light and pillar mistakes",
+   "headline_publisher": "MLQ.ai",
+   "key": "k481",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1dNY1RUQjZ3NFRIZEpnVkNPTkNkSGFYc1k0NVpOVmdpR3JoTFZjc2dnS0pPUFNVUl9qUVUtd0x6d05vNkRfZXRZMEtJMVhqM1ZWYUZ5ZFE2QnBfcHkzd2p1Mll2dGZkOGZyNTBMNkh2MkZBQWNaNVRmOWEwWk1fQmlGcGxSVVBSaHQzbUo4YlJMSlY2M0R3?oc=5",
+     "published": "2026-12-07T20:08:34Z",
+     "publisher": "MLQ.ai",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla's FSD launch in China draws clips of red-light and pillar mistakes",
+     "url": "https://mlq.ai/news/teslas-fsd-launch-in-china-draws-clips-of-red-light-and-pillar-mistakes/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-07T23:51:33Z"
   }
  ],
- "next_id": 83,
- "next_key": 473,
+ "next_id": 84,
+ "next_key": 483,
  "retired": [
   {
    "case_id": "SDI-00061",

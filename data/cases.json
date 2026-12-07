@@ -1,10 +1,165 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00083",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00083.html",
+   "first_reported": "2026-12-07",
+   "last_reported": "2026-12-07",
+   "sort_date": "2026-12-07",
+   "headline": "A Tesla Cybertruck Owner Says FSD Crashed His Truck & Now Tesla Is Refusing To Accept Responsibility For The Damage. He Adds, “I Immediately Reported The Incident To Tesla, but The Company Said I Have To Pay For The Repairs”",
+   "headline_publisher": "Torque News",
+   "source_summary": "A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage. He believes this is Tesla’s responsibility, but the EV maker is refusing to take responsibility.",
+   "source_summary_publisher": "Torque News",
+   "auto": {
+    "model": "Tesla Cybertruck",
+    "location": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The owner said the Cybertruck was exiting a garage with FSD (Supervised) engaged when it struck the garage structure and damaged its exterior mirror. The owner said FSD caused the crash and reported that Tesla said the repair would be an out-of-pocket expense. Another Cybertruck owner’s proposed rewrite said the driver had failed to supervise the system and was responsible.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-07T23:51:23Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": "2026-12-07",
+    "incident_type": "low_speed_or_parking_manoeuvre",
+    "collision_with": [
+     "fixed_object"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Cybertruck",
+    "vehicle_model_year": null,
+    "location_city": null,
+    "location_state_region": "North Carolina",
+    "location_country": null,
+    "road_type": "parking_lot_or_driveway",
+    "time_of_day": null,
+    "system_named": [
+     "full_self_driving"
+    ],
+    "engagement_status": "claimed",
+    "engagement_claimed_by": [
+     "driver"
+    ],
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": [
+     "driver"
+    ],
+    "coverage_stage": "initial_report"
+   },
+   "evidence": {
+    "incident_date": {
+     "quote": "Today, while my Cybertruck was exiting my garage with FSD (Supervised) engaged, it struck the garage structure, damaging the exterior mirror.",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "incident_type": {
+     "quote": "while my Cybertruck was exiting my garage with FSD (Supervised) engaged",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "collision_with": {
+     "quote": "it struck the garage structure, damaging the exterior mirror.",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "vehicle_make": {
+     "quote": "Tesla is refusing to pay for the damage to his truck",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "vehicle_model": {
+     "quote": "my Cybertruck was exiting my garage",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "location_state_region": {
+     "quote": "A Cybertruck owner from North Carolina",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "road_type": {
+     "quote": "while my Cybertruck was exiting my garage",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "system_named": {
+     "quote": "FSD (Supervised) engaged",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "engagement_status": {
+     "quote": "The owner states the truck was in full self-driving mode",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "engagement_claimed_by": {
+     "quote": "The owner states the truck was in full self-driving mode",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "responsibility_attributed_to": {
+     "quote": "places full responsibility for the FSD accident on the Cybertruck driver.",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    },
+    "coverage_stage": {
+     "quote": "A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage.",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "driver",
+     "paraphrase": "The owner said FSD was engaged as the truck exited the garage.",
+     "quote": "Today, while my Cybertruck was exiting my garage with FSD (Supervised) engaged",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "driver",
+     "paraphrase": "The owner attributed the crash to FSD.",
+     "quote": "even though FSD caused the crash.",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+     "topic": "cause_or_responsibility"
+    },
+    {
+     "claimant": "other",
+     "paraphrase": "A fellow Cybertruck owner’s proposed rewrite said the driver failed to supervise FSD.",
+     "quote": "I failed to properly supervise FSD and, regrettably, struck the garage structure",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+     "topic": "driver_behavior"
+    },
+    {
+     "claimant": "other",
+     "paraphrase": "A fellow Cybertruck owner’s proposed rewrite placed responsibility on the driver.",
+     "quote": "places full responsibility for the FSD accident on the Cybertruck driver.",
+     "source_url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+     "topic": "cause_or_responsibility"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Torque News",
+     "title": "A Tesla Cybertruck Owner Says FSD Crashed His Truck & Now Tesla Is Refusing To Accept Responsibility For The Damage. He Adds, “I Immediately Reported The Incident To Tesla, but The Company Said I Have To Pay For The Repairs”",
+     "url": "https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility",
+     "published": "2026-12-07",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00080",
    "maker": "Tesla",
