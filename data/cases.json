@@ -17,8 +17,8 @@
    "source_summary": "A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage. He believes this is Tesla’s responsibility, but the EV maker is refusing to take responsibility.",
    "source_summary_publisher": "Torque News",
    "auto": {
-    "model": "Tesla Cybertruck",
     "location": null,
+    "model": "Tesla Cybertruck",
     "tags": [
      {
       "key": "fsd",

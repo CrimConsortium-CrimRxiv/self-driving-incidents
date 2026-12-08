@@ -24516,9 +24516,9 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "No automated-driving feature in question. The report centers on one DUI arrest, and the self-driving-car remark is sarcastic commentary rather than a claim about the incident.",
+   "exclusion_reason": "No automated-driving feature in question. The reports cover one DUI arrest, but mention self-driving cars only in a sarcastic comment unrelated to the incident.",
    "headline": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
    "headline_publisher": "College Sports Network",
    "key": "k475",
@@ -24535,10 +24535,19 @@
      "summary": "",
      "title": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
      "url": "https://collegefootballnetwork.com/clay-travis-mocks-georgia-bulldogs-after-gabe-harris-dui-arrest/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLU9mZ2lpeWVCbGtPRTNJTmluaWRaUVMyTkViSUluQlFVT0ZHb0FhczNBUmg1XzY3TFJfWk1nWjZBUHU4blNSLXNMbzlOWmU3VjhxUXZfVTdoQkxxZ1JXR2FtWkt6RFdybURoR1pad2NxcDdtSnRleUxNU1h5NElnMVA1ZHF1VExhZ2dRMGRsRTRJZG8wSE9ZaFpvbGYtZw?oc=5",
+     "published": "2026-12-05T20:52:55Z",
+     "publisher": "Yahoo Sports",
+     "resolved": true,
+     "summary": "",
+     "title": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
+     "url": "https://sports.yahoo.com/college-football/articles/every-player-given-self-driving-205255657.html"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-07T23:51:35Z"
+   "updated": "2026-12-08T21:57:34Z"
   },
   {
    "added": "2026-12-07T23:50:50Z",
@@ -24853,16 +24862,16 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Covers several incidents; not split into cases. The headline refers to clips of multiple kinds of mistakes rather than one identifiable incident.",
+   "exclusion_reason": "Covers several incidents; not split into cases. The reports describe several separate FSD-related driving events in China, alongside software-launch coverage.",
    "headline": "Tesla's FSD launch in China draws clips of red-light and pillar mistakes",
    "headline_publisher": "MLQ.ai",
    "key": "k481",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": null,
-   "source_summary_publisher": null,
+   "source_summary": "Tesla's 'Full Self-Driving' software, rebranded locally as 'Tesla Assisted Driving' and sold for ¥64,000 (about $9,600), made it less than three days past…",
+   "source_summary_publisher": "AI Weekly",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1dNY1RUQjZ3NFRIZEpnVkNPTkNkSGFYc1k0NVpOVmdpR3JoTFZjc2dnS0pPUFNVUl9qUVUtd0x6d05vNkRfZXRZMEtJMVhqM1ZWYUZ5ZFE2QnBfcHkzd2p1Mll2dGZkOGZyNTBMNkh2MkZBQWNaNVRmOWEwWk1fQmlGcGxSVVBSaHQzbUo4YlJMSlY2M0R3?oc=5",
@@ -24872,10 +24881,19 @@
      "summary": "",
      "title": "Tesla's FSD launch in China draws clips of red-light and pillar mistakes",
      "url": "https://mlq.ai/news/teslas-fsd-launch-in-china-draws-clips-of-red-light-and-pillar-mistakes/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONi1aNVJlUDNmSnFid2YwZGNKeXN0TFFZTmZzX3Q0Q01pT05TMzhNSVlDWjhVWjBHM3ZpNWFSVlpJMlVNRlJybXQ1aWJBbGNlZDIyQWtqTk1uM0VmNUVhN1QxMnE1Sm5CRENmMlp1S1d2cmtXeEp1NU5MQzYzUUVjQ0QxWjl1bjNPZjJDa0hR?oc=5",
+     "published": "2026-12-08T00:30:10Z",
+     "publisher": "AI Weekly",
+     "resolved": true,
+     "summary": "Tesla's 'Full Self-Driving' software, rebranded locally as 'Tesla Assisted Driving' and sold for ¥64,000 (about $9,600), made it less than three days past…",
+     "title": "Tesla FSD trips over pillars and red lights in China debut",
+     "url": "https://aiweekly.co/alerts/tesla-fsd-trips-over-pillars-and-red-lights-in-china-debut"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-07T23:51:33Z"
+   "updated": "2026-12-08T21:57:31Z"
   }
  ],
  "next_id": 84,
