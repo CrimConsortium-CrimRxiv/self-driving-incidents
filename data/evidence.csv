@@ -1,4 +1,8 @@
 case_id,variable,value,quote,source_url
+SDI-00084,vehicle_make,Tesla,Tesla Autopilot,https://www.law360.com/amp/articles/2564528
+SDI-00084,system_named,autopilot,Tesla Autopilot,https://www.law360.com/amp/articles/2564528
+SDI-00084,responsibility_attributed_to,automation_or_manufacturer,Suit Blames Tesla Autopilot,https://www.law360.com/amp/articles/2564528
+SDI-00084,coverage_stage,legal_proceeding,Suit Blames Tesla Autopilot,https://www.law360.com/amp/articles/2564528
 SDI-00083,incident_date,2026-12-07,"Today, while my Cybertruck was exiting my garage with FSD (Supervised) engaged, it struck the garage structure, damaging the exterior mirror.",https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility
 SDI-00083,incident_type,low_speed_or_parking_manoeuvre,while my Cybertruck was exiting my garage with FSD (Supervised) engaged,https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility
 SDI-00083,collision_with,fixed_object,"it struck the garage structure, damaging the exterior mirror.",https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility

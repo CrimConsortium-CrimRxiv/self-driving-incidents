@@ -1,10 +1,108 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00084",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00084.html",
+   "first_reported": "2026-12-09",
+   "last_reported": "2026-12-09",
+   "sort_date": "2026-12-09",
+   "headline": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
+   "headline_publisher": "Law360",
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "auto": {
+    "model": null,
+    "location": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The headline reports a suit blaming Tesla Autopilot and faulty doors for a fiery crash in Georgia. It provides no further details about the incident or whether Autopilot was in use.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-10T00:55:50Z",
+   "codebook_version": "0.1",
+   "text_basis": "headline",
+   "unsupported_values_removed": 3,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": null,
+    "collision_with": null,
+    "vehicle_make": "Tesla",
+    "vehicle_model": null,
+    "vehicle_model_year": null,
+    "location_city": null,
+    "location_state_region": null,
+    "location_country": null,
+    "road_type": null,
+    "time_of_day": null,
+    "system_named": [
+     "autopilot"
+    ],
+    "engagement_status": null,
+    "engagement_claimed_by": null,
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": [
+     "automation_or_manufacturer"
+    ],
+    "coverage_stage": "legal_proceeding"
+   },
+   "evidence": {
+    "vehicle_make": {
+     "quote": "Tesla Autopilot",
+     "source_url": "https://www.law360.com/amp/articles/2564528"
+    },
+    "system_named": {
+     "quote": "Tesla Autopilot",
+     "source_url": "https://www.law360.com/amp/articles/2564528"
+    },
+    "responsibility_attributed_to": {
+     "quote": "Suit Blames Tesla Autopilot",
+     "source_url": "https://www.law360.com/amp/articles/2564528"
+    },
+    "coverage_stage": {
+     "quote": "Suit Blames Tesla Autopilot",
+     "source_url": "https://www.law360.com/amp/articles/2564528"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "plaintiff_or_plaintiff_lawyer",
+     "paraphrase": "The suit blames Tesla Autopilot and faulty doors for the crash.",
+     "quote": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
+     "source_url": "https://www.law360.com/amp/articles/2564528",
+     "topic": "cause_or_responsibility"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Law360",
+     "title": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
+     "url": "https://www.law360.com/amp/articles/2564528",
+     "published": "2026-12-09",
+     "read_by_coder": "headline"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00083",
    "maker": "Tesla",

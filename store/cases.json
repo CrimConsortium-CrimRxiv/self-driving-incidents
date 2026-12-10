@@ -24894,10 +24894,143 @@
    ],
    "status": "excluded",
    "updated": "2026-12-08T21:57:31Z"
+  },
+  {
+   "added": "2026-12-10T00:55:40Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00084",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "plaintiff_or_plaintiff_lawyer",
+      "paraphrase": "The suit blames Tesla Autopilot and faulty doors for the crash.",
+      "quote": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
+      "source_url": "https://www.law360.com/amp/articles/2564528",
+      "topic": "cause_or_responsibility"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-10T00:55:50Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "coverage_stage": {
+      "quote": "Suit Blames Tesla Autopilot",
+      "source_url": "https://www.law360.com/amp/articles/2564528"
+     },
+     "responsibility_attributed_to": {
+      "quote": "Suit Blames Tesla Autopilot",
+      "source_url": "https://www.law360.com/amp/articles/2564528"
+     },
+     "system_named": {
+      "quote": "Tesla Autopilot",
+      "source_url": "https://www.law360.com/amp/articles/2564528"
+     },
+     "vehicle_make": {
+      "quote": "Tesla Autopilot",
+      "source_url": "https://www.law360.com/amp/articles/2564528"
+     }
+    },
+    "narrative": "The headline reports a suit blaming Tesla Autopilot and faulty doors for a fiery crash in Georgia. It provides no further details about the incident or whether Autopilot was in use.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "headline",
+      "url": "https://www.law360.com/amp/articles/2564528"
+     }
+    ],
+    "text_basis": "headline",
+    "unsupported_values_removed": 3,
+    "values": {
+     "coverage_stage": "legal_proceeding",
+     "responsibility_attributed_to": [
+      "automation_or_manufacturer"
+     ],
+     "system_named": [
+      "autopilot"
+     ],
+     "vehicle_make": "Tesla"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
+   "headline_publisher": "Law360",
+   "key": "k483",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9maWZreHZVeDB3N3pQdnpsU1N6MDQ5dmlRX0llQ0xZV0EtVjlyRExSQmlGYkR5LW0yYUljbUZwbVFqRkNNODJyQTg3YUozNTZHUUl3b1NR0gFWQVVfeXFMT2ZpZmt4dlV4MHc3elB2emxTU3owNDl2aVFfSWVDTFlXQS1WOXJETFJCaUZiRHktbTJhSWNtRnBtUWpGQ004MnJBODdhSjM1NkdRSXdvU1E?oc=5",
+     "published": "2026-12-09T02:24:00Z",
+     "publisher": "Law360",
+     "resolved": true,
+     "summary": "",
+     "title": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
+     "url": "https://www.law360.com/amp/articles/2564528"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-10T00:55:50Z"
+  },
+  {
+   "added": "2026-12-10T00:55:40Z",
+   "auto": {
+    "location": "China",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report describes several separate crashes and roadway violations after Tesla FSD debuted in China, without one event as the main subject.",
+   "headline": "Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China",
+   "headline_publisher": "Futurism on MSN",
+   "key": "k484",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "\"Seen FSD do this where you drive?\" The post Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China appeared first on Futurism.",
+   "source_summary_publisher": "Futurism on MSN",
+   "sources": [
+    {
+     "published": "2026-12-09T10:05:23Z",
+     "publisher": "Futurism on MSN",
+     "resolved": true,
+     "summary": "\"Seen FSD do this where you drive?\" The post Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China appeared first on Futurism.",
+     "title": "Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China",
+     "url": "https://www.msn.com/en-us/news/other/tesla-s-self-driving-cars-get-in-multiple-crashes-immediately-after-debuting-in-china/ar-AA2jdphB"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y3dMMmxJbFRRUnEtQXBaQVplOHk2TEwzd1FncTVxb3RGWDREelhmNmNQbnZ5dkdSTkg3MWNfbzBrZjdfVFFZaTNYc2x1SVdraXNYakpDODI2WXQ0T29qLUFWRUEteGRHcmNSdy1BUkRCb3RUODFRa3RpUXJGZw?oc=5",
+     "published": "2026-12-09T18:05:23Z",
+     "publisher": "Futurism",
+     "resolved": true,
+     "summary": "Tesla's latest attempt to unleash self-driving mode on Chinese streets has drivers going viral for all the wrong reasons.",
+     "title": "Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China",
+     "url": "https://futurism.com/future-society/tesla-self-driving-cars-crashes-china"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-10T00:55:53Z"
   }
  ],
- "next_id": 84,
- "next_key": 483,
+ "next_id": 85,
+ "next_key": 485,
  "retired": [
   {
    "case_id": "SDI-00061",
