@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -17,8 +17,8 @@
    "source_summary": null,
    "source_summary_publisher": null,
    "auto": {
-    "model": null,
     "location": null,
+    "model": null,
     "tags": [
      {
       "key": "autopilot",
@@ -524,7 +524,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00012.html",
    "first_reported": "2026-11-22",
-   "last_reported": "2026-11-24",
+   "last_reported": "2026-12-10",
    "sort_date": "2026-11-22",
    "headline": "Tesla Cybercab Avoids Crash as Another Car Gets Hit in Austin",
    "headline_publisher": "TeslaNorth.com",
@@ -534,6 +534,10 @@
     "location": "Austin",
     "model": "Tesla Cybercab",
     "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
      {
       "key": "robotaxi",
       "label": "Robotaxi mentioned in coverage"
@@ -670,6 +674,13 @@
      "url": "https://shattered.io/tesla-cybercab-red-light-runner-video-one-claim-zero-statements-nov-24/",
      "published": "2026-11-24",
      "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Tesla Oracle",
+     "title": "Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails",
+     "url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/",
+     "published": "2026-12-10",
+     "read_by_coder": "not_read"
     }
    ]
   },

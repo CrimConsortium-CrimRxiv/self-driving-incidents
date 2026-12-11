@@ -4183,6 +4183,10 @@
     "model": "Tesla Cybercab",
     "tags": [
      {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
       "key": "robotaxi",
       "label": "Robotaxi mentioned in coverage"
      }
@@ -4298,7 +4302,7 @@
    "headline_publisher": "TeslaNorth.com",
    "key": "k37",
    "maker": "Tesla",
-   "needs_coding": false,
+   "needs_coding": true,
    "source_summary": "A video circulating on X this weekend captures something that safety advocates have been arguing in spreadsheets for years — rendered in a single, unambiguous clip. A Tesla Cybercab detects an incoming collision and maneuvers clear.",
    "source_summary_publisher": "BASENOR - Tesla Accessories",
    "sources": [
@@ -4337,10 +4341,19 @@
      "summary": "Tesla and Elon Musk shared an Austin video that its original poster says shows a Cybercab stopping while another driver continued.",
      "title": "Tesla Cybercab Avoids Crash as Another Car Gets Hit in Austin",
      "url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnhrNEl0dk1EVEtweDFZUjdoU3hjRkVOWFZyVkZwOHE2VlZKSEJ3clFmdXIxanZlUGlzV1JsV1N0RFBVbXI1LVk5MjVlLWRGakZxUjA5aUFsa3NWZWxRcTRQeWN2N1phVmhzY05jTnl5bkhpSGhIbU5QLTR6SnhIRXVWZ3AzSXpzRXZqcVk2UHN0ZWV5REwxYnU4YkpieDRLVXVwb1NYSzc0aDNDaVM4dEpLcWtXNmEtNk84?oc=5",
+     "published": "2026-12-10T18:01:37Z",
+     "publisher": "Tesla Oracle",
+     "resolved": true,
+     "summary": "A Tesla Cybercab avoids a T-bone accident in Downtown Austin, Texas, as a law-breaking driver crosses a red light at high speed (video).",
+     "title": "Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails",
+     "url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
     }
    ],
    "status": "published",
-   "updated": "2026-11-25T19:58:38Z"
+   "updated": "2026-12-11T03:32:02Z"
   },
   {
    "added": "2026-11-22T17:09:35Z",
@@ -24544,10 +24557,18 @@
      "summary": "",
      "title": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
      "url": "https://sports.yahoo.com/college-football/articles/every-player-given-self-driving-205255657.html"
+    },
+    {
+     "published": "2026-12-05T20:52:55Z",
+     "publisher": "AOL.ca",
+     "resolved": false,
+     "summary": "",
+     "title": "“Every Player Should Be Given a Self-Driving Car”: Clay Travis Mocks Georgia Bulldogs After Gabe Harris’ DUI Arrest",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVWo1cm9zUGlJZ1hGc0xsWVdsZlZHUFczWW1UbEZMODdIMGVyM1labUg0N04yalNGNGI0U0o3eGc0RlEzRkk2Y2wtNkZLb3FDRFFHYndWN0JuVWUxaWlVZnJDWnJ2NkFqeFNEQUpSRkw1bTdIelBxd0lZZmtQanM?oc=5"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-08T21:57:34Z"
+   "updated": "2026-12-11T03:31:45Z"
   },
   {
    "added": "2026-12-07T23:50:50Z",
@@ -25027,10 +25048,120 @@
    ],
    "status": "excluded",
    "updated": "2026-12-10T00:55:53Z"
+  },
+  {
+   "added": "2026-12-11T03:31:45Z",
+   "auto": {
+    "location": "California",
+    "model": null,
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report mentions a Waymo vehicle in a California freeway hit-and-run but gives no specific place or incident date.",
+   "headline": "Waymo Vehicle Involved in Hit-and-Run on California Highway Amid Driverless Freeway Ban",
+   "headline_publisher": "NewsBreak: Local News & Alerts",
+   "key": "k485",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "One of Waymo‘s autonomous vehicles was involved in a hit-and-run on a California freeway, nearly one month after the DMV banned the company’s driverless vehicles from operating on the highway. The ...",
+   "source_summary_publisher": "NewsBreak: Local News & Alerts",
+   "sources": [
+    {
+     "published": "2026-12-08T18:28:56Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": false,
+     "summary": "One of Waymo‘s autonomous vehicles was involved in a hit-and-run on a California freeway, nearly one month after the DMV banned the company’s driverless vehicles from operating on the highway. The ...",
+     "title": "Waymo Vehicle Involved in Hit-and-Run on California Highway Amid Driverless Freeway Ban",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNkw5VG9lR2ZscEMtQ3BuV1dBak1QSENMQmVRYnNjRHZ0V2dqLVVNN1czYUg5a1ZZR2hTTU5wZ0thcmh3b2ZWQVpZSXFJZkhRSTVOa3VYN0NxYVFuTmNLZDlCVjB1V3RmaWcxMnNjbUl2MGFGUUhyZG1hT1NBSUZaOE5QWHpWU0Y0eTl5QTRWaG5kTHp4MDRmQkFydkEyNmU5T01Ia3IwR0dIMVJxZW5OZS1Xa3psVTZ0MWVhMFhZbVpoNHRVbzN3cUhiZ2VWM2hCUE8xOFdrUUs1cjNjVHVmd0s4dlVnc0hf?oc=5"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-11T03:32:08Z"
+  },
+  {
+   "added": "2026-12-11T03:31:45Z",
+   "auto": {
+    "location": "China",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report summarizes several separate incidents involving Tesla's assisted-driving system in China.",
+   "headline": "Tesla's $9,600 FSD crashes within days of China launch",
+   "headline_publisher": "AI Weekly",
+   "key": "k486",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Less than three days after Tesla switched on Full Self-Driving in China on December 4, Weibo filled with clips of the system scraping guardrails, running…",
+   "source_summary_publisher": "AI Weekly",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk9malk3YTJwaHdhaFZDUE9OX28tdE5CeTQ1VHRLYTNyLTZUdFozQzVwLUVuc3BrUTA4dEhqYm1nWkJxajZ2el9Odl9wZmtFYXpfUFJ3X1gzVi1EMjltRjhnOWpxUnN2S3hrNzVMYnJtRWJyRUJIMWpTTzA3aWZLclZTZFU?oc=5",
+     "published": "2026-12-10T03:12:01Z",
+     "publisher": "AI Weekly",
+     "resolved": true,
+     "summary": "Less than three days after Tesla switched on Full Self-Driving in China on December 4, Weibo filled with clips of the system scraping guardrails, running…",
+     "title": "Tesla's $9,600 FSD crashes within days of China launch",
+     "url": "https://aiweekly.co/alerts/teslas-9600-fsd-crashes-within-days-of-china-launch"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-11T03:31:49Z"
+  },
+  {
+   "added": "2026-12-11T03:31:45Z",
+   "auto": {
+    "location": "China",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report describes several separate driving incidents during product testing in China, rather than one identifiable event.",
+   "headline": "Tesla 'Full Self-Driving' Finally Comes To China, And It's Already Crashing Into Things",
+   "headline_publisher": "Jalopnik",
+   "key": "k487",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "The system is running red lights, running into guard rails and pillars, and hitting other cars, all in the first few days of operation.",
+   "source_summary_publisher": "Jalopnik",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTkyTFhkeWZYLW9nVXJDX0JtZkE0VHZiMkFCUGxhUzFNY3EwbWhJeTlQdDV2R2lUNUE4MDFPNFdVMHUxcWllY09TcVg3SURMX2todzltcG8tZzQ3QWJnQ2N1QVpxZjhMMWVwakVEeHdwdUY2d3ViMHhhVW5mdVN0TDdwRl85OHhlSndkUjlVWnByVWM?oc=5",
+     "published": "2026-12-10T15:00:00Z",
+     "publisher": "Jalopnik",
+     "resolved": true,
+     "summary": "The system is running red lights, running into guard rails and pillars, and hitting other cars, all in the first few days of operation.",
+     "title": "Tesla 'Full Self-Driving' Finally Comes To China, And It's Already Crashing Into Things",
+     "url": "https://www.jalopnik.com/2341599/tesla-full-self-driving-comes-to-china-already-crashing/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-11T03:31:51Z"
   }
  ],
  "next_id": 85,
- "next_key": 485,
+ "next_key": 489,
  "retired": [
   {
    "case_id": "SDI-00061",
