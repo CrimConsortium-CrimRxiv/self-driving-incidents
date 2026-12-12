@@ -1,4 +1,13 @@
 case_id,variable,value,quote,source_url
+SDI-00085,incident_date,2026-12-11,this morning,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,incident_type,near_miss_or_erratic_driving,let it pass just feet in front of her.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,vehicle_make,Tesla,A Tesla owner in Dallas,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,location_city,Dallas,A Tesla owner in Dallas,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,road_type,intersection,She had a green left-turn arrow,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,system_named,full_self_driving,FSD (Supervised) v15 engaged,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,engagement_status,claimed,She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,engagement_claimed_by,news_outlet; other,"FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,driver_seat_occupied,yes,The driver never touched the brake,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00084,vehicle_make,Tesla,Tesla Autopilot,https://www.law360.com/amp/articles/2564528
 SDI-00084,system_named,autopilot,Tesla Autopilot,https://www.law360.com/amp/articles/2564528
 SDI-00084,responsibility_attributed_to,automation_or_manufacturer,Suit Blames Tesla Autopilot,https://www.law360.com/amp/articles/2564528
@@ -30,14 +39,19 @@ SDI-00013,vehicle_make,Tesla,A Tesla Model Y owner,https://autos.yahoo.com/ev-an
 SDI-00013,vehicle_model,Model Y,A Tesla Model Y owner,https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-ys-full-self-151848502.html
 SDI-00013,road_type,intersection,in the middle of an intersection,https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-ys-full-self-151848502.html
 SDI-00013,engagement_status,claimed,the Model Y was running FSD version 14.3 on Tesla's Hardware 4 platform when the unexpected stop occurred.,https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-ys-full-self-151848502.html
-SDI-00012,incident_type,near_miss_or_erratic_driving,the Cybercab avoiding the collision,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
-SDI-00012,vehicle_make,Tesla,Tesla Cybercab,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
-SDI-00012,vehicle_model,Cybercab,Tesla Cybercab,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,incident_type,collision,before colliding with another car.,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,collision_with,passenger_vehicle,before colliding with another car.,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,vehicle_make,Tesla,A Tesla Cybercab at an intersection,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,vehicle_model,Cybercab,A Tesla Cybercab at an intersection,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,location_city,Austin,"Downtown Austin, Texas.",https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/
 SDI-00012,location_state_region,Texas,"Downtown Austin, Texas.",https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/
-SDI-00012,road_type,intersection,The 12-second nighttime video shows traffic at a cone-lined intersection from a fixed camera.,https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/
-SDI-00012,time_of_day,night,The 12-second nighttime video shows traffic at a cone-lined intersection from a fixed camera.,https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/
-SDI-00012,system_named,robotaxi_or_driverless_service,Tesla Cybercab Robotaxi,https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/
-SDI-00012,engagement_status,mentioned_only,the recording doesn't establish exactly when its autonomous driving system detected the danger or what prompted its response.,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,road_type,intersection,A Tesla Cybercab at an intersection,https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html
+SDI-00012,time_of_day,night,The 12-second nighttime video shows traffic,https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/
+SDI-00012,system_named,full_self_driving; robotaxi_or_driverless_service,Both Model Y Robotaxis and the Cybercab use Tesla’s Unsupervised Full Self-Driving (FSD) AI vision,https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
+SDI-00012,engagement_status,claimed,"Cybercab’s Unsupervised FSD AI saved itself, its occupants, and the law-breaking citizen by braking much earlier and coming to a full stop.",https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
+SDI-00012,engagement_claimed_by,news_outlet,"Cybercab’s Unsupervised FSD AI saved itself, its occupants, and the law-breaking citizen by braking much earlier and coming to a full stop.",https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
+SDI-00012,responsibility_attributed_to,other_road_user,The blunder of a driver crossing a red light from the right at high speed,https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
+SDI-00012,coverage_stage,initial_report,"A Tesla Cybercab avoids a T-bone accident in Downtown Austin, Texas",https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
 SDI-00011,incident_date,2026-11-19,on Nov. 19,https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/
 SDI-00011,incident_type,collision,struck two activated arrow boards,https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/
 SDI-00011,collision_with,construction_zone_or_equipment,struck two activated arrow boards,https://www.wbiw.com/2026/11/23/brazil-woman-arrested-for-owi-after-tesla-in-self-driving-mode-strikes-construction-equipment-on-i-70/

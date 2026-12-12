@@ -4193,76 +4193,96 @@
     ]
    },
    "case_id": "SDI-00012",
-   "code_attempts": 2,
+   "code_attempts": 3,
    "coding": {
     "claims": [
      {
-      "claimant": "other",
-      "paraphrase": "The original poster described the Cybercab stopping while another driver continued.",
-      "quote": "The Tesla Cybercab Robotaxi stops while the human driver keeps going.",
-      "source_url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/",
+      "claimant": "news_outlet",
+      "paraphrase": "Tesla Oracle says the Cybercab’s Unsupervised FSD braked early and stopped.",
+      "quote": "Cybercab’s Unsupervised FSD AI saved itself, its occupants, and the law-breaking citizen by braking much earlier and coming to a full stop.",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/",
       "topic": "automation_performance"
      },
      {
       "claimant": "news_outlet",
-      "paraphrase": "Yahoo Autos reported that a vehicle entered against the signal, narrowly missed the Cybercab, and collided with another car.",
-      "quote": "another vehicle enters against the traffic signal, narrowly missing the autonomous vehicle before colliding with another car.",
-      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html",
-      "topic": "cause_or_responsibility"
-     },
-     {
-      "claimant": "other",
-      "paraphrase": "A user on X said the human-driven car ran a red light; the report says this is unconfirmed by an official source.",
-      "quote": "A user on X says the human-driven car ran it, but reporting on the clip says no official source has confirmed that.",
-      "source_url": "https://shattered.io/tesla-cybercab-red-light-runner-video-one-claim-zero-statements-nov-24/",
+      "paraphrase": "Tesla Oracle says a driver crossed a red light at high speed.",
+      "quote": "The blunder of a driver crossing a red light from the right at high speed",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/",
       "topic": "cause_or_responsibility"
      },
      {
       "claimant": "news_outlet",
-      "paraphrase": "BASENOR said the human driver in the adjacent vehicle was not paying attention.",
-      "quote": "The human driver in the adjacent vehicle, not paying attention, takes the hit.",
-      "source_url": "https://www.basenor.com/blogs/news/cybercab-dodges-a-crash-while-the-human-next-to-it-doesnt",
-      "topic": "driver_behavior"
+      "paraphrase": "Yahoo Autos says the recording does not establish when the system detected the danger or what prompted the Cybercab’s response.",
+      "quote": "the recording doesn't establish exactly when its autonomous driving system detected the danger or what prompted its response.",
+      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html",
+      "topic": "automation_performance"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "Shattered.io says the red-light claim has not been confirmed by an official source.",
+      "quote": "A user on X says the human-driven car ran it, but reporting on the clip says no official source has confirmed that.",
+      "source_url": "https://shattered.io/tesla-cybercab-red-light-runner-video-one-claim-zero-statements-nov-24/",
+      "topic": "other"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-11-25T19:58:38Z",
+    "coded_at": "2026-12-12T03:25:20Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
-     "engagement_status": {
-      "quote": "the recording doesn't establish exactly when its autonomous driving system detected the danger or what prompted its response.",
+     "collision_with": {
+      "quote": "before colliding with another car.",
       "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html"
      },
+     "coverage_stage": {
+      "quote": "A Tesla Cybercab avoids a T-bone accident in Downtown Austin, Texas",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
+     },
+     "engagement_claimed_by": {
+      "quote": "Cybercab’s Unsupervised FSD AI saved itself, its occupants, and the law-breaking citizen by braking much earlier and coming to a full stop.",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
+     },
+     "engagement_status": {
+      "quote": "Cybercab’s Unsupervised FSD AI saved itself, its occupants, and the law-breaking citizen by braking much earlier and coming to a full stop.",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
+     },
      "incident_type": {
-      "quote": "the Cybercab avoiding the collision",
+      "quote": "before colliding with another car.",
       "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html"
+     },
+     "location_city": {
+      "quote": "Downtown Austin, Texas.",
+      "source_url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/"
      },
      "location_state_region": {
       "quote": "Downtown Austin, Texas.",
       "source_url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/"
      },
+     "responsibility_attributed_to": {
+      "quote": "The blunder of a driver crossing a red light from the right at high speed",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
+     },
      "road_type": {
-      "quote": "The 12-second nighttime video shows traffic at a cone-lined intersection from a fixed camera.",
-      "source_url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/"
+      "quote": "A Tesla Cybercab at an intersection",
+      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html"
      },
      "system_named": {
-      "quote": "Tesla Cybercab Robotaxi",
-      "source_url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/"
+      "quote": "Both Model Y Robotaxis and the Cybercab use Tesla’s Unsupervised Full Self-Driving (FSD) AI vision",
+      "source_url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
      },
      "time_of_day": {
-      "quote": "The 12-second nighttime video shows traffic at a cone-lined intersection from a fixed camera.",
+      "quote": "The 12-second nighttime video shows traffic",
       "source_url": "https://teslanorth.com/2026/11/23/tesla-cybercab-stops-austin-video/"
      },
      "vehicle_make": {
-      "quote": "Tesla Cybercab",
+      "quote": "A Tesla Cybercab at an intersection",
       "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html"
      },
      "vehicle_model": {
-      "quote": "Tesla Cybercab",
+      "quote": "A Tesla Cybercab at an intersection",
       "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/red-light-runner-nearly-hits-154940588.html"
      }
     },
-    "narrative": "Reports describe a video in which a Tesla Cybercab stops as another vehicle continues through an intersection and is struck by a separate car. One report identifies the video as being from downtown Austin at night, while another says the intersection’s location and the recording date are unknown. The red-light claim is attributed to a social-media user and is described as unconfirmed; the reports do not establish whether the Cybercab’s automated system detected or responded to the danger.",
+    "narrative": "Reports describe a video of a Tesla Cybercab stopping at an intersection in Austin while another vehicle continued and a separate vehicle struck it. Tesla Oracle says the Cybercab’s Unsupervised FSD braked and stopped, while Yahoo Autos says the video does not establish what prompted the response. Reports differ in their treatment of the red-light claim, which Shattered.io says has not been confirmed by an official source.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -4280,16 +4300,32 @@
      {
       "basis": "full_text",
       "url": "https://shattered.io/tesla-cybercab-red-light-runner-video-one-claim-zero-statements-nov-24/"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/"
      }
     ],
     "text_basis": "full_text",
-    "unsupported_values_removed": 1,
+    "unsupported_values_removed": 0,
     "values": {
-     "engagement_status": "mentioned_only",
-     "incident_type": "near_miss_or_erratic_driving",
+     "collision_with": [
+      "passenger_vehicle"
+     ],
+     "coverage_stage": "initial_report",
+     "engagement_claimed_by": [
+      "news_outlet"
+     ],
+     "engagement_status": "claimed",
+     "incident_type": "collision",
+     "location_city": "Austin",
      "location_state_region": "Texas",
+     "responsibility_attributed_to": [
+      "other_road_user"
+     ],
      "road_type": "intersection",
      "system_named": [
+      "full_self_driving",
       "robotaxi_or_driverless_service"
      ],
      "time_of_day": "night",
@@ -4302,7 +4338,7 @@
    "headline_publisher": "TeslaNorth.com",
    "key": "k37",
    "maker": "Tesla",
-   "needs_coding": true,
+   "needs_coding": false,
    "source_summary": "A video circulating on X this weekend captures something that safety advocates have been arguing in spreadsheets for years — rendered in a single, unambiguous clip. A Tesla Cybercab detects an incoming collision and maneuvers clear.",
    "source_summary_publisher": "BASENOR - Tesla Accessories",
    "sources": [
@@ -4353,7 +4389,7 @@
     }
    ],
    "status": "published",
-   "updated": "2026-12-11T03:32:02Z"
+   "updated": "2026-12-12T03:25:20Z"
   },
   {
    "added": "2026-11-22T17:09:35Z",
@@ -19662,16 +19698,16 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Covers several incidents; not split into cases. The report discusses several separate robotaxi collisions without one event as its clear main subject.",
-   "headline": "Tesla remote operators keep crashing its ‘Robotaxis,’ data shows",
-   "headline_publisher": "Electrek",
+   "exclusion_reason": "Covers several incidents; not split into cases. The reports summarize several separate Tesla Robotaxi collisions involving remote operators.",
+   "headline": "Every remote-operator takeover in Tesla’s robotaxi crash reports so far ended in a collision",
+   "headline_publisher": "MSN",
    "key": "k351",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": "Two new NHTSA filings show Tesla remote operators crashing its robotaxis. That's five now, and every remote takeover in the data ended in a collision.",
-   "source_summary_publisher": "Electrek",
+   "source_summary": "Five times now, a human working remotely has taken over a Tesla Robotaxi and the car has hit something. In every remote-operator takeover that has appeared in Tesla’s crash reports to federal ...",
+   "source_summary_publisher": "MSN",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBicjRZeS1ya1k4Qkg0d01pVExIWUpUN1MxXzl0Rmk3UWg4SXRKYnJKUXZ5elZlc1I4NkNXQTlLcW5pcS1DMDd0SlZja3RTX0UxSm5lWTU3SGN3U2dTemlnTExqbFpVVjhGN2d3UHdfOEJNVW5GeXVJQmhfeXB2Zw?oc=5",
@@ -19681,10 +19717,18 @@
      "summary": "Two new NHTSA filings show Tesla remote operators crashing its robotaxis. That's five now, and every remote takeover in the data ended in a collision.",
      "title": "Tesla remote operators keep crashing its ‘Robotaxis,’ data shows",
      "url": "https://electrek.co/2026/10/15/tesla-remote-operators-crashing-robotaxis/"
+    },
+    {
+     "published": "2026-10-17T03:20:00Z",
+     "publisher": "MSN",
+     "resolved": true,
+     "summary": "Five times now, a human working remotely has taken over a Tesla Robotaxi and the car has hit something. In every remote-operator takeover that has appeared in Tesla’s crash reports to federal ...",
+     "title": "Every remote-operator takeover in Tesla’s robotaxi crash reports so far ended in a collision",
+     "url": "https://www.msn.com/en-us/autos/general/every-remote-operator-takeover-in-tesla-s-robotaxi-crash-reports-so-far-ended-in-a-collision/ar-AA2er0Gy"
     }
    ],
    "status": "excluded",
-   "updated": "2026-11-22T20:01:45Z"
+   "updated": "2026-12-12T03:25:22Z"
   },
   {
    "added": "2026-11-22T19:24:15Z",
@@ -24919,12 +24963,16 @@
   {
    "added": "2026-12-10T00:55:40Z",
    "auto": {
-    "location": null,
+    "location": "Georgia",
     "model": null,
     "tags": [
      {
       "key": "autopilot",
       "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
      }
     ]
    },
@@ -24983,13 +25031,13 @@
     }
    },
    "exclusion_reason": null,
-   "headline": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
-   "headline_publisher": "Law360",
+   "headline": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
+   "headline_publisher": "Herald Business",
    "key": "k483",
    "maker": "Tesla",
-   "needs_coding": false,
-   "source_summary": null,
-   "source_summary_publisher": null,
+   "needs_coding": true,
+   "source_summary": "The family of a driver and her teenage son who died in a Tesla crash in Georgia has sued the automaker, alleging defects in driver-assistance features including Autopilot.Yonhap News Agency and The At..",
+   "source_summary_publisher": "매일경제",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9maWZreHZVeDB3N3pQdnpsU1N6MDQ5dmlRX0llQ0xZV0EtVjlyRExSQmlGYkR5LW0yYUljbUZwbVFqRkNNODJyQTg3YUozNTZHUUl3b1NR0gFWQVVfeXFMT2ZpZmt4dlV4MHc3elB2emxTU3owNDl2aVFfSWVDTFlXQS1WOXJETFJCaUZiRHktbTJhSWNtRnBtUWpGQ004MnJBODdhSjM1NkdRSXdvU1E?oc=5",
@@ -24999,10 +25047,44 @@
      "summary": "",
      "title": "Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",
      "url": "https://www.law360.com/amp/articles/2564528"
+    },
+    {
+     "published": "2026-12-11T02:00:00Z",
+     "publisher": "The Atlanta Journal-Constitution",
+     "resolved": true,
+     "summary": "The lawsuit from the family of a Georgia father and son who died in a 2024 Tesla crash alleges Autopilot, braking and door systems failed during the wreck.",
+     "title": "Tesla faces wrongful death suit over crash that killed Georgia father and son",
+     "url": "https://www.ajc.com/news/2026/12/tesla-crash-wrongful-death-suit/"
+    },
+    {
+     "published": "2026-12-11T11:39:00Z",
+     "publisher": "Herald Business",
+     "resolved": true,
+     "summary": "The family of two people killed in a traffic accident in the US state of Georgia two years ago has filed a lawsuit against Tesla, alleging that an Autopilot mal ...",
+     "title": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
+     "url": "https://biz.heraldcorp.com/article/10967392"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LczlzeWI5REpyQ3Z3SGZMOC1mRFlScDV5aTk2R1RkcW9rdU9JOF9QQkZzSXY2ajBVcXAzVEY2NmNSbzFGV2MxeW5MT0htcXpMeG1wLVJZUQ?oc=5",
+     "published": "2026-12-12T00:40:39Z",
+     "publisher": "헤럴드경제",
+     "resolved": true,
+     "summary": "The family of two people killed in a traffic accident in the US state of Georgia two years ago has filed a lawsuit against Tesla, alleging that an Autopilot mal…",
+     "title": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
+     "url": "https://mbiz.heraldcorp.com/article/10967392"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CenRKX1pCZ25TNVR0VkpUZi1kY3NTWUpNMEZIUWl2aFdlU2o0RlBjaElhblFSV291R0VXOUFSRGdSUDA2aUFxZEhabGV0ZVk?oc=5",
+     "published": "2026-12-12T00:18:19Z",
+     "publisher": "매일경제",
+     "resolved": true,
+     "summary": "The family of a driver and her teenage son who died in a Tesla crash in Georgia has sued the automaker, alleging defects in driver-assistance features including Autopilot.Yonhap News Agency and The At..",
+     "title": "After Trusting Autopilot... Family Sues Tesla over U.S. Crash That Killed Mother and Son",
+     "url": "https://www.mk.co.kr/en/world/12232523"
     }
    ],
    "status": "published",
-   "updated": "2026-12-10T00:55:50Z"
+   "updated": "2026-12-12T03:24:43Z"
   },
   {
    "added": "2026-12-10T00:55:40Z",
@@ -25158,10 +25240,187 @@
    ],
    "status": "excluded",
    "updated": "2026-12-11T03:31:51Z"
+  },
+  {
+   "added": "2026-12-12T03:24:15Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00085",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "other",
+      "paraphrase": "The vehicle's owner said FSD was engaged while his wife was driving.",
+      "quote": "She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+      "topic": "automation_engaged"
+     },
+     {
+      "claimant": "other",
+      "paraphrase": "The vehicle's owner said the car braked and stopped as the SUV crossed in front.",
+      "quote": "Her car saw it, braked from 20 mph to a full stop, and let it pass just feet in front of her.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+      "topic": "automation_performance"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report says the dashcam indicator showed FSD remained engaged.",
+      "quote": "FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+      "topic": "automation_engaged"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-12T03:25:01Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "driver_seat_occupied": {
+      "quote": "The driver never touched the brake",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "engagement_claimed_by": {
+      "quote": "FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "engagement_status": {
+      "quote": "She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "incident_date": {
+      "quote": "this morning",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "incident_type": {
+      "quote": "let it pass just feet in front of her.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "location_city": {
+      "quote": "A Tesla owner in Dallas",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "road_type": {
+      "quote": "She had a green left-turn arrow",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "system_named": {
+      "quote": "FSD (Supervised) v15 engaged",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "vehicle_make": {
+      "quote": "A Tesla owner in Dallas",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     }
+    },
+    "narrative": "A Tesla in Dallas approached a left turn as an SUV reportedly ran a red light and crossed in front of it; no collision is reported. The owner said FSD was engaged and that the car braked to a stop, while the report says the dashcam indicator showed FSD remained engaged.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "driver_seat_occupied": "yes",
+     "engagement_claimed_by": [
+      "news_outlet",
+      "other"
+     ],
+     "engagement_status": "claimed",
+     "incident_date": "2026-12-11",
+     "incident_type": "near_miss_or_erratic_driving",
+     "location_city": "Dallas",
+     "road_type": "intersection",
+     "system_named": [
+      "full_self_driving"
+     ],
+     "vehicle_make": "Tesla"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
+   "headline_publisher": "Not a Tesla App",
+   "key": "k490",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla highlights FSD v15 braking to a stop as an SUV ran a red light. Tesla is using its main X account to show what Full Self-Driving (Supervised) v15 does when another driver makes a dangerous ...",
+   "source_summary_publisher": "TESLARATI",
+   "sources": [
+    {
+     "published": "2026-12-11T15:59:00Z",
+     "publisher": "TESLARATI",
+     "resolved": true,
+     "summary": "Tesla highlights FSD v15 braking to a stop as an SUV ran a red light. Tesla is using its main X account to show what Full Self-Driving (Supervised) v15 does when another driver makes a dangerous ...",
+     "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
+     "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2xBTlFMT2pZU01CeGFJbjB1WVhORGpQaVBBM2ZqbUZtTTJDMUZ5M2RuVWQyR1VleWNHa3pRNWVjS0lxQk40OXB0VmZJejJkWHB6T3VScUZUeEdPUTFxbkJmQzVCRDZ4SnJhdF9Udy1aN1hNN1pDQnZ1ZEVSWWFIYk0xTU9uclkxNVVmSnVUTVpqNTNCUWQ1eUJiVzZDRU9FRHpPOGNHSWZXVlRoYVBSOVZB?oc=5",
+     "published": "2026-12-11T22:17:00Z",
+     "publisher": "Not a Tesla App",
+     "resolved": true,
+     "summary": "FSD v15 stopped a Tesla on a green arrow as an SUV ran a red light in Dallas, preventing a T-bone crash the driver never saw coming.",
+     "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
+     "url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-12T03:25:01Z"
+  },
+  {
+   "added": "2026-12-12T03:24:15Z",
+   "auto": {
+    "location": "Miami",
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report covers fleet mileage and a service launch, not a specific incident or whether automation was involved in one.",
+   "headline": "Tesla Robotaxi Counter Hits 12 Million Miles as Cybercab Debuts in Miami",
+   "headline_publisher": "Yahoo Autos",
+   "key": "k491",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla Robotaxi hit 12 million estimated miles on Dec. 10, 2026, as the Cybercab launched in Miami at $5 per ride.",
+   "source_summary_publisher": "Yahoo Autos",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdzdkdzd0YWZhMHlBRTBVOHlvbXNFdF9xRXJKenJpR0hXSlBSNU85QU9jTFE3WVFYRFBWRk1QLWU2RkVySUZ1OGZUVVlBRnl5eGhlNmhCcGJKMlF3aFJTbFNwUk50bnVUZ05uVEJYaVp1SnFfY2NHZzhXYUlqejdsMFVzdEl0Z2MtTy0tYzcxYmx1ZU4tZTU2VDZ0U1B1Zw?oc=5",
+     "published": "2026-12-11T19:03:54Z",
+     "publisher": "Yahoo Autos",
+     "resolved": true,
+     "summary": "Tesla Robotaxi hit 12 million estimated miles on Dec. 10, 2026, as the Cybercab launched in Miami at $5 per ride.",
+     "title": "Tesla Robotaxi Counter Hits 12 Million Miles as Cybercab Debuts in Miami",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-robotaxi-counter-hits-12-190354603.html"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-12T03:25:03Z"
   }
  ],
- "next_id": 85,
- "next_key": 489,
+ "next_id": 86,
+ "next_key": 493,
  "retired": [
   {
    "case_id": "SDI-00061",
