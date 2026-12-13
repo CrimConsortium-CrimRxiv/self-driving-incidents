@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -17,8 +17,8 @@
    "source_summary": "Tesla highlights FSD v15 braking to a stop as an SUV ran a red light. Tesla is using its main X account to show what Full Self-Driving (Supervised) v15 does when another driver makes a dangerous ...",
    "source_summary_publisher": "TESLARATI",
    "auto": {
-    "model": null,
     "location": null,
+    "model": null,
     "tags": [
      {
       "key": "fsd",
@@ -146,19 +146,186 @@
    ]
   },
   {
+   "case_id": "SDI-00086",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00086.html",
+   "first_reported": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "sort_date": "2026-12-10",
+   "headline": "Ten Years After Autopilot Killed Gao Yaning, Tesla Returns to China Even Worse",
+   "headline_publisher": "flyingpenguin",
+   "source_summary": "A Tesla on “Full Self-Driving” in China this week tried to push through a bollard as if it wasn’t there. Ten years ago a Tesla on Autopilot in China drove into the back of a high visibility road ...",
+   "source_summary_publisher": "flyingpenguin",
+   "auto": {
+    "model": null,
+    "location": "China",
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The report says a Tesla Model S struck a road sweeper on an expressway at Handan on January 20, 2016, and one person died. It describes the Tesla as being on Autopilot, while also reporting that Tesla said it had no way of knowing whether the feature was on. The report says the car did not detect the truck ahead.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-13T02:03:01Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 1,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": "collision",
+    "collision_with": [
+     "other"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Model S",
+    "vehicle_model_year": null,
+    "location_city": "Handan",
+    "location_state_region": null,
+    "location_country": "China",
+    "road_type": "highway_or_freeway",
+    "time_of_day": null,
+    "system_named": [
+     "autopilot"
+    ],
+    "engagement_status": "claimed",
+    "engagement_claimed_by": [
+     "news_outlet"
+    ],
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": 1,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": [
+     "automation_or_manufacturer"
+    ],
+    "coverage_stage": "retrospective"
+   },
+   "evidence": {
+    "incident_type": {
+     "quote": "hit the sweeper",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "collision_with": {
+     "quote": "hit the sweeper",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "vehicle_make": {
+     "quote": "Gao’s Model S",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "vehicle_model": {
+     "quote": "Gao’s Model S",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "location_city": {
+     "quote": "at Handan",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "location_country": {
+     "quote": "in China",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "road_type": {
+     "quote": "on the expressway at Handan",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "system_named": {
+     "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "engagement_status": {
+     "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "engagement_claimed_by": {
+     "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "fatalities": {
+     "quote": "23-year-old [name] died.",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "responsibility_attributed_to": {
+     "quote": "Ten Years After Autopilot Killed [name]",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    },
+    "coverage_stage": {
+     "quote": "As an immediate outspoken critic of “driverless” crashes as proof of dangerous fraud in 2016, I have covered Tesla deaths here for a decade.",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "The report says the Tesla was on Autopilot when it struck the road sweeper.",
+     "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "manufacturer",
+     "paraphrase": "Tesla said it could not determine whether Autopilot was on.",
+     "quote": "no way of knowing” whether his Autopilot was on",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+     "topic": "other"
+    },
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "The report says the 2016 car did not detect the truck ahead.",
+     "quote": "The 2016 car was blind to a giant high visibility truck on the highway in front of it.",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+     "topic": "automation_performance"
+    },
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "The headline attributes the death to Autopilot.",
+     "quote": "Ten Years After Autopilot Killed [name]",
+     "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+     "topic": "cause_or_responsibility"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "flyingpenguin",
+     "title": "Ten Years After Autopilot Killed Gao Yaning, Tesla Returns to China Even Worse",
+     "url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+     "published": "2026-12-10",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
+  {
    "case_id": "SDI-00084",
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00084.html",
    "first_reported": "2026-12-09",
    "last_reported": "2026-12-12",
    "sort_date": "2026-12-09",
-   "headline": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
-   "headline_publisher": "Herald Business",
+   "headline": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
+   "headline_publisher": "Drive Tesla Canada",
    "source_summary": "The family of a driver and her teenage son who died in a Tesla crash in Georgia has sued the automaker, alleging defects in driver-assistance features including Autopilot.Yonhap News Agency and The At..",
    "source_summary_publisher": "매일경제",
    "auto": {
     "location": "Georgia",
-    "model": null,
+    "model": "Tesla Model 3",
     "tags": [
      {
       "key": "autopilot",
@@ -270,6 +437,34 @@
      "publisher": "헤럴드경제",
      "title": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
      "url": "https://mbiz.heraldcorp.com/article/10967392",
+     "published": "2026-12-12",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "news.sbs.co.kr",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008889883",
+     "published": "2026-12-12",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "SBS 뉴스",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889904",
+     "published": "2026-12-12",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "SBS News",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889904",
+     "published": "2026-12-12",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Drive Tesla Canada",
+     "title": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
+     "url": "https://driveteslacanada.ca/news/tesla-second-lawsuit-georgia-model-3-crash-autopilot-doors/",
      "published": "2026-12-12",
      "read_by_coder": "not_read"
     }

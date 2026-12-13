@@ -1,11 +1,16 @@
 case_id,publisher,title,url,published,read_by_coder
 SDI-00085,TESLARATI,Watch Tesla FSD v15 dodge a T-bone crash from a red light runner,https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/,2026-12-11,full_text
 SDI-00085,Not a Tesla App,Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO],https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video,2026-12-11,full_text
+SDI-00086,flyingpenguin,"Ten Years After Autopilot Killed Gao Yaning, Tesla Returns to China Even Worse",https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/,2026-12-10,full_text
 SDI-00084,Law360,"Suit Blames Tesla Autopilot, Faulty Doors For Fiery Ga. Crash",https://www.law360.com/amp/articles/2564528,2026-12-09,headline
 SDI-00084,The Atlanta Journal-Constitution,Tesla faces wrongful death suit over crash that killed Georgia father and son,https://www.ajc.com/news/2026/12/tesla-crash-wrongful-death-suit/,2026-12-11,not_read
 SDI-00084,Herald Business,"Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",https://biz.heraldcorp.com/article/10967392,2026-12-11,not_read
 SDI-00084,매일경제,After Trusting Autopilot... Family Sues Tesla over U.S. Crash That Killed Mother and Son,https://www.mk.co.kr/en/world/12232523,2026-12-12,not_read
 SDI-00084,헤럴드경제,"Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",https://mbiz.heraldcorp.com/article/10967392,2026-12-12,not_read
+SDI-00084,news.sbs.co.kr,Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction,https://news.sbs.co.kr/amp/news.amp?news_id=N1008889883,2026-12-12,not_read
+SDI-00084,SBS 뉴스,Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction,https://news.sbs.co.kr/english/article.do?news_id=N1008889904,2026-12-12,not_read
+SDI-00084,SBS News,Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction,https://news.sbs.co.kr/english/article.do?news_id=N1008889904,2026-12-12,not_read
+SDI-00084,Drive Tesla Canada,Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire,https://driveteslacanada.ca/news/tesla-second-lawsuit-georgia-model-3-crash-autopilot-doors/,2026-12-12,not_read
 SDI-00083,Torque News,"A Tesla Cybertruck Owner Says FSD Crashed His Truck & Now Tesla Is Refusing To Accept Responsibility For The Damage. He Adds, “I Immediately Reported The Incident To Tesla, but The Company Said I Have To Pay For The Repairs”",https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility,2026-12-07,full_text
 SDI-00080,Attack of the Fanboy,Tesla full self-driving hits pillar in garage: What happened?,https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/,2026-12-01,full_text
 SDI-00013,YAHOO!,"Tesla Model Y's Full Self-Driving Stops Dead at Green Light, Owner Forced To Accelerate Through Intersection",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-model-ys-full-self-151848502.html,2026-11-22,full_text

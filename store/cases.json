@@ -24964,7 +24964,7 @@
    "added": "2026-12-10T00:55:40Z",
    "auto": {
     "location": "Georgia",
-    "model": null,
+    "model": "Tesla Model 3",
     "tags": [
      {
       "key": "autopilot",
@@ -24977,7 +24977,7 @@
     ]
    },
    "case_id": "SDI-00084",
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": {
     "claims": [
      {
@@ -25031,11 +25031,11 @@
     }
    },
    "exclusion_reason": null,
-   "headline": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
-   "headline_publisher": "Herald Business",
+   "headline": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
+   "headline_publisher": "Drive Tesla Canada",
    "key": "k483",
    "maker": "Tesla",
-   "needs_coding": true,
+   "needs_coding": false,
    "source_summary": "The family of a driver and her teenage son who died in a Tesla crash in Georgia has sued the automaker, alleging defects in driver-assistance features including Autopilot.Yonhap News Agency and The At..",
    "source_summary_publisher": "매일경제",
    "sources": [
@@ -25081,10 +25081,45 @@
      "summary": "The family of a driver and her teenage son who died in a Tesla crash in Georgia has sued the automaker, alleging defects in driver-assistance features including Autopilot.Yonhap News Agency and The At..",
      "title": "After Trusting Autopilot... Family Sues Tesla over U.S. Crash That Killed Mother and Son",
      "url": "https://www.mk.co.kr/en/world/12232523"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmpzRjI5RVZFQl9hOFFDalA0aThnaTV1dnFOMWl4MUhoNUpSbkxIR1cwN2xyRGYxMk8wTzZSZkhOZ2gzZkpzQmZBT0MyelBfd3Rra1RYVmxQdDl5N21pdmVIeV9QVVd5ZF9ZckMxdFdLNGZwaThtQ2E0VS0xd1p0QXBmenFtNkNoQlpKWUUtUnBNUTJhekZR?oc=5",
+     "published": "2026-12-12T16:47:00Z",
+     "publisher": "Drive Tesla Canada",
+     "resolved": true,
+     "summary": "A second federal lawsuit alleges Tesla's Autopilot and door releases played a part in a fatal 2024 Model 3 fire in Georgia that killed a father and his son.",
+     "title": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
+     "url": "https://driveteslacanada.ca/news/tesla-second-lawsuit-georgia-model-3-crash-autopilot-doors/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FU1BKZGJwY2h6T1I5WHpCdkVQemZHb1VZd255S2RjR3JmMHZtb2NiN2U2Z0VuUHRjOUdXbUlyZ2plc215XzFHcG5pNjFaT193ZEs0SzRmMWdXSHE3SlJoM1hOelFjdw?oc=5",
+     "published": "2026-12-12T04:50:00Z",
+     "publisher": "news.sbs.co.kr",
+     "resolved": true,
+     "summary": "state of Georgia two years ago that resulted in two deaths, the bereaved family has filed a lawsuit against Tesla, claiming that an Autopilot malfunction led to the fatal crash.",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008889883"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0weVBDZnRVbjNUMXJJXzU2S0JnZ21VYlFmMXROR3Z6RDFmODhjYUI5aGlad1RSaV92REp4c3MtYWNLTHBTWU91MWdEeXNnVjlhRXE0djF4aTJIUDRjU0x0bDNJUTZBRndTLVBlUUNn0gFmQVVfeXFMTjVyWW0yVl8tbUVJOS14Z0ptQ281UThuQzdzazh2MHMyVlFXTDM3ZVl5MjdORVlVZ2ZpeUFfM0dEUDZQWUZGOGR1a2staDlWS0dZRTAtdTItclF3dmNvX0pIcGZLWF9n?oc=5",
+     "published": "2026-12-12T05:53:14Z",
+     "publisher": "SBS 뉴스",
+     "resolved": true,
+     "summary": "The bereaved families have filed a lawsuit against Tesla, claiming that a malfunction of its Autopilot system caused a traffic accident that killed two people in Georgia, USA, two years ago.",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889904"
+    },
+    {
+     "published": "2026-12-12T06:53:00Z",
+     "publisher": "SBS News",
+     "resolved": true,
+     "summary": "The bereaved families have filed a lawsuit against Tesla, claiming that a malfunction of its Autopilot system caused a traffic accident that killed two people in Georgia, USA, two years ago.",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889904"
     }
    ],
    "status": "published",
-   "updated": "2026-12-12T03:24:43Z"
+   "updated": "2026-12-13T02:03:26Z"
   },
   {
    "added": "2026-12-10T00:55:40Z",
@@ -25394,9 +25429,9 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Not about one identifiable incident. The report covers fleet mileage and a service launch, not a specific incident or whether automation was involved in one.",
+   "exclusion_reason": "Not about one identifiable incident. The reports cover Robotaxi mileage and a service launch, not a specific incident.",
    "headline": "Tesla Robotaxi Counter Hits 12 Million Miles as Cybercab Debuts in Miami",
    "headline_publisher": "Yahoo Autos",
    "key": "k491",
@@ -25413,14 +25448,336 @@
      "summary": "Tesla Robotaxi hit 12 million estimated miles on Dec. 10, 2026, as the Cybercab launched in Miami at $5 per ride.",
      "title": "Tesla Robotaxi Counter Hits 12 Million Miles as Cybercab Debuts in Miami",
      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-robotaxi-counter-hits-12-190354603.html"
+    },
+    {
+     "published": "2026-12-11T19:03:54Z",
+     "publisher": "Gadget Review",
+     "resolved": false,
+     "summary": "Tesla Robotaxi hit 12 million estimated miles on Dec. 10, 2026, as the Cybercab launched in Miami at $5 per ride.",
+     "title": "Tesla Robotaxi Counter Hits 12 Million Miles as Cybercab Debuts in Miami",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSW12aExRUWtLTm05cnZ4SF9Hd0J6dXdBTG14dEhxWFNIVWREbENFYm11M21BMFI4R3JQb3hjUzhIWnNsTGdpaEVvNDlWSGtPbjZ2STMtLUtFR3VFZmFweWd4endaUE9HNG5PQTFxTmw1Z3VxMVAwbVVTX3B3WmRER0hNc0taM1dLcHgyMHpXTF85NmNWQ2t4YjZXYjRoVnBVYmNr?oc=5"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-12T03:25:03Z"
+   "updated": "2026-12-13T02:03:29Z"
+  },
+  {
+   "added": "2026-12-13T02:02:19Z",
+   "auto": {
+    "location": "China",
+    "model": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00086",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report says the Tesla was on Autopilot when it struck the road sweeper.",
+      "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+      "topic": "automation_engaged"
+     },
+     {
+      "claimant": "manufacturer",
+      "paraphrase": "Tesla said it could not determine whether Autopilot was on.",
+      "quote": "no way of knowing” whether his Autopilot was on",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+      "topic": "other"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report says the 2016 car did not detect the truck ahead.",
+      "quote": "The 2016 car was blind to a giant high visibility truck on the highway in front of it.",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+      "topic": "automation_performance"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The headline attributes the death to Autopilot.",
+      "quote": "Ten Years After Autopilot Killed [name]",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/",
+      "topic": "cause_or_responsibility"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-13T02:03:01Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "collision_with": {
+      "quote": "hit the sweeper",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "coverage_stage": {
+      "quote": "As an immediate outspoken critic of “driverless” crashes as proof of dangerous fraud in 2016, I have covered Tesla deaths here for a decade.",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "engagement_claimed_by": {
+      "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "engagement_status": {
+      "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "fatalities": {
+      "quote": "23-year-old [name] died.",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "incident_type": {
+      "quote": "hit the sweeper",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "location_city": {
+      "quote": "at Handan",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "location_country": {
+      "quote": "in China",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "responsibility_attributed_to": {
+      "quote": "Ten Years After Autopilot Killed [name]",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "road_type": {
+      "quote": "on the expressway at Handan",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "system_named": {
+      "quote": "a Tesla on Autopilot in China drove into the back of a high visibility road sweeper",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "vehicle_make": {
+      "quote": "Gao’s Model S",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     },
+     "vehicle_model": {
+      "quote": "Gao’s Model S",
+      "source_url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     }
+    },
+    "narrative": "The report says a Tesla Model S struck a road sweeper on an expressway at Handan on January 20, 2016, and one person died. It describes the Tesla as being on Autopilot, while also reporting that Tesla said it had no way of knowing whether the feature was on. The report says the car did not detect the truck ahead.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 1,
+    "values": {
+     "collision_with": [
+      "other"
+     ],
+     "coverage_stage": "retrospective",
+     "engagement_claimed_by": [
+      "news_outlet"
+     ],
+     "engagement_status": "claimed",
+     "fatalities": 1,
+     "incident_type": "collision",
+     "location_city": "Handan",
+     "location_country": "China",
+     "responsibility_attributed_to": [
+      "automation_or_manufacturer"
+     ],
+     "road_type": "highway_or_freeway",
+     "system_named": [
+      "autopilot"
+     ],
+     "vehicle_make": "Tesla",
+     "vehicle_model": "Model S"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Ten Years After Autopilot Killed Gao Yaning, Tesla Returns to China Even Worse",
+   "headline_publisher": "flyingpenguin",
+   "key": "k493",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "A Tesla on “Full Self-Driving” in China this week tried to push through a bollard as if it wasn’t there. Ten years ago a Tesla on Autopilot in China drove into the back of a high visibility road ...",
+   "source_summary_publisher": "flyingpenguin",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXBxSnJ2Q1YtTUZGZ0JSNHNLMGJXWnZpNVNIUGh3bFllWGNHbXA2eU5NQ3BCNlFQRGxZS2RUUnFDVXBtY0NQTW5seGtWVkZyb3hiQ01HTHl5SmU4SmFPTXI2REJqcGVheWxKRlBUM1NaLW9kWFpPajRFNGhIb2xlWERXMDhubUVqLUtBc25RV2w4UzQwQ1V6c05iblNZWDM2ZndpaDdXUU94N0FC?oc=5",
+     "published": "2026-12-10T09:44:38Z",
+     "publisher": "flyingpenguin",
+     "resolved": true,
+     "summary": "A Tesla on “Full Self-Driving” in China this week tried to push through a bollard as if it wasn’t there. Ten years ago a Tesla on Autopilot in China drove into the back of a high visibility road ...",
+     "title": "Ten Years After Autopilot Killed Gao Yaning, Tesla Returns to China Even Worse",
+     "url": "https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-13T02:03:01Z"
+  },
+  {
+   "added": "2026-12-13T02:02:19Z",
+   "auto": {
+    "location": "Miami",
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report covers a Cybercab service launch and pricing, not an identifiable incident.",
+   "headline": "Tesla Cybercab Hits Miami at $5 a Ride, Fleet Unstated",
+   "headline_publisher": "shattered.io",
+   "key": "k494",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla Cybercab Miami rides opened Dec. 10 at a $5 fare in Wynwood, Miami Beach and Doral. Fleet size and fare length remain unconfirmed.",
+   "source_summary_publisher": "shattered.io",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW5IOFVvMXpjWVBKcU1PRVV5ZWZidG10ZUJiT2tlb3llWE41SVhYSWQtbWgzWmVfNFhwTjQtSDB5LVRWZnpaYV9wbzRIOTdyY0ZnbWFrYjI3bndBVEpXQVc3c25fRjdSeEZsOWxmMUI2czNZRjdla21EZ0REUndlc0tMekc1a0JYNjQ1YjBiVVY?oc=5",
+     "published": "2026-12-12T04:00:49Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "Tesla Cybercab Miami rides opened Dec. 10 at a $5 fare in Wynwood, Miami Beach and Doral. Fleet size and fare length remain unconfirmed.",
+     "title": "Tesla Cybercab Hits Miami at $5 a Ride, Fleet Unstated",
+     "url": "https://shattered.io/tesla-cybercab-miami-5-dollar-rides-fleet-size-unconfirmed-dec-12/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-13T02:02:29Z"
+  },
+  {
+   "added": "2026-12-13T02:02:19Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Other maker (Verne).",
+   "headline": "Rimac’s Innocent Robotaxi Just Got Absolutely Wrecked By An Audi",
+   "headline_publisher": "CarBuzz",
+   "key": "k496",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Another robotaxi crash! But this time there's a major plot twist - find out why the robotaxi isn't to blame.",
+   "source_summary_publisher": "CarBuzz",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BY1k0dW5WeHE5SGlFVERrdWZRNElZd0pyYl82cHVONVlCU0VIMy1pYWJKenZHS2ozR1hoY2dsZXlXY2s3djB0VWxvQVQtenNKZmc3TDBiYXY4RWpIT2pmSW5KYkRxWG1zSElmbFNn?oc=5",
+     "published": "2026-12-12T19:00:11Z",
+     "publisher": "CarBuzz",
+     "resolved": true,
+     "summary": "Another robotaxi crash! But this time there's a major plot twist - find out why the robotaxi isn't to blame.",
+     "title": "Rimac’s Innocent Robotaxi Just Got Absolutely Wrecked By An Audi",
+     "url": "https://carbuzz.com/rimac-robotaxi-crash-video-december-2026/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-13T02:02:41Z"
+  },
+  {
+   "added": "2026-12-13T02:02:19Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The article discusses a book and statistics, mentioning a self-driving-car collision only as an example.",
+   "headline": "“Seen the Self-Driving Car Crash Video? Whoa, Shocking”... Why People Don’t Trust Statistics [Book]",
+   "headline_publisher": "매일경제",
+   "key": "k497",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "In the United States, self-driving cars have a crash rate 50% lower than conventional vehicles. Even so, one in five Americans believe self-driving cars should never be trusted. Shocking incidents tha..",
+   "source_summary_publisher": "매일경제",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1S3ZoS0NWMGh1N0RWbE1KeFh1ODVMSEZSak40dUg3SnlDUHNlMWtHX3JHQ3gzbVZURWpaVzJ3VVdoamJkZUVESDRUSlU0MFg1dnc?oc=5",
+     "published": "2026-12-12T21:18:14Z",
+     "publisher": "매일경제",
+     "resolved": true,
+     "summary": "In the United States, self-driving cars have a crash rate 50% lower than conventional vehicles. Even so, one in five Americans believe self-driving cars should never be trusted. Shocking incidents tha..",
+     "title": "“Seen the Self-Driving Car Crash Video? Whoa, Shocking”... Why People Don’t Trust Statistics [Book]",
+     "url": "https://www.mk.co.kr/en/culture/12232739"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-13T02:02:44Z"
+  },
+  {
+   "added": "2026-12-13T02:02:19Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report is about a rental-program launch, not an identifiable incident.",
+   "headline": "Turo Tesla FSD Rental: Oct. 28 Launch, 1-Month Trial",
+   "headline_publisher": "shattered.io",
+   "key": "k498",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Turo now lets US renters book Teslas with verified FSD (Supervised). See how verification works, who is liable, and what hosts get free.",
+   "source_summary_publisher": "shattered.io",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVd1dFFBbnBwWEpUQlo2WmlHYjNsbXdZcWNuR19lTXlrUmFQSXUwSkhVMkxwYkZiVUxNRGtGa2ZRQU4wVzV3cXludndDa200aWwxRm0ySmFDVVFLRnBiTE5VUE50M1ZFaXh4UzhQcWsxbUxNTE9zWVljRFpiV1lFTzEwRl9JRzQ5WFc4YjFqYVpFOWc?oc=5",
+     "published": "2026-12-13T00:18:53Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "Turo now lets US renters book Teslas with verified FSD (Supervised). See how verification works, who is liable, and what hosts get free.",
+     "title": "Turo Tesla FSD Rental: Oct. 28 Launch, 1-Month Trial",
+     "url": "https://shattered.io/turo-tesla-fsd-supervised-rental-oct-28-one-month-host-trial-dec-13/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-13T02:02:26Z"
   }
  ],
- "next_id": 86,
- "next_key": 493,
+ "next_id": 87,
+ "next_key": 499,
  "retired": [
   {
    "case_id": "SDI-00061",

@@ -8,6 +8,19 @@ SDI-00085,system_named,full_self_driving,FSD (Supervised) v15 engaged,https://ww
 SDI-00085,engagement_status,claimed,She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00085,engagement_claimed_by,news_outlet; other,"FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00085,driver_seat_occupied,yes,The driver never touched the brake,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00086,incident_type,collision,hit the sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,collision_with,other,hit the sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,vehicle_make,Tesla,Gao’s Model S,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,vehicle_model,Model S,Gao’s Model S,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,location_city,Handan,at Handan,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,location_country,China,in China,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,road_type,highway_or_freeway,on the expressway at Handan,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,system_named,autopilot,a Tesla on Autopilot in China drove into the back of a high visibility road sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,engagement_status,claimed,a Tesla on Autopilot in China drove into the back of a high visibility road sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,engagement_claimed_by,news_outlet,a Tesla on Autopilot in China drove into the back of a high visibility road sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,fatalities,1,23-year-old [name] died.,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,responsibility_attributed_to,automation_or_manufacturer,Ten Years After Autopilot Killed [name],https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
+SDI-00086,coverage_stage,retrospective,"As an immediate outspoken critic of “driverless” crashes as proof of dangerous fraud in 2016, I have covered Tesla deaths here for a decade.",https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
 SDI-00084,vehicle_make,Tesla,Tesla Autopilot,https://www.law360.com/amp/articles/2564528
 SDI-00084,system_named,autopilot,Tesla Autopilot,https://www.law360.com/amp/articles/2564528
 SDI-00084,responsibility_attributed_to,automation_or_manufacturer,Suit Blames Tesla Autopilot,https://www.law360.com/amp/articles/2564528
