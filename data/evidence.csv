@@ -1,4 +1,18 @@
 case_id,variable,value,quote,source_url
+SDI-00087,incident_date,2026-12-13,A white pickup truck collided with a Tesla Cybercab this Sunday morning,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,incident_type,collision,A white pickup truck collided with a Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,collision_with,passenger_vehicle,A white pickup truck collided with a Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,vehicle_make,Tesla,A Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,vehicle_model,Cybercab,A Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,location_city,Miami,in downtown Miami,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,location_state_region,Florida,Under Florida law,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
+SDI-00087,road_type,intersection,The accident occurred at the intersection of Northwest 7th Avenue and 19th Street,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,system_named,robotaxi_or_driverless_service,Tesla Cybercab robotaxi,https://www.cubaheadlines.com/articles/348070
+SDI-00087,engagement_status,mentioned_only,The crash also raises questions about the role of the Cybercab's automated driving system.,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
+SDI-00087,injuries,0,No injuries were reported,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,police_action,citation_issued,the police issued a citation to the driver of the van,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
+SDI-00087,responsibility_attributed_to,other_road_user,police say the Cybercab was making a left turn when the white pickup truck made an improper left turn and crashed into it.,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
+SDI-00087,coverage_stage,initial_report,A Tesla Cybercab and a pickup truck collided,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
 SDI-00085,incident_date,2026-12-11,this morning,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00085,incident_type,near_miss_or_erratic_driving,let it pass just feet in front of her.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00085,vehicle_make,Tesla,A Tesla owner in Dallas,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
@@ -123,17 +137,17 @@ SDI-00017,driver_condition_mentioned,asleep_or_drowsy; not_supervising,the woman
 SDI-00017,criminal_charges,Careless driving,The Tesla driver faces a careless driving charge,https://www.cbc.ca/news/canada/ottawa/self-driving-vehicle-ottawa-highway-417-9.7417941
 SDI-00017,criminal_case_stage,charged,The Tesla driver faces a careless driving charge,https://www.cbc.ca/news/canada/ottawa/self-driving-vehicle-ottawa-highway-417-9.7417941
 SDI-00017,coverage_stage,initial_report,Police charge driver for being asleep at the wheel of self-driving car,https://www.cbc.ca/news/canada/ottawa/self-driving-vehicle-ottawa-highway-417-9.7417941
-SDI-00014,incident_date,2026-11-04,"a serious November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic, and Jeep Cherokee",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,incident_type,collision,a serious November 4 collision in Pleasant Grove,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,collision_with,passenger_vehicle,"a serious November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic, and Jeep Cherokee",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,vehicle_make,Tesla,a Tesla moving out of the path of a speeding vehicle,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00014,incident_date,2026-11-04,a serious November 4 collision in Pleasant Grove,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00014,incident_type,collision,before crashing into another vehicle near an intersection.,https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/
+SDI-00014,vehicle_make,Tesla,a Tesla driven by her brother's friend,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
 SDI-00014,location_city,Pleasant Grove,"the incident occurred in Pleasant Grove, Utah",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
 SDI-00014,location_state_region,Utah,"the incident occurred in Pleasant Grove, Utah",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,location_country,United States,"the incident occurred in Pleasant Grove, Utah",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,system_named,unspecified,"The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,engagement_status,claimed,"The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,engagement_claimed_by,other,"The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
-SDI-00014,injuries,1,the Camry driver was described as being in extremely critical condition,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00014,location_country,United States,"in Pleasant Grove, Utah",https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00014,road_type,intersection,crashing into another vehicle near an intersection.,https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/
+SDI-00014,system_named,full_self_driving,whether its Full Self-Driving (FSD) feature helped,https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/
+SDI-00014,injuries,1,the Camry driver was described as being in extremely critical condition.,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00014,persons_harmed,other_vehicle_occupant,the Camry driver was described as being in extremely critical condition.,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00014,coverage_stage,initial_report,A series of videos circulating on X appears to show a Tesla moving out of the path of a speeding vehicle,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
 SDI-00018,incident_date,2026-11-03,At 4:17 a.m. on November 3,https://contreras-law.com/articles/south-el-monte-ca-tesla-crash-self-driving-mode-hydrant-santa-anita-ave
 SDI-00018,incident_type,collision,A Tesla had crashed into a hydrant,https://contreras-law.com/articles/south-el-monte-ca-tesla-crash-self-driving-mode-hydrant-santa-anita-ave
 SDI-00018,collision_with,fixed_object,crashed into a hydrant,https://contreras-law.com/articles/south-el-monte-ca-tesla-crash-self-driving-mode-hydrant-santa-anita-ave

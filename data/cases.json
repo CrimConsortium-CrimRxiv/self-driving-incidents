@@ -1,10 +1,241 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00087",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00087.html",
+   "first_reported": "2026-12-13",
+   "last_reported": "2026-12-14",
+   "sort_date": "2026-12-13",
+   "headline": "Just three days after its premiere in Miami, they collide with a Tesla robotaxi, and the police clarify who caused the accident",
+   "headline_publisher": "CiberCuba",
+   "source_summary": "A pickup truck collided with a Tesla Cybercab after making an improper turn, according to Miami police. The accident occurred three days after the commercial launch of these robotaxis and did not result in any injuries.",
+   "source_summary_publisher": "CiberCuba",
+   "auto": {
+    "model": "Tesla Robotaxi",
+    "location": "Miami",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "Reports say a Tesla Cybercab and a pickup truck collided at the intersection of Northwest 7th Avenue and 19th Street in Miami on Sunday morning. Police said the Cybercab was turning from the correct lane and the pickup truck made an improper left turn; the pickup driver was cited. No injuries were reported, and coverage raises questions about the automated driving system without saying whether it was engaged.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-14T01:56:53Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": "2026-12-13",
+    "incident_type": "collision",
+    "collision_with": [
+     "passenger_vehicle"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Cybercab",
+    "vehicle_model_year": null,
+    "location_city": "Miami",
+    "location_state_region": "Florida",
+    "location_country": null,
+    "road_type": "intersection",
+    "time_of_day": null,
+    "system_named": [
+     "robotaxi_or_driverless_service"
+    ],
+    "engagement_status": "mentioned_only",
+    "engagement_claimed_by": null,
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": 0,
+    "persons_harmed": null,
+    "police_action": "citation_issued",
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": [
+     "other_road_user"
+    ],
+    "coverage_stage": "initial_report"
+   },
+   "evidence": {
+    "incident_date": {
+     "quote": "A white pickup truck collided with a Tesla Cybercab this Sunday morning",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "incident_type": {
+     "quote": "A white pickup truck collided with a Tesla Cybercab",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "collision_with": {
+     "quote": "A white pickup truck collided with a Tesla Cybercab",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "vehicle_make": {
+     "quote": "A Tesla Cybercab",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "vehicle_model": {
+     "quote": "A Tesla Cybercab",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "location_city": {
+     "quote": "in downtown Miami",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "location_state_region": {
+     "quote": "Under Florida law",
+     "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+    },
+    "road_type": {
+     "quote": "The accident occurred at the intersection of Northwest 7th Avenue and 19th Street",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "system_named": {
+     "quote": "Tesla Cybercab robotaxi",
+     "source_url": "https://www.cubaheadlines.com/articles/348070"
+    },
+    "engagement_status": {
+     "quote": "The crash also raises questions about the role of the Cybercab's automated driving system.",
+     "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+    },
+    "injuries": {
+     "quote": "No injuries were reported",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "police_action": {
+     "quote": "the police issued a citation to the driver of the van",
+     "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+    },
+    "responsibility_attributed_to": {
+     "quote": "police say the Cybercab was making a left turn when the white pickup truck made an improper left turn and crashed into it.",
+     "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+    },
+    "coverage_stage": {
+     "quote": "A Tesla Cybercab and a pickup truck collided",
+     "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "police",
+     "paraphrase": "Police said the pickup truck made an improper left turn and collided with the Cybercab, which was turning left.",
+     "quote": "police say the Cybercab was making a left turn when the white pickup truck made an improper left turn and crashed into it.",
+     "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/",
+     "topic": "cause_or_responsibility"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "WSVN",
+     "title": "Cybercab and pickup truck collide in downtown Miami; no injuries reported",
+     "url": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-crash/",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "cedarnews.net",
+     "title": "Crash between Cybercab and vehicle in downtown Miami, Florida leaves debris on street - WSVN 7News",
+     "url": "https://cedarnews.net/newstasks/1277882/crash-between-cybercab-vehicle-downtown-miami-florida/",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Wisevoter",
+     "title": "Tesla Cybercab Collides With Pickup Truck in Downtown Miami Crash",
+     "url": "https://wisevoter.com/world/us/fl/miami/2026/12/13/tesla-cybercab-pickup-crash-downtown-miami",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Cuba Headlines",
+     "title": "Tesla Robotaxi Collision in Miami: Police Clarify Fault in Accident",
+     "url": "https://www.cubaheadlines.com/articles/348070",
+     "published": "2026-12-13",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Hoodline",
+     "title": "Miami Cybercab Collides With Pickup Truck Days After $5 Robotaxi Launch",
+     "url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/",
+     "published": "2026-12-13",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "NBC 6 South Florida",
+     "title": "Pickup truck makes improper turn, collides with Cybercab in Miami, police say",
+     "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NeoTeo",
+     "title": "Tesla Cybercab crash in Miami: police account",
+     "url": "https://www.neoteo.com/en/tesla-cybercab-and-pickup-collide-in-miami",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "CiberCuba",
+     "title": "Just three days after its premiere in Miami, they collide with a Tesla robotaxi, and the police clarify who caused the accident",
+     "url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi",
+     "published": "2026-12-13",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "BASENOR",
+     "title": "Austin Police Clear Cybercab After Pickup Truck Made Improper Turn",
+     "url": "https://www.basenor.com/blogs/news/austin-police-clear-cybercab-after-pickup-truck-made-improper-turn",
+     "published": "2026-12-13",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Electric Vehicles",
+     "title": "Tesla Cybercab Hit in Miami by Pickup Making Improper Left Turn",
+     "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-hit-in-miami-by-pickup-making-improper-left-turn/",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "WPEC",
+     "title": "'More fake news': Elon Musk rips Miami Cybercab crash coverage, defends Tesla",
+     "url": "https://cbs12.com/news/local/elon-musk-blasts-fake-news-after-pickup-truck-strikes-tesla-cybercab-miami-nbc6-media-coverage-consumer-reports-customer-satisfaction-autonomous-vehicles-florida-news-december-13-2026",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "cedarnews.net",
+     "title": "Elon Musk rips Miami Cybercab crash coverage, defends Tesla — ‘More fake news’",
+     "url": "https://cedarnews.net/newstasks/1279630/elon-musk-rips-miami-cybercab-crash-coverage/",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Hoodline",
+     "title": "Tesla Cybercab Crashes With Pickup Truck in Miami",
+     "url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/",
+     "published": "2026-12-13",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "CubaHeadlines",
+     "title": "Tesla Robotaxi Collision in Miami: Police Clarify Fault in Accident",
+     "url": "https://www.cubaheadlines.com/articles/348070",
+     "published": "2026-12-14",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00085",
    "maker": "Tesla",
@@ -157,8 +388,8 @@
    "source_summary": "A Tesla on “Full Self-Driving” in China this week tried to push through a bollard as if it wasn’t there. Ten years ago a Tesla on Autopilot in China drove into the back of a high visibility road ...",
    "source_summary_publisher": "flyingpenguin",
    "auto": {
-    "model": null,
     "location": "China",
+    "model": null,
     "tags": [
      {
       "key": "autopilot",
@@ -317,10 +548,10 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00084.html",
    "first_reported": "2026-12-09",
-   "last_reported": "2026-12-12",
+   "last_reported": "2026-12-13",
    "sort_date": "2026-12-09",
-   "headline": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
-   "headline_publisher": "Drive Tesla Canada",
+   "headline": "A Georgia Father and His 14-Year-Old Son Died in a Tesla Model 3 on U.S. 319 — Now a Second Federal Suit Blames Autopilot and the Doors",
+   "headline_publisher": "The Auto Wire",
    "source_summary": "The family of a driver and her teenage son who died in a Tesla crash in Georgia has sued the automaker, alleging defects in driver-assistance features including Autopilot.Yonhap News Agency and The At..",
    "source_summary_publisher": "매일경제",
    "auto": {
@@ -466,6 +697,20 @@
      "title": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
      "url": "https://driveteslacanada.ca/news/tesla-second-lawsuit-georgia-model-3-crash-autopilot-doors/",
      "published": "2026-12-12",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Auto Wire on MSN",
+     "title": "A Georgia father and his 14-year-old son died in a Tesla Model 3 on US 319 — now a second federal suit blames autopilot and the doors",
+     "url": "https://www.msn.com/en-us/autos/electric-cars/a-georgia-father-and-his-14-year-old-son-died-in-a-tesla-model-3-on-us-319-now-a-second-federal-suit-blames-autopilot-and-the-doors/ar-AA2jrSeU",
+     "published": "2026-12-13",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Auto Wire",
+     "title": "A Georgia Father and His 14-Year-Old Son Died in a Tesla Model 3 on U.S. 319 — Now a Second Federal Suit Blames Autopilot and the Doors",
+     "url": "https://theautowire.com/2026/12/13/tesla-model-3-lawsuit-georgia-thomas-county-crash-doors/",
+     "published": "2026-12-13",
      "read_by_coder": "not_read"
     }
    ]
@@ -1889,63 +2134,57 @@
      }
     ]
    },
-   "narrative": "Reports describe a video said to show a Tesla moving aside as a speeding car approached before a collision in Pleasant Grove on November 4, 2026. A social media user said the Tesla was in self-driving mode and that it moved to avoid the approaching car. The report says available police information did not identify a Tesla as involved or confirm that its system performed the maneuver; the Camry driver was described as being in extremely critical condition.",
+   "narrative": "Reports describe footage that appears to show a Tesla moving aside as a speeding car approached and then crashed into another vehicle near an intersection in Utah. A social-media account claimed the Tesla was in self-driving mode and that the feature detected the approaching car. The reports say available police information did not identify a Tesla as one of the vehicles involved or confirm that its system initiated the movement.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-02T08:02:10Z",
+   "coded_at": "2026-12-14T01:58:01Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
-   "unsupported_values_removed": 0,
+   "unsupported_values_removed": 4,
    "merged_ids": [],
    "variables": {
     "incident_date": "2026-11-04",
     "incident_type": "collision",
-    "collision_with": [
-     "passenger_vehicle"
-    ],
+    "collision_with": null,
     "vehicle_make": "Tesla",
     "vehicle_model": null,
     "vehicle_model_year": null,
     "location_city": "Pleasant Grove",
     "location_state_region": "Utah",
     "location_country": "United States",
-    "road_type": null,
+    "road_type": "intersection",
     "time_of_day": null,
     "system_named": [
-     "unspecified"
+     "full_self_driving"
     ],
-    "engagement_status": "claimed",
-    "engagement_claimed_by": [
-     "other"
-    ],
+    "engagement_status": null,
+    "engagement_claimed_by": null,
     "driver_seat_occupied": null,
     "driver_condition_mentioned": null,
     "fatalities": null,
     "injuries": 1,
-    "persons_harmed": null,
+    "persons_harmed": [
+     "other_vehicle_occupant"
+    ],
     "police_action": null,
     "criminal_charges": null,
     "criminal_case_stage": null,
     "civil_litigation": null,
     "regulator_involved": null,
     "responsibility_attributed_to": null,
-    "coverage_stage": null
+    "coverage_stage": "initial_report"
    },
    "evidence": {
     "incident_date": {
-     "quote": "a serious November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic, and Jeep Cherokee",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
-    },
-    "incident_type": {
      "quote": "a serious November 4 collision in Pleasant Grove",
      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
     },
-    "collision_with": {
-     "quote": "a serious November 4 collision in Pleasant Grove involving a Toyota Camry, Honda Civic, and Jeep Cherokee",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
+    "incident_type": {
+     "quote": "before crashing into another vehicle near an intersection.",
+     "source_url": "https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/"
     },
     "vehicle_make": {
-     "quote": "a Tesla moving out of the path of a speeding vehicle",
+     "quote": "a Tesla driven by her brother's friend",
      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
     },
     "location_city": {
@@ -1957,45 +2196,35 @@
      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
     },
     "location_country": {
-     "quote": "the incident occurred in Pleasant Grove, Utah",
+     "quote": "in Pleasant Grove, Utah",
      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
+    },
+    "road_type": {
+     "quote": "crashing into another vehicle near an intersection.",
+     "source_url": "https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/"
     },
     "system_named": {
-     "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
-    },
-    "engagement_status": {
-     "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
-    },
-    "engagement_claimed_by": {
-     "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
+     "quote": "whether its Full Self-Driving (FSD) feature helped",
+     "source_url": "https://sundayguardianlive.com/trending/watch-video-teslas-self-driving-feature-appears-to-detect-speeding-car-moments-before-fatal-utah-crash-dashcam-footage-sparks-debate-online-322529/"
     },
     "injuries": {
-     "quote": "the Camry driver was described as being in extremely critical condition",
+     "quote": "the Camry driver was described as being in extremely critical condition.",
+     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
+    },
+    "persons_harmed": {
+     "quote": "the Camry driver was described as being in extremely critical condition.",
+     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
+    },
+    "coverage_stage": {
+     "quote": "A series of videos circulating on X appears to show a Tesla moving out of the path of a speeding vehicle",
      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html"
     }
    },
    "claims": [
     {
-     "claimant": "other",
-     "paraphrase": "A social media user said the Tesla was in self-driving mode during the event.",
-     "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html",
-     "topic": "automation_engaged"
-    },
-    {
-     "claimant": "other",
-     "paraphrase": "The social media user said the Tesla detected the approaching car and moved aside.",
-     "quote": "The Tesla, on self-driving, sees the approaching car coming from behind at excessive speed and moves out of the way",
-     "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html",
-     "topic": "automation_performance"
-    },
-    {
      "claimant": "news_outlet",
-     "paraphrase": "The report said available police information did not identify a Tesla among the vehicles or confirm that its system performed the maneuver.",
-     "quote": "the available police information does not identify a Tesla as one of the vehicles involved or confirm that its autonomous driving system performed an emergency evasive maneuver",
+     "paraphrase": "The report said available police information did not identify a Tesla as involved or confirm that its system made an evasive maneuver.",
+     "quote": "the available police information does not identify a Tesla as one of the vehicles involved or confirm that its autonomous driving system performed an emergency evasive maneuver.",
      "source_url": "https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html",
      "topic": "automation_performance"
     }
@@ -2007,6 +2236,13 @@
      "url": "https://www.freepressjournal.in/tech/viral-video-tesla-appears-to-dodge-speeding-car-moments-before-fatal-crash-in-utah-self-driving-tech-gets-credit",
      "published": "2026-11-13",
      "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "CNN-News18",
+     "title": "Watch: Tesla Appears To Dodge Speeding Car Before Fatal Utah Crash, Internet Praises FSD",
+     "url": "https://www.news18.com/viral/watch-tesla-appears-to-dodge-speeding-car-before-fatal-utah-crash-internet-praises-fsd-ws-l-10425694.html",
+     "published": "2026-11-14",
+     "read_by_coder": "summary"
     },
     {
      "publisher": "The Sunday Guardian",
