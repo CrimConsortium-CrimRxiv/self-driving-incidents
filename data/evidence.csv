@@ -1,27 +1,31 @@
 case_id,variable,value,quote,source_url
-SDI-00087,incident_date,2026-12-13,A white pickup truck collided with a Tesla Cybercab this Sunday morning,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,incident_type,collision,A white pickup truck collided with a Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,collision_with,passenger_vehicle,A white pickup truck collided with a Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,vehicle_make,Tesla,A Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,vehicle_model,Cybercab,A Tesla Cybercab,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,location_city,Miami,in downtown Miami,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,location_state_region,Florida,Under Florida law,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
-SDI-00087,road_type,intersection,The accident occurred at the intersection of Northwest 7th Avenue and 19th Street,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,system_named,robotaxi_or_driverless_service,Tesla Cybercab robotaxi,https://www.cubaheadlines.com/articles/348070
-SDI-00087,engagement_status,mentioned_only,The crash also raises questions about the role of the Cybercab's automated driving system.,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
-SDI-00087,injuries,0,No injuries were reported,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,police_action,citation_issued,the police issued a citation to the driver of the van,https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi
-SDI-00087,responsibility_attributed_to,other_road_user,police say the Cybercab was making a left turn when the white pickup truck made an improper left turn and crashed into it.,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
-SDI-00087,coverage_stage,initial_report,A Tesla Cybercab and a pickup truck collided,https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/
-SDI-00085,incident_date,2026-12-11,this morning,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,incident_type,near_miss_or_erratic_driving,let it pass just feet in front of her.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,vehicle_make,Tesla,A Tesla owner in Dallas,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,location_city,Dallas,A Tesla owner in Dallas,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,road_type,intersection,She had a green left-turn arrow,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,system_named,full_self_driving,FSD (Supervised) v15 engaged,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00087,incident_date,2026-12-13,"on Sunday, December 13",https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,incident_type,collision,crashed into a Tesla Cybercab,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,collision_with,passenger_vehicle,A pickup truck,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,vehicle_make,Tesla,Tesla Cybercab,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,vehicle_model,Cybercab,Tesla Cybercab,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,location_city,Miami,in Miami,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,location_country,United States,in downtown Miami,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,road_type,intersection,at Northwest Seventh Avenue and 19th Street,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,time_of_day,daytime,on Sunday morning,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,system_named,robotaxi_or_driverless_service,the company's purpose-built robotaxi,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,engagement_status,under_investigation,neither has been reported,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,injuries,0,No injuries were reported.,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,police_action,citation_issued,The pickup driver was cited,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,responsibility_attributed_to,other_road_user,the pickup driver made an improper left turn and struck it,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,coverage_stage,initial_report,"A Tesla Cybercab, the company's purpose-built robotaxi, collided with a white pickup truck",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00085,incident_date,2026-12-11,My wife was almost T-boned this morning,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,incident_type,near_miss_or_erratic_driving,FSD v15 prevented his wife from being T-boned when a white SUV ran a red light.,https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video
+SDI-00085,vehicle_make,Tesla,A Tesla owner in Dallas says FSD v15 kept his wife from getting T-boned this week.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,location_city,Dallas,A Tesla owner in Dallas says FSD v15 kept his wife from getting T-boned this week.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,road_type,intersection,She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,time_of_day,daytime,My wife was almost T-boned this morning,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,system_named,full_self_driving,She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00085,engagement_status,claimed,She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,engagement_claimed_by,news_outlet; other,"FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
-SDI-00085,driver_seat_occupied,yes,The driver never touched the brake,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,engagement_claimed_by,news_outlet; other,The Dashcam’s Self-Driving indicator showed that FSD remained engaged throughout.,https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video
+SDI-00085,driver_seat_occupied,yes,The driver never touched the brake — she didn’t even see the SUV coming,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
+SDI-00085,responsibility_attributed_to,other_road_user,his wife from being T-boned when a white SUV ran a red light.,https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video
+SDI-00085,coverage_stage,initial_report,Tesla FSD v15 Brakes for SUV Running Red Light in Dallas [VIDEO],https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video
 SDI-00086,incident_type,collision,hit the sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
 SDI-00086,collision_with,other,hit the sweeper,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
 SDI-00086,vehicle_make,Tesla,Gao’s Model S,https://www.flyingpenguin.com/ten-years-after-autopilot-killed-gao-yaning-tesla-returns-to-china-even-worse/
@@ -51,6 +55,19 @@ SDI-00083,engagement_status,claimed,The owner states the truck was in full self-
 SDI-00083,engagement_claimed_by,driver,The owner states the truck was in full self-driving mode,https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility
 SDI-00083,responsibility_attributed_to,driver,places full responsibility for the FSD accident on the Cybertruck driver.,https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility
 SDI-00083,coverage_stage,initial_report,A Cybertruck owner says his truck crashed into a wall while autonomously pulling out of his garage.,https://www.torquenews.com/11826/tesla-cybertruck-owner-says-fsd-crashed-his-truck-now-tesla-refusing-accept-responsibility
+SDI-00088,incident_date,2026-12,last week,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,incident_type,near_miss_or_erratic_driving,The car obstructed traffic flow while it self-maneuvered around a car pulling out of a parking spot.,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,vehicle_make,Tesla,Tesla driver,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,location_city,Vancouver,Seymour Street in downtown Vancouver,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,location_state_region,British Columbia,The Vancouver incident is the latest in a series of similar traffic stops involving Tesla drivers in B.C.,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,location_country,Canada,Under the B.C. government’s rules on automated vehicles,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,road_type,urban_or_suburban_street,Seymour Street in downtown Vancouver,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,system_named,full_self_driving,Tesla’s Full Self-Driving (FSD) system,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,engagement_status,claimed,the Section 144 ticket appears to address the driver’s use of FSD,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,engagement_claimed_by,news_outlet,the Section 144 ticket appears to address the driver’s use of FSD,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,driver_condition_mentioned,distracted; not_supervising,This driver’s hands were not touching the steering wheel for 2 blocks while driver on the phone.,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,police_action,citation_issued,Vancouver police gave a Tesla driver a $368 ticket for driving without due care,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
+SDI-00088,coverage_stage,initial_report,Police in Vancouver have ticketed another Tesla driver,https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/
 SDI-00080,incident_type,low_speed_or_parking_manoeuvre,the car was trying to park itself when it hit the pillar,https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/
 SDI-00080,collision_with,fixed_object,scraped against a concrete pillar,https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/
 SDI-00080,vehicle_make,Tesla,A Dallas woman who had owned her Tesla for less than two months,https://attackofthefanboy.com/social-media/a-dallas-woman-praised-her-new-tesla-for-driving-itself-and-called-it-the-best-thing-that-ever-happened-to-her-then-it-backed-into-a-pole/

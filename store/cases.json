@@ -24981,7 +24981,7 @@
     ]
    },
    "case_id": "SDI-00084",
-   "code_attempts": 3,
+   "code_attempts": 4,
    "coding": {
     "claims": [
      {
@@ -25137,10 +25137,27 @@
      "summary": "Magarret Smith's 2021 Tesla Model 3 left the road north of Thomasville in Thomas County, Georgia, on Dec. 23, 2024, hit a pecan tree in an orchard near Coolidge and burned with Smith, 35, and his ...",
      "title": "A Georgia Father and His 14-Year-Old Son Died in a Tesla Model 3 on U.S. 319 — Now a Second Federal Suit Blames Autopilot and the Doors",
      "url": "https://theautowire.com/2026/12/13/tesla-model-3-lawsuit-georgia-thomas-county-crash-doors/"
+    },
+    {
+     "published": "2026-12-14T09:05:11Z",
+     "publisher": "Law & Crime on MSN",
+     "resolved": true,
+     "summary": "A 2021 Tesla Model 3 erupted in flames after crashing into a pecan tree, trapping a father and son inside who burned to death because its electronic doors would not open, a federal lawsuit alleges.",
+     "title": "Tesla accelerator jumps from 0% to 100% on autopilot before plowing into pecan tree and trapping dad and 14-year-old son inside burning car: lawsuit",
+     "url": "https://www.msn.com/en-us/autos/general/tesla-accelerator-jumps-from-0-to-100-on-autopilot-before-plowing-into-pecan-tree-and-trapping-dad-and-14-year-old-son-inside-burning-car-lawsuit/ar-AA2jwWog"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPMEsyMDNpYVZZZkRyVUYwUDBjWnN5eG5qUmVIZjRvc3BEWTdLV1Y0bnA5WWpWVHdiZDJZcGJwd19sSmprSzlDa3RIOEdwanFVN1F1OGtaQ2xrLUVneEZ2TEVwWXZYSUVWZTJWRmY1bTVIdEVxSUdXS0M3WTBZZWVXUHZMLUE1Y29xcmV6RXRwZjByNG9mci0xUjU0QWNBNlNLRnRvY0twU0poel9RUUlpNnFreWRXVmpMckVWTlFIU09XTTZRY2ZXWXhjeFlrNWF6clpGVUhCdkRXWGxtRTNUZllveS1LcEpKUnk2LW5DQkNrYmVuSjFsOTVyU1Uwck1ER0EwTjQ5NFpJT2xFcEdTQWdTa0FwUUVKYUpuM0Z4UUxOc1c2MTIzXzcwX0VJdU1nMExV?oc=5",
+     "published": "2026-12-14T17:05:46Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "A 2021 Tesla Model 3 erupted in flames after crashing into a pecan tree, trapping a father and son inside who burned to death because its electronic doors…",
+     "title": "Tesla accelerator jumps from 0% to 100% on autopilot before plowing into pecan tree and trapping dad and 14-year-old son inside burning car, lawsuit claims",
+     "url": "https://www.newsbreak.com/law-crime-520571/5069488089705-tesla-accelerator-jumps-from-0-to-100-on-autopilot-before-plowing-into-pecan-tree-and-trapping-dad-and-14-year-old-son-inside-burning-car-lawsuit-claims"
     }
    ],
    "status": "published",
-   "updated": "2026-12-14T01:57:32Z"
+   "updated": "2026-12-15T07:42:38Z"
   },
   {
    "added": "2026-12-10T00:55:40Z",
@@ -25300,7 +25317,7 @@
   {
    "added": "2026-12-12T03:24:15Z",
    "auto": {
-    "location": null,
+    "location": "Dallas",
     "model": null,
     "tags": [
      {
@@ -25310,19 +25327,19 @@
     ]
    },
    "case_id": "SDI-00085",
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": {
     "claims": [
      {
       "claimant": "other",
-      "paraphrase": "The vehicle's owner said FSD was engaged while his wife was driving.",
+      "paraphrase": "The owner said FSD was engaged when the SUV crossed in front of the Tesla.",
       "quote": "She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
       "topic": "automation_engaged"
      },
      {
       "claimant": "other",
-      "paraphrase": "The vehicle's owner said the car braked and stopped as the SUV crossed in front.",
+      "paraphrase": "The owner said the Tesla braked to a stop and let the SUV pass.",
       "quote": "Her car saw it, braked from 20 mph to a full stop, and let it pass just feet in front of her.",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
       "topic": "automation_performance"
@@ -25330,53 +25347,79 @@
      {
       "claimant": "news_outlet",
       "paraphrase": "The report says the dashcam indicator showed FSD remained engaged.",
-      "quote": "FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",
-      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+      "quote": "The Dashcam’s Self-Driving indicator showed that FSD remained engaged throughout.",
+      "source_url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video",
       "topic": "automation_engaged"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report says the driver did not see the approaching SUV and did not touch the brake.",
+      "quote": "The driver never touched the brake — she didn’t even see the SUV coming",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+      "topic": "driver_behavior"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report says the SUV ran a red light.",
+      "quote": "a white SUV ran a red light.",
+      "source_url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video",
+      "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-12T03:25:01Z",
+    "coded_at": "2026-12-15T07:43:10Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
+     "coverage_stage": {
+      "quote": "Tesla FSD v15 Brakes for SUV Running Red Light in Dallas [VIDEO]",
+      "source_url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video"
+     },
      "driver_seat_occupied": {
-      "quote": "The driver never touched the brake",
+      "quote": "The driver never touched the brake — she didn’t even see the SUV coming",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      },
      "engagement_claimed_by": {
-      "quote": "FSD stayed engaged the whole time, as can be seen by the Self-Driving indicator in the Dashcam footage.",
-      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+      "quote": "The Dashcam’s Self-Driving indicator showed that FSD remained engaged throughout.",
+      "source_url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video"
      },
      "engagement_status": {
       "quote": "She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      },
      "incident_date": {
-      "quote": "this morning",
+      "quote": "My wife was almost T-boned this morning",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      },
      "incident_type": {
-      "quote": "let it pass just feet in front of her.",
-      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+      "quote": "FSD v15 prevented his wife from being T-boned when a white SUV ran a red light.",
+      "source_url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video"
      },
      "location_city": {
-      "quote": "A Tesla owner in Dallas",
+      "quote": "A Tesla owner in Dallas says FSD v15 kept his wife from getting T-boned this week.",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      },
+     "responsibility_attributed_to": {
+      "quote": "his wife from being T-boned when a white SUV ran a red light.",
+      "source_url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video"
+     },
      "road_type": {
-      "quote": "She had a green left-turn arrow",
+      "quote": "She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      },
      "system_named": {
-      "quote": "FSD (Supervised) v15 engaged",
+      "quote": "She had a green left-turn arrow with FSD (Supervised) v15 engaged when the SUV came through.",
+      "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     "time_of_day": {
+      "quote": "My wife was almost T-boned this morning",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      },
      "vehicle_make": {
-      "quote": "A Tesla owner in Dallas",
+      "quote": "A Tesla owner in Dallas says FSD v15 kept his wife from getting T-boned this week.",
       "source_url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
      }
     },
-    "narrative": "A Tesla in Dallas approached a left turn as an SUV reportedly ran a red light and crossed in front of it; no collision is reported. The owner said FSD was engaged and that the car braked to a stop, while the report says the dashcam indicator showed FSD remained engaged.",
+    "narrative": "The reports describe a near miss in Dallas in which a white SUV crossed in front of a Tesla with FSD (Supervised) v15 engaged, according to the owner. The owner said the Tesla braked to a stop and let the SUV pass; the reports also say the dashcam indicator showed FSD remained engaged. The report says the driver did not see the SUV approaching and did not touch the brake.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -25386,11 +25429,16 @@
      {
       "basis": "full_text",
       "url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video"
      }
     ],
     "text_basis": "full_text",
     "unsupported_values_removed": 0,
     "values": {
+     "coverage_stage": "initial_report",
      "driver_seat_occupied": "yes",
      "engagement_claimed_by": [
       "news_outlet",
@@ -25400,16 +25448,20 @@
      "incident_date": "2026-12-11",
      "incident_type": "near_miss_or_erratic_driving",
      "location_city": "Dallas",
+     "responsibility_attributed_to": [
+      "other_road_user"
+     ],
      "road_type": "intersection",
      "system_named": [
       "full_self_driving"
      ],
+     "time_of_day": "daytime",
      "vehicle_make": "Tesla"
     }
    },
    "exclusion_reason": null,
-   "headline": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
-   "headline_publisher": "Not a Tesla App",
+   "headline": "Tesla FSD v15 Brakes for SUV Running Red Light in Dallas [VIDEO]",
+   "headline_publisher": "Teslahubs",
    "key": "k490",
    "maker": "Tesla",
    "needs_coding": false,
@@ -25432,10 +25484,19 @@
      "summary": "FSD v15 stopped a Tesla on a green arrow as an SUV ran a red light in Dallas, preventing a T-bone crash the driver never saw coming.",
      "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
      "url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVpNaTl4WjVVTXNUUGhCQzFyYW1nanVWVmhSUHBIS1Z5NzRXQ1J2bVNGNzZfV2lva0M4bzdVUlF6LWJHRkxXOWFVdkhmdmdsUUo3a25fbzA1YjJfVXhmb3lMLUxWZERRQXVhZjRyWkpSYl9xeVVEWEZRei10YTlGSS1fY2FlNTliSXg0MzRrd2E3WDFlSG94QkNuUQ?oc=5",
+     "published": "2026-12-12T17:01:30Z",
+     "publisher": "Teslahubs",
+     "resolved": true,
+     "summary": "Tesla FSD v15 Brakes for SUV Running Red Light in Dallas [VIDEO]A Dallas Tesla owner says FSD v15 prevented his wife from being T-boned when a white SUV ran a red light.",
+     "title": "Tesla FSD v15 Brakes for SUV Running Red Light in Dallas [VIDEO]",
+     "url": "https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video"
     }
    ],
    "status": "published",
-   "updated": "2026-12-12T03:25:01Z"
+   "updated": "2026-12-15T07:43:10Z"
   },
   {
    "added": "2026-12-12T03:24:15Z",
@@ -25926,115 +25987,119 @@
     ]
    },
    "case_id": "SDI-00087",
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": {
     "claims": [
      {
       "claimant": "police",
-      "paraphrase": "Police said the pickup truck made an improper left turn and collided with the Cybercab, which was turning left.",
-      "quote": "police say the Cybercab was making a left turn when the white pickup truck made an improper left turn and crashed into it.",
-      "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/",
+      "paraphrase": "Police said the Cybercab turned from the correct lane and the pickup driver made an improper left turn and struck it.",
+      "quote": "Miami police told NBC 6 South Florida that the Cybercab was turning left from the correct lane when the pickup driver made an improper left turn and struck it.",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463",
       "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-14T01:56:53Z",
+    "coded_at": "2026-12-15T07:42:54Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "collision_with": {
-      "quote": "A white pickup truck collided with a Tesla Cybercab",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "A pickup truck",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      "coverage_stage": {
-      "quote": "A Tesla Cybercab and a pickup truck collided",
-      "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+      "quote": "A Tesla Cybercab, the company's purpose-built robotaxi, collided with a white pickup truck",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      "engagement_status": {
-      "quote": "The crash also raises questions about the role of the Cybercab's automated driving system.",
-      "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+      "quote": "neither has been reported",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      "incident_date": {
-      "quote": "A white pickup truck collided with a Tesla Cybercab this Sunday morning",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "on Sunday, December 13",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      "incident_type": {
-      "quote": "A white pickup truck collided with a Tesla Cybercab",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "crashed into a Tesla Cybercab",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      "injuries": {
-      "quote": "No injuries were reported",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "No injuries were reported.",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      "location_city": {
-      "quote": "in downtown Miami",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "in Miami",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
-     "location_state_region": {
-      "quote": "Under Florida law",
-      "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+     "location_country": {
+      "quote": "in downtown Miami",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      "police_action": {
-      "quote": "the police issued a citation to the driver of the van",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "The pickup driver was cited",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      "responsibility_attributed_to": {
-      "quote": "police say the Cybercab was making a left turn when the white pickup truck made an improper left turn and crashed into it.",
-      "source_url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+      "quote": "the pickup driver made an improper left turn and struck it",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      "road_type": {
-      "quote": "The accident occurred at the intersection of Northwest 7th Avenue and 19th Street",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "at Northwest Seventh Avenue and 19th Street",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      "system_named": {
-      "quote": "Tesla Cybercab robotaxi",
-      "source_url": "https://www.cubaheadlines.com/articles/348070"
+      "quote": "the company's purpose-built robotaxi",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
+     },
+     "time_of_day": {
+      "quote": "on Sunday morning",
+      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      "vehicle_make": {
-      "quote": "A Tesla Cybercab",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "Tesla Cybercab",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      "vehicle_model": {
-      "quote": "A Tesla Cybercab",
-      "source_url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "quote": "Tesla Cybercab",
+      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      }
     },
-    "narrative": "Reports say a Tesla Cybercab and a pickup truck collided at the intersection of Northwest 7th Avenue and 19th Street in Miami on Sunday morning. Police said the Cybercab was turning from the correct lane and the pickup truck made an improper left turn; the pickup driver was cited. No injuries were reported, and coverage raises questions about the automated driving system without saying whether it was engaged.",
+    "narrative": "Reports say a Tesla Cybercab collided with a pickup truck on December 13 at Northwest Seventh Avenue and 19th Street in Miami. Miami police said the Cybercab was turning from the correct lane and the pickup driver made an improper left turn; a local station reported that the pickup driver was cited. Reports say no injuries were reported, and EVXL said whether the Cybercab’s system was engaged had not been reported.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
       "basis": "full_text",
-      "url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+      "url": "https://www.newsbreak.com/benzinga-520061/5068656179590-more-fake-news-elon-musk-fires-back-at-tesla-cybercab-crash-coverage-as-police-say-pickup-truck-driver-made-improper-turn"
      },
      {
       "basis": "full_text",
-      "url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi"
+      "url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
      },
      {
       "basis": "full_text",
-      "url": "https://www.basenor.com/blogs/news/austin-police-clear-cybercab-after-pickup-truck-made-improper-turn"
+      "url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      {
       "basis": "full_text",
-      "url": "https://hoodline.com/2026/12/miami-cybercab-collides-with-pickup-truck-days-after-5-robotaxi-launch/"
+      "url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
      },
      {
-      "basis": "full_text",
-      "url": "https://www.cubaheadlines.com/articles/348070"
+      "basis": "headline",
+      "url": "https://www.limapagi.id/en/pickup-truck-cybercab-miami-crash"
      }
     ],
     "text_basis": "full_text",
-    "unsupported_values_removed": 0,
+    "unsupported_values_removed": 1,
     "values": {
      "collision_with": [
       "passenger_vehicle"
      ],
      "coverage_stage": "initial_report",
-     "engagement_status": "mentioned_only",
+     "engagement_status": "under_investigation",
      "incident_date": "2026-12-13",
      "incident_type": "collision",
      "injuries": 0,
      "location_city": "Miami",
-     "location_state_region": "Florida",
+     "location_country": "United States",
      "police_action": "citation_issued",
      "responsibility_attributed_to": [
       "other_road_user"
@@ -26043,6 +26108,7 @@
      "system_named": [
       "robotaxi_or_driverless_service"
      ],
+     "time_of_day": "daytime",
      "vehicle_make": "Tesla",
      "vehicle_model": "Cybercab"
     }
@@ -26179,10 +26245,125 @@
      "summary": "Elon Musk blasted media coverage of a Miami Cybercab collision after police said a pickup truck made an improper left turn and struck the autonomous vehicle.",
      "title": "Elon Musk rips Miami Cybercab crash coverage, defends Tesla — ‘More fake news’",
      "url": "https://cedarnews.net/newstasks/1279630/elon-musk-rips-miami-cybercab-crash-coverage/"
+    },
+    {
+     "published": "2026-12-14T00:40:14Z",
+     "publisher": "Benzinga on MSN",
+     "resolved": true,
+     "summary": "Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk criticized media coverage of a Cybercab collision in Miami on Sunday after police indicated that a pickup truck driver’s improper turn caused the crash involving ...",
+     "title": "More fake news: Elon Musk fires back at Tesla Cybercab crash coverage as police say pickup truck driver made improper turn",
+     "url": "https://www.msn.com/en-us/news/other/more-fake-news-elon-musk-fires-back-at-tesla-cybercab-crash-coverage-as-police-say-pickup-truck-driver-made-improper-turn/ar-AA2jvKsd"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNeXBrQ3F1MHo5Vm1UQ1Q2NlQtNmpsVldWVTBPa1JCOWRXZ19vcmRlRUdpS1A5ejdmQVd6LXFxdDVGQWRvTEM0VktkNkU1TzNUazZuUzh6bF9MR3o5b2lLSU9NdTlWUzhBYy1lYWVTNlFhNkszQ0pQNUpPNkpTNV85WkFLNWV6bmNrQV9JS01XeGZGN1VIalk2U3NuWFFNUGNvcnhCSXFsc0tPamN1Q3dXYkxNSlJDTXVwOHF6ZXZkbXAxOEI0TG03M0pEbDZ0cVdlOV9sS3VmTjg0UkhnNUdiVUhCRzVFWkRMTHdncmZfb1YtZDFZNnJHWWxuTjQzVzJJdmo1OWdKYlN5SVF1WUlzM0I5b05UM081bGNqSDdQajhnQmc3M09qYVdYUldHTDVaQXJhSG5SNGdsTno0UVE?oc=5",
+     "published": "2026-12-14T02:25:16Z",
+     "publisher": "cw34.com",
+     "resolved": true,
+     "summary": "Elon Musk blasted media coverage of a Miami Cybercab collision after police said a pickup truck made an improper left turn and struck the autonomous vehicle.",
+     "title": "'More fake news': Elon Musk rips Miami Cybercab crash coverage, defends Tesla",
+     "url": "https://cw34.com/newsletter-daily/elon-musk-blasts-fake-news-after-pickup-truck-strikes-tesla-cybercab-miami-nbc6-media-coverage-consumer-reports-customer-satisfaction-autonomous-vehicles-florida-news-december-13-2026"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamxIajB6YmlwdWktcE1acHdLRlFKS1dNT2RaX2FuMFExaHgtOE1FcmE5bldEbnA0cmhoaTZsU1Jvd0ZhMnJMdlpGWDZHcHdpYmFoblV6UVcwTmxoYlFhRUx1R3o4ZUdDWHpGUXJ1WXdSY1ZPeUxBcHJnLWlhV2dCRkw4cEd1Q3VNSzc3azEya09adDY3aWdpdzFLZ3FhYndaM2llaw?oc=5",
+     "published": "2026-12-14T08:40:14Z",
+     "publisher": "Benzinga",
+     "resolved": true,
+     "summary": "",
+     "title": "Elon Musk Says Tesla Cybercab Crash Coverage Is 'Fake News' - Tesla (NASDAQ:TSLA)",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64107856/elon-musk-tesla-cybercab-crash-coverage-fake-news"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG0yRlgwVGxSQjM4UzZWMGs2bVFlQXNlcDZDRmF6VVhxV3o2NjZRX2w3ZTZHSVJIbmthQXlZQWZtN0RSbk9XN1puOXZPbXhGcEJkNjExcm1hdlIyb1duWUE4am1jTlo5RFhGeU5TaDRiZVlVY1lPZjFlRHBibTNNT1YyUFRjd1dvSVM1M2g3UU9tVGFWWG9CS2ZTZktrb2pDZWRVRmJFVHV6eW84SFp3UTFFZHBCQ0R2amRlNGZicFVoTm5vaFlaSDNpeC14WmgwUEZBTld1bE9lRFhWOFVkM0pKMVBRU0s0S0tNZjZRMFczc3YteTNvYzFUTnBPbDl0eFJ4Zm9LdWo?oc=5",
+     "published": "2026-12-14T09:04:15Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk criticized media coverage of a Cybercab collision in Miami on Sunday after police indicated that a pickup truck driv…",
+     "title": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+     "url": "https://www.newsbreak.com/benzinga-520061/5068656179590-more-fake-news-elon-musk-fires-back-at-tesla-cybercab-crash-coverage-as-police-say-pickup-truck-driver-made-improper-turn"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVJVSVBIWFR1SnM5MVQ0ZDZ3ajVWSG5maG1ETFhYbkh0dXRVcW9hbjdJdm5vejJ6YjA2NXVneXJSTk1SQWZaX1E3Sm5wZVRIQjNuXzh4YnlXM2tfeVRsSDJGYkNrbEtSV09MQWUyZmtHal91a1c0U05FQlMxMF90OUgtTGZLdUk?oc=5",
+     "published": "2026-12-14T11:46:03Z",
+     "publisher": "International Business Times Australia",
+     "resolved": true,
+     "summary": "Elon Musk defended Tesla's Cybercab after a Miami collision that caused no reported injuries, as failed SpaceX merger talks, investor pressure and his feud with Bill Gates intensified.",
+     "title": "Elon Musk Slams 'More Fake News' Over Miami Cybercab Crash As Tesla-SpaceX Merger Fallout, Gates Feud Heat Up",
+     "url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
+    },
+    {
+     "published": "2026-12-14T14:46:00Z",
+     "publisher": "International Business Times AU",
+     "resolved": true,
+     "summary": "Elon Musk defended Tesla's Cybercab after a Miami collision that caused no reported injuries, as failed SpaceX merger talks, investor pressure and his feud with Bill Gates intensified.",
+     "title": "Elon Musk Slams 'More Fake News' Over Miami Cybercab Crash As Tesla-SpaceX Merger Fallout, Gates Feud Heat Up",
+     "url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzYlRMUnZ5aVFDbW0yOXhpOHlPcGdISTJRQWg0Y3RjTDI3RHhSTnd3NnFqMmI0dldsMVNQM3BLSlpIQ2FqcDhpb0g4eDU2SFRqOUFUYTZuTHpXYkdKRmpOVUYzbGx1d25vZnRLSy1R?oc=5",
+     "published": "2026-12-14T22:50:00Z",
+     "publisher": "Demokratis.co.id",
+     "resolved": true,
+     "summary": "",
+     "title": "Pickup Truck Strikes Tesla Cybercab in Downtown Miami",
+     "url": "https://demokratis.co.id/en/pickup-truck-cybercab-crash-miami"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OaGo0akJFQVhZcDNGMHhDSHphbElycVExYTBUcFB3QVNuR0hYQm9KeG9IQzlFQ3pwQzd1YXcxUmZ4Y3ZLUDVaeFBWYWUzQ1lFVDd4UWZFUl9hN2psNE1HVW93TzRnengwQjFVREIxUGJfdw?oc=5",
+     "published": "2026-12-14T22:50:00Z",
+     "publisher": "BeritaJejaring.co.id",
+     "resolved": true,
+     "summary": "",
+     "title": "Pickup Truck Hits Tesla Cybercab in Downtown Miami",
+     "url": "https://beritajejaring.co.id/en/pickup-hits-tesla-cybercab-miami"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CTXRtSWt3elp1SXVPWUpTYjM3SjQ0czRuX253Qm1sLWg4Z2tRRUkxYkt1eW9oRDJXLTJ0a2NtYXptTUdfVk9CLS1QV0RFOHJyNnRWOFhKTFgxTENWQVowME1GLXdqZw?oc=5",
+     "published": "2026-12-14T22:50:00Z",
+     "publisher": "cwibc.co.id",
+     "resolved": true,
+     "summary": "",
+     "title": "Pickup Truck Hits Tesla Cybercab in Downtown Miami",
+     "url": "https://cwibc.co.id/en/pickup-hits-tesla-cybercab-miami"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HazFialItNktJZGFSYmtHeXJZVDFiUU91S1B2c2szajBqdkNWektDbkQySURhOUdFckc1aGQ0SkdiYlFwOGN2OWpBS2JtMkZTZTluRG5kQ3BYSWdFUi1QNDI0ZGtfLWdTMFJtYQ?oc=5",
+     "published": "2026-12-14T22:53:00Z",
+     "publisher": "Limapagi",
+     "resolved": true,
+     "summary": "",
+     "title": "Pickup Truck Strikes Tesla Cybercab in Downtown Miami",
+     "url": "https://www.limapagi.id/en/pickup-truck-cybercab-miami-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yLU4tTkh2TERMR3NRRlZIbDhyenowVFMxbDQ2SnhLVzFmQTZzMnZyemlQRUdmaVRsMi1vbG1iQWhpdk1fbUUzOXhoTjRhWXVsbnVjWFVXcHZMeE1Xek9IeG9QOENLV3JWSlBJMw?oc=5",
+     "published": "2026-12-14T22:53:00Z",
+     "publisher": "Peradaban.id",
+     "resolved": true,
+     "summary": "",
+     "title": "Pickup Truck Collides With Tesla Cybercab in Downtown Miami",
+     "url": "https://peradaban.id/en/pickup-collides-tesla-cybercab-miami"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHU5dW5BdTMtREFsUVVWcVBlRVZfR21OaUpha2hLNzY1a05hNWFjWTJFb0FkQ2U3N2hoLUhMVjdUTy0yU1F4SjhjMGdqUF9PX2diOGZnV3JwWlUzZVV1dFpTcFR2a254UUhJRG1DRGxudVZzYjRPcUlQNWc0RnUtU0ttVURvYzd6OVJhNU1ON3BPTXE4VFZrWkE5RDVkSzg?oc=5",
+     "published": "2026-12-14T11:04:00Z",
+     "publisher": "EVXL.co",
+     "resolved": true,
+     "summary": "Police say a pickup made an improper left turn into a Miami Cybercab. NBC 6 changed its headline, and neither police nor NBC 6 says who was aboard.",
+     "title": "Tesla Cybercab Hit by Pickup in Miami, and NBC 6 Rewrote Its Headline",
+     "url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4clVFMjNxbXRxTDJCM2FaRDdMLTBnMFE3bHBnbzdadk5WOGtpSHc1YV85U0xDUkFiVEZaQ1ZPcVF1emRtdHFWamlORHpray1jWnJ2VG1weV9yX25mREJ3dktUX1V1NEFLNWdKcVY2T1ZWRVR1Z1pzS1A2dEt4QQ?oc=5",
+     "published": "2026-12-14T13:38:00Z",
+     "publisher": "Drive Tesla Canada",
+     "resolved": true,
+     "summary": "Miami police say a pickup truck made an improper left turn and struck a Tesla Cybercab that was turning from the correct lane. No injuries were reported.",
+     "title": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
+     "url": "https://driveteslacanada.ca/news/tesla-cybercab-miami-crash-pickup-truck/"
     }
    ],
    "status": "published",
-   "updated": "2026-12-14T01:56:53Z"
+   "updated": "2026-12-15T07:42:54Z"
   },
   {
    "added": "2026-12-14T01:56:27Z",
@@ -26220,10 +26401,197 @@
    ],
    "status": "excluded",
    "updated": "2026-12-14T01:57:00Z"
+  },
+  {
+   "added": "2026-12-15T07:41:55Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00088",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "police",
+      "paraphrase": "Police said the driver was on the phone and did not have hands on the steering wheel for two blocks.",
+      "quote": "This driver’s hands were not touching the steering wheel for 2 blocks while driver on the phone.",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/",
+      "topic": "driver_behavior"
+     },
+     {
+      "claimant": "police",
+      "paraphrase": "Police said the car maneuvered around a car pulling out of a parking spot and obstructed traffic flow.",
+      "quote": "The car obstructed traffic flow while it self-maneuvered around a car pulling out of a parking spot.",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/",
+      "topic": "automation_performance"
+     },
+     {
+      "claimant": "news_outlet",
+      "paraphrase": "The report interpreted the ticket as addressing the driver’s use of FSD, rather than phone use.",
+      "quote": "the Section 144 ticket appears to address the driver’s use of FSD and not their phone use.",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/",
+      "topic": "automation_engaged"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-15T07:42:18Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "coverage_stage": {
+      "quote": "Police in Vancouver have ticketed another Tesla driver",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "driver_condition_mentioned": {
+      "quote": "This driver’s hands were not touching the steering wheel for 2 blocks while driver on the phone.",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "engagement_claimed_by": {
+      "quote": "the Section 144 ticket appears to address the driver’s use of FSD",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "engagement_status": {
+      "quote": "the Section 144 ticket appears to address the driver’s use of FSD",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "incident_date": {
+      "quote": "last week",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "incident_type": {
+      "quote": "The car obstructed traffic flow while it self-maneuvered around a car pulling out of a parking spot.",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "location_city": {
+      "quote": "Seymour Street in downtown Vancouver",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "location_country": {
+      "quote": "Under the B.C. government’s rules on automated vehicles",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "location_state_region": {
+      "quote": "The Vancouver incident is the latest in a series of similar traffic stops involving Tesla drivers in B.C.",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "police_action": {
+      "quote": "Vancouver police gave a Tesla driver a $368 ticket for driving without due care",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "road_type": {
+      "quote": "Seymour Street in downtown Vancouver",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "system_named": {
+      "quote": "Tesla’s Full Self-Driving (FSD) system",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     },
+     "vehicle_make": {
+      "quote": "Tesla driver",
+      "source_url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     }
+    },
+    "narrative": "The report says Vancouver police ticketed a Tesla driver for driving without due care during rush hour on Seymour Street. Police said the driver was on the phone with hands off the wheel for two blocks, and that the car maneuvered around another car pulling out of a parking spot. The report says the ticket appears to address FSD use, but does not report an official finding that FSD was engaged.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "coverage_stage": "initial_report",
+     "driver_condition_mentioned": [
+      "distracted",
+      "not_supervising"
+     ],
+     "engagement_claimed_by": [
+      "news_outlet"
+     ],
+     "engagement_status": "claimed",
+     "incident_date": "2026-12",
+     "incident_type": "near_miss_or_erratic_driving",
+     "location_city": "Vancouver",
+     "location_country": "Canada",
+     "location_state_region": "British Columbia",
+     "police_action": "citation_issued",
+     "road_type": "urban_or_suburban_street",
+     "system_named": [
+      "full_self_driving"
+     ],
+     "vehicle_make": "Tesla"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Vancouver police ticket Tesla driver for lack of due care while apparently using FSD",
+   "headline_publisher": "Drive Tesla Canada",
+   "key": "k510",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Vancouver police gave a Tesla driver a $368 ticket for driving without due care, saying hands were off the wheel for two blocks while on the phone.",
+   "source_summary_publisher": "Drive Tesla Canada",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VLUZxRmNoOXhoRExfYVVXNDQ5MlRqV1NZaEZQREFqNWdHMDdpcVotNzJtQjRxSEtRa2Yyb2x2RncwMmpnY042b2t5VFRvN3UxUC1McUk2R3FNd0lYdkF6X012dFBLVlRmTFRNVXBQQ0dMU2M4?oc=5",
+     "published": "2026-12-14T20:33:45Z",
+     "publisher": "Drive Tesla Canada",
+     "resolved": true,
+     "summary": "Vancouver police gave a Tesla driver a $368 ticket for driving without due care, saying hands were off the wheel for two blocks while on the phone.",
+     "title": "Vancouver police ticket Tesla driver for lack of due care while apparently using FSD",
+     "url": "https://driveteslacanada.ca/news/vancouver-tesla-hands-off-ticket/"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-15T07:42:18Z"
+  },
+  {
+   "added": "2026-12-15T07:41:55Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report covers a proposed class action about FSD hardware, not one identifiable incident.",
+   "headline": "Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware",
+   "headline_publisher": "Drive Tesla Canada",
+   "key": "k511",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Lex Group seeks authorization for a Canada-wide class action against Tesla over FSD on HW2, 2.5 and 3 cars, alleging the hardware fell short.",
+   "source_summary_publisher": "Drive Tesla Canada",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMU93MkZoSTRWTHBqekJQVlIxRnBja2dsQjFoa0hOMXRsQ05ZbnYtZlZ4ZTN5V1ZrQ2xLc3poM20yeVpjWTlKVXN6Rm83SlphOHdRaHlQT2k3MjBPUEluSTYyTmkyR0J1ME9vQUg0SG1ZLUs3VWN4di0xZUxXRHBjOWJZMmRkX3pReXUyYQ?oc=5",
+     "published": "2026-12-15T03:35:31Z",
+     "publisher": "Drive Tesla Canada",
+     "resolved": true,
+     "summary": "Lex Group seeks authorization for a Canada-wide class action against Tesla over FSD on HW2, 2.5 and 3 cars, alleging the hardware fell short.",
+     "title": "Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware",
+     "url": "https://driveteslacanada.ca/news/tesla-canada-fsd-class-action-authorization-quebec/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-15T07:42:01Z"
   }
  ],
- "next_id": 88,
- "next_key": 508,
+ "next_id": 89,
+ "next_key": 512,
  "retired": [
   {
    "case_id": "SDI-00061",
