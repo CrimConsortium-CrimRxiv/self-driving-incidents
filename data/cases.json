@@ -1,16 +1,261 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00091",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00091.html",
+   "first_reported": "2026-12-15",
+   "last_reported": "2026-12-15",
+   "sort_date": "2026-12-15",
+   "headline": "A Police Officer Confronts a Driverless Tesla Robotaxi in Miami Beach",
+   "headline_publisher": "CubaHeadlines",
+   "source_summary": "A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab. Approaching the driver's side...",
+   "source_summary_publisher": "CubaHeadlines",
+   "auto": {
+    "model": "Tesla Robotaxi",
+    "location": "Miami",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The report says a Miami Beach police officer approached a parked Tesla Cybercab and instructed it to back up. It says the vehicle did not respond, and the officer reached through the window to tap on the door. The report describes the Cybercab as operating without a driver.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-16T04:47:58Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": "other",
+    "collision_with": null,
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Cybercab",
+    "vehicle_model_year": null,
+    "location_city": "Miami Beach",
+    "location_state_region": "Florida",
+    "location_country": "United States",
+    "road_type": null,
+    "time_of_day": null,
+    "system_named": [
+     "robotaxi_or_driverless_service"
+    ],
+    "engagement_status": "mentioned_only",
+    "engagement_claimed_by": null,
+    "driver_seat_occupied": "no",
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": "initial_report"
+   },
+   "evidence": {
+    "incident_type": {
+     "quote": "A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab.",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "vehicle_make": {
+     "quote": "a parked Tesla Cybercab",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "vehicle_model": {
+     "quote": "a parked Tesla Cybercab",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "location_city": {
+     "quote": "A Miami Beach police officer",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "location_state_region": {
+     "quote": "In Florida, legislation has allowed fully autonomous vehicles on the roads since 2019",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "location_country": {
+     "quote": "marking the city as the third in the United States—and the first outside Texas—to adopt these two-seater electric robotaxis",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "system_named": {
+     "quote": "This Cybercab operates without a driver.",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "engagement_status": {
+     "quote": "This Cybercab operates without a driver.",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "driver_seat_occupied": {
+     "quote": "This Cybercab operates without a driver.",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    },
+    "coverage_stage": {
+     "quote": "A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab.",
+     "source_url": "https://www.cubaheadlines.com/articles/348259"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "The report describes the Cybercab as operating without a driver.",
+     "quote": "This Cybercab operates without a driver.",
+     "source_url": "https://www.cubaheadlines.com/articles/348259",
+     "topic": "other"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "CubaHeadlines",
+     "title": "A Police Officer Confronts a Driverless Tesla Robotaxi in Miami Beach",
+     "url": "https://www.cubaheadlines.com/articles/348259",
+     "published": "2026-12-15",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
+  {
+   "case_id": "SDI-00089",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00089.html",
+   "first_reported": "2026-12-15",
+   "last_reported": "2026-12-15",
+   "sort_date": "2026-12-15",
+   "headline": "Cybertruck FSD helps avoid head-on crash near White Sands",
+   "headline_publisher": "Ellie in Space on MSN",
+   "source_summary": "Clifford Lee says his Tesla Cybertruck’s Full Self-Driving system kicked in on a dark two-lane highway near White Sands, New Mexico, and helped avoid a head-on crash. He also shows the road conditions ...",
+   "source_summary_publisher": "Ellie in Space on MSN",
+   "auto": {
+    "model": "Tesla Cybertruck",
+    "location": "White Sands",
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The report says the vehicle owner reported that Full Self-Driving activated on a dark, two-lane highway near White Sands, New Mexico. The owner said the system helped avoid a head-on crash.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-16T04:46:23Z",
+   "codebook_version": "0.1",
+   "text_basis": "summary",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": "near_miss_or_erratic_driving",
+    "collision_with": null,
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Cybertruck",
+    "vehicle_model_year": null,
+    "location_city": null,
+    "location_state_region": "New Mexico",
+    "location_country": null,
+    "road_type": "other",
+    "time_of_day": "night",
+    "system_named": [
+     "full_self_driving"
+    ],
+    "engagement_status": "claimed",
+    "engagement_claimed_by": [
+     "other"
+    ],
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": null
+   },
+   "evidence": {
+    "incident_type": {
+     "quote": "helped avoid a head-on crash",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "vehicle_make": {
+     "quote": "his Tesla Cybertruck’s Full Self-Driving system",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "vehicle_model": {
+     "quote": "his Tesla Cybertruck’s Full Self-Driving system",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "location_state_region": {
+     "quote": "near White Sands, New Mexico",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "road_type": {
+     "quote": "on a dark two-lane highway",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "time_of_day": {
+     "quote": "on a dark two-lane highway",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "system_named": {
+     "quote": "Full Self-Driving system",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "engagement_status": {
+     "quote": "says his Tesla Cybertruck’s Full Self-Driving system kicked in",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    },
+    "engagement_claimed_by": {
+     "quote": "Clifford Lee says",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "other",
+     "paraphrase": "The vehicle owner says Full Self-Driving activated.",
+     "quote": "his Tesla Cybertruck’s Full Self-Driving system kicked in",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "other",
+     "paraphrase": "The vehicle owner says the system helped avoid a head-on crash.",
+     "quote": "helped avoid a head-on crash",
+     "source_url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7",
+     "topic": "automation_performance"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Ellie in Space on MSN",
+     "title": "Cybertruck FSD helps avoid head-on crash near White Sands",
+     "url": "https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7",
+     "published": "2026-12-15",
+     "read_by_coder": "summary"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00087",
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00087.html",
    "first_reported": "2026-12-13",
-   "last_reported": "2026-12-14",
+   "last_reported": "2026-12-15",
    "sort_date": "2026-12-13",
    "headline": "Just three days after its premiere in Miami, they collide with a Tesla robotaxi, and the police clarify who caused the accident",
    "headline_publisher": "CiberCuba",
@@ -26,13 +271,13 @@
      }
     ]
    },
-   "narrative": "Reports say a Tesla Cybercab collided with a pickup truck on December 13 at Northwest Seventh Avenue and 19th Street in Miami. Miami police said the Cybercab was turning from the correct lane and the pickup driver made an improper left turn; a local station reported that the pickup driver was cited. Reports say no injuries were reported, and EVXL said whether the Cybercab’s system was engaged had not been reported.",
+   "narrative": "The reports say a Tesla Cybercab and a white pickup collided at Northwest Seventh Avenue and 19th Street in Miami on December 13, 2026. Police were reported to have said the Cybercab was driverless and turning from the correct lane when the pickup made an improper left turn; the pickup driver was cited. No injuries were reported, and reports said police had not confirmed whether anyone was aboard the Cybercab.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-15T07:42:54Z",
+   "coded_at": "2026-12-16T04:48:16Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
-   "unsupported_values_removed": 1,
+   "unsupported_values_removed": 0,
    "merged_ids": [],
    "variables": {
     "incident_date": "2026-12-13",
@@ -45,14 +290,16 @@
     "vehicle_model_year": null,
     "location_city": "Miami",
     "location_state_region": null,
-    "location_country": "United States",
+    "location_country": null,
     "road_type": "intersection",
-    "time_of_day": "daytime",
+    "time_of_day": null,
     "system_named": [
      "robotaxi_or_driverless_service"
     ],
-    "engagement_status": "under_investigation",
-    "engagement_claimed_by": null,
+    "engagement_status": "confirmed_by_official_source",
+    "engagement_claimed_by": [
+     "police"
+    ],
     "driver_seat_occupied": null,
     "driver_condition_mentioned": null,
     "fatalities": null,
@@ -70,16 +317,16 @@
    },
    "evidence": {
     "incident_date": {
-     "quote": "on Sunday, December 13",
-     "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
+     "quote": "Sunday, December 13, 2026",
+     "source_url": "https://demokratis.co.id/en/pickup-truck-cybercab-crash-miami"
     },
     "incident_type": {
-     "quote": "crashed into a Tesla Cybercab",
-     "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
+     "quote": "A collision involving Tesla's driverless Cybercab and a white pickup truck",
+     "source_url": "https://demokratis.co.id/en/pickup-truck-cybercab-crash-miami"
     },
     "collision_with": {
-     "quote": "A pickup truck",
-     "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
+     "quote": "collided with a white pickup truck",
+     "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
     },
     "vehicle_make": {
      "quote": "Tesla Cybercab",
@@ -90,32 +337,28 @@
      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
     },
     "location_city": {
-     "quote": "in Miami",
+     "quote": "in Miami on Sunday, December 13",
      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
-    },
-    "location_country": {
-     "quote": "in downtown Miami",
-     "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
     },
     "road_type": {
      "quote": "at Northwest Seventh Avenue and 19th Street",
      "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
     },
-    "time_of_day": {
-     "quote": "on Sunday morning",
-     "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
-    },
     "system_named": {
-     "quote": "the company's purpose-built robotaxi",
-     "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
+     "quote": "the driverless Cybercab",
+     "source_url": "https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html"
     },
     "engagement_status": {
-     "quote": "neither has been reported",
-     "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
+     "quote": "Miami Police Department reported that the driverless Cybercab was executing a legal left turn",
+     "source_url": "https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html"
+    },
+    "engagement_claimed_by": {
+     "quote": "Miami Police Department reported that the driverless Cybercab was executing a legal left turn",
+     "source_url": "https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html"
     },
     "injuries": {
      "quote": "No injuries were reported.",
-     "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
+     "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
     },
     "police_action": {
      "quote": "The pickup driver was cited",
@@ -126,14 +369,21 @@
      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
     },
     "coverage_stage": {
-     "quote": "A Tesla Cybercab, the company's purpose-built robotaxi, collided with a white pickup truck",
-     "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463"
+     "quote": "A pickup truck making an improper left turn crashed into a Tesla Cybercab",
+     "source_url": "https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/"
     }
    },
    "claims": [
     {
      "claimant": "police",
-     "paraphrase": "Police said the Cybercab turned from the correct lane and the pickup driver made an improper left turn and struck it.",
+     "paraphrase": "Police were reported to have described the Cybercab as driverless while it was turning.",
+     "quote": "Miami Police Department reported that the driverless Cybercab was executing a legal left turn",
+     "source_url": "https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "police",
+     "paraphrase": "Police said the pickup driver made an improper left turn and struck the Cybercab, which was turning from the correct lane.",
      "quote": "Miami police told NBC 6 South Florida that the Cybercab was turning left from the correct lane when the pickup driver made an improper left turn and struck it.",
      "source_url": "https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463",
      "topic": "cause_or_responsibility"
@@ -264,7 +514,7 @@
      "title": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
      "url": "https://www.newsbreak.com/benzinga-520061/5068656179590-more-fake-news-elon-musk-fires-back-at-tesla-cybercab-crash-coverage-as-police-say-pickup-truck-driver-made-improper-turn",
      "published": "2026-12-14",
-     "read_by_coder": "full_text"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "EVXL.co",
@@ -299,7 +549,7 @@
      "title": "Pickup Truck Strikes Tesla Cybercab in Downtown Miami",
      "url": "https://demokratis.co.id/en/pickup-truck-cybercab-crash-miami",
      "published": "2026-12-14",
-     "read_by_coder": "not_read"
+     "read_by_coder": "full_text"
     },
     {
      "publisher": "BeritaJejaring.co.id",
@@ -320,7 +570,7 @@
      "title": "Pickup Truck Strikes Tesla Cybercab in Downtown Miami",
      "url": "https://www.limapagi.id/en/pickup-truck-cybercab-miami-crash",
      "published": "2026-12-14",
-     "read_by_coder": "headline"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "Peradaban.id",
@@ -328,6 +578,13 @@
      "url": "https://peradaban.id/en/pickup-collides-tesla-cybercab-miami",
      "published": "2026-12-14",
      "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "autoevolution",
+     "title": "Pickup Truck Hits Driverless Tesla Cybercab Days After Miami Launch",
+     "url": "https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html",
+     "published": "2026-12-15",
+     "read_by_coder": "full_text"
     }
    ]
   },
@@ -678,7 +935,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00084.html",
    "first_reported": "2026-12-09",
-   "last_reported": "2026-12-14",
+   "last_reported": "2026-12-16",
    "sort_date": "2026-12-09",
    "headline": "A Georgia Father and His 14-Year-Old Son Died in a Tesla Model 3 on U.S. 319 — Now a Second Federal Suit Blames Autopilot and the Doors",
    "headline_publisher": "The Auto Wire",
@@ -856,6 +1113,20 @@
      "url": "https://www.newsbreak.com/law-crime-520571/5069488089705-tesla-accelerator-jumps-from-0-to-100-on-autopilot-before-plowing-into-pecan-tree-and-trapping-dad-and-14-year-old-son-inside-burning-car-lawsuit-claims",
      "published": "2026-12-14",
      "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Howl.Link",
+     "title": "Tesla accelerator jumps from 0% to 100% on autopilot before plowing into pecan tree and trapping dad and 14-year-old son inside burning car, lawsuit claims - NewsBreak",
+     "url": "https://t.co/PuHLfA27LC",
+     "published": "2026-12-14",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Boy, 14, Dies Trapped in Burning Tesla; Family Sues Over Doors, Autopilot",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTUZVMzRneVhSaVhkQktQQVhNd0xlUi1vdXVqdDJYLTFaVDlxY3pvRU0xajliZUI1c3duTTdhR0hmZ0tKOU5wWjk3LXp6UFFzQnFjMkNiTV9fU29ZaXNrelNlRUdOSXNlQk0waXR3NDNIb3djUTh5aFZaajBJMWZxN3FydmdrYVNkR3RzN2VFTktPYkhjZEdMSjc2QXk0MXpF?oc=5",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
     }
    ]
   },
@@ -1026,8 +1297,8 @@
    "source_summary": "Vancouver police gave a Tesla driver a $368 ticket for driving without due care, saying hands were off the wheel for two blocks while on the phone.",
    "source_summary_publisher": "Drive Tesla Canada",
    "auto": {
-    "model": null,
     "location": null,
+    "model": null,
     "tags": [
      {
       "key": "fsd",
@@ -3098,6 +3369,226 @@
      "url": "https://www.msn.com/en-us/autos/general/my-tesla-crash-and-the-limits-of-self-driving-cars/ar-AA2ihD2R",
      "published": "2026-11-30",
      "read_by_coder": "summary"
+    }
+   ]
+  },
+  {
+   "case_id": "SDI-00090",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00090.html",
+   "first_reported": "2026-12-15",
+   "last_reported": "2026-12-15",
+   "sort_date": "2026-10-31",
+   "headline": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
+   "headline_publisher": "UA.NEWS",
+   "source_summary": "A tragic Halloween crash in Florida just got a lot more uncomfortable for Tesla. According to Electrek, Tesla's own filing to federal regulators says Autopilot or \"Full Self-Driving\" was engaged in an ...",
+   "source_summary_publisher": "AutoSpies",
+   "auto": {
+    "model": null,
+    "location": "Florida",
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "FHP says the Model Y drifted off the road’s right side, then crossed the center line after the driver steered back and overcorrected, colliding with a pickup. A 12-year-old passenger died, and three other children and an adult passenger were seriously injured. Tesla’s report to federal regulators marked Autopilot or Full Self-Driving as verified engaged; FHP says the crash remains under investigation.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-16T04:46:40Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": "2026-10-31",
+    "incident_type": "collision",
+    "collision_with": [
+     "passenger_vehicle"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Model Y",
+    "vehicle_model_year": 2024,
+    "location_city": "De Leon Springs",
+    "location_state_region": "Florida",
+    "location_country": null,
+    "road_type": "highway_or_freeway",
+    "time_of_day": "daytime",
+    "system_named": [
+     "autopilot",
+     "full_self_driving"
+    ],
+    "engagement_status": "confirmed_by_official_source",
+    "engagement_claimed_by": [
+     "manufacturer"
+    ],
+    "driver_seat_occupied": "yes",
+    "driver_condition_mentioned": null,
+    "fatalities": 1,
+    "injuries": 4,
+    "persons_harmed": [
+     "subject_vehicle_passenger"
+    ],
+    "police_action": "investigating",
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": "follow_up_investigation"
+   },
+   "evidence": {
+    "incident_date": {
+     "quote": "On Saturday, October 31, around 2:13 p.m.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "incident_type": {
+     "quote": "The two collided right-front to right-front.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "collision_with": {
+     "quote": "an eastbound 2025 Chevrolet Silverado",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "vehicle_make": {
+     "quote": "a 2024 Model Y",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "vehicle_model": {
+     "quote": "a 2024 Model Y",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "vehicle_model_year": {
+     "quote": "a 2024 Model Y",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "location_city": {
+     "quote": "in De Leon Springs in Volusia County",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "location_state_region": {
+     "quote": "on a Florida highway",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "road_type": {
+     "quote": "on a Florida highway",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "time_of_day": {
+     "quote": "around 2:13 p.m.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "system_named": {
+     "quote": "Autopilot or “Full Self-Driving” was engaged.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "engagement_status": {
+     "quote": "The engagement status is “Verified Engaged.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "engagement_claimed_by": {
+     "quote": "Tesla filed one for this crash in November, in NHTSA’s latest data release.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "driver_seat_occupied": {
+     "quote": "There were six people in the car: the driver, an adult passenger and four kids aged 4 to 12.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "fatalities": {
+     "quote": "The 12-year-old, a boy from Ormond Beach, died at the hospital.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "injuries": {
+     "quote": "Three other children and the adult passenger were seriously injured.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "persons_harmed": {
+     "quote": "Three other children and the adult passenger were seriously injured.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "police_action": {
+     "quote": "FHP says the crash is still under investigation.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    "coverage_stage": {
+     "quote": "Tesla filed one for this crash in November, in NHTSA’s latest data release.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "manufacturer",
+     "paraphrase": "Tesla’s filing reported the system as verified engaged.",
+     "quote": "The engagement status is “Verified Engaged.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "police",
+     "paraphrase": "FHP said the driver steered back after the Model Y drifted and overcorrected, sending it across the center line.",
+     "quote": "When the driver steered back, they overcorrected, and the Tesla swung left across the center line in front of an eastbound 2025 Chevrolet Silverado.",
+     "source_url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+     "topic": "driver_behavior"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Electrek",
+     "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+     "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+     "published": "2026-12-15",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+     "url": "https://www.newsbreak.com/news/5071618838987-tesla-says-autopilot-fsd-was-engaged-in-crash-that-killed-a-12-year-old",
+     "published": "2026-12-15",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "UA.NEWS",
+     "title": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
+     "url": "https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek",
+     "published": "2026-12-15",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "SecNews.gr",
+     "title": "Tesla: Autopilot/FSD involved in accident with 12-year-old",
+     "url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/",
+     "published": "2026-12-15",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "MLQ.ai",
+     "title": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzNJTklKanNHNjJLOXNLVW9TenpSWThvRVFWbEk1blh5ckctVVJ3aEJycGd3Y0NiM0tWQThHUl94dk5qRThDelljZGdVZHBFVmx2Y3NSUmtUZ2Vic2pvWUJOWkhfejlhWmJiNWlhc1RHTHo0S0tIbFg4MkNfWlc3UDhjWTJWdnRVUUVlWjE0c3J6alNCR3hKai13?oc=5",
+     "published": "2026-12-15",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AutoSpies",
+     "title": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xNGhtZVR4UVF3dGdPbzQ0QmE5eEU3SzJrSnNiTS1QMkhnMHBMUkJqVk92SWtmVU42Q1A2N2QxNFpaNmNkRjZMVmZLMzJZMHJWSV9DUGd5RUJLd2ZNZElJU0lDX0ZuNkRaWjdOMU9B?oc=5",
+     "published": "2026-12-15",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "VOI.ID",
+     "title": "Tesla Admits Autopilot or FSD Active in Accident that Killed a 12-Year-Old Child",
+     "url": "https://voi.id/en/mobil/606358",
+     "published": "2026-12-15",
+     "read_by_coder": "not_read"
     }
    ]
   },
