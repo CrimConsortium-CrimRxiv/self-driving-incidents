@@ -18,20 +18,20 @@ SDI-00089,time_of_day,night,on a dark two-lane highway,https://www.msn.com/en-us
 SDI-00089,system_named,full_self_driving,Full Self-Driving system,https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7
 SDI-00089,engagement_status,claimed,says his Tesla Cybertruck’s Full Self-Driving system kicked in,https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7
 SDI-00089,engagement_claimed_by,other,Clifford Lee says,https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7
-SDI-00087,incident_date,2026-12-13,"Sunday, December 13, 2026",https://demokratis.co.id/en/pickup-truck-cybercab-crash-miami
-SDI-00087,incident_type,collision,A collision involving Tesla's driverless Cybercab and a white pickup truck,https://demokratis.co.id/en/pickup-truck-cybercab-crash-miami
-SDI-00087,collision_with,passenger_vehicle,collided with a white pickup truck,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
-SDI-00087,vehicle_make,Tesla,Tesla Cybercab,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
-SDI-00087,vehicle_model,Cybercab,Tesla Cybercab,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,incident_date,2026-12-13,"A pickup truck making an improper left turn crashed into a Tesla Cybercab at Northwest Seventh Avenue and 19th Street in Miami on Sunday, December 13",https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,incident_type,collision,"A Tesla Cybercab, the company's purpose-built robotaxi, collided with a white pickup truck",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,collision_with,passenger_vehicle,"A Tesla Cybercab, the company's purpose-built robotaxi, collided with a white pickup truck",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,vehicle_make,Tesla,"A Tesla Cybercab, the company's purpose-built robotaxi",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,vehicle_model,Cybercab,"A Tesla Cybercab, the company's purpose-built robotaxi",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
 SDI-00087,location_city,Miami,"in Miami on Sunday, December 13",https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
-SDI-00087,road_type,intersection,at Northwest Seventh Avenue and 19th Street,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
-SDI-00087,system_named,robotaxi_or_driverless_service,the driverless Cybercab,https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html
-SDI-00087,engagement_status,confirmed_by_official_source,Miami Police Department reported that the driverless Cybercab was executing a legal left turn,https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html
-SDI-00087,engagement_claimed_by,police,Miami Police Department reported that the driverless Cybercab was executing a legal left turn,https://www.autoevolution.com/news/pickup-truck-hits-driverless-tesla-cybercab-days-after-miami-launch-279949.html
-SDI-00087,injuries,0,No injuries were reported.,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
-SDI-00087,police_action,citation_issued,The pickup driver was cited,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
-SDI-00087,responsibility_attributed_to,other_road_user,the pickup driver made an improper left turn and struck it,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
-SDI-00087,coverage_stage,initial_report,A pickup truck making an improper left turn crashed into a Tesla Cybercab,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,road_type,intersection,at Northwest Seventh Avenue and 19th Street in Miami,https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,time_of_day,daytime,on Sunday morning at Northwest Seventh Avenue and 19th Street,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,system_named,robotaxi_or_driverless_service,"A Tesla Cybercab, the company's purpose-built robotaxi",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,engagement_status,under_investigation,"Sunday’s crash would be reportable if the Cybercab’s system was engaged and the damage met the order’s bar, and neither has been reported.",https://evxl.co/2026/12/14/tesla-cybercab-first-miami-crash-pickup-improper-turn-nbc-6-correction/
+SDI-00087,injuries,0,No injuries were reported.,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,police_action,citation_issued,"The pickup driver was cited, according to local station WSVN.",https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,responsibility_attributed_to,other_road_user,Miami police told NBC 6 South Florida that the Cybercab was turning left from the correct lane when the pickup driver made an improper left turn and struck it.,https://www.ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463
+SDI-00087,coverage_stage,initial_report,"A pickup truck hit a Tesla Cybercab in Miami, damaging the pickup's front bumper and the back of the robotaxi.",https://autos.yahoo.com/ev-and-future-tech/articles/pickup-hit-tesla-cybercab-miami-162736402.html
 SDI-00085,incident_date,2026-12-11,My wife was almost T-boned this morning,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
 SDI-00085,incident_type,near_miss_or_erratic_driving,FSD v15 prevented his wife from being T-boned when a white SUV ran a red light.,https://teslahubs.com/blogs/tips/tesla-fsd-v15-brakes-for-suv-running-red-light-in-dallas-video
 SDI-00085,vehicle_make,Tesla,A Tesla owner in Dallas says FSD v15 kept his wife from getting T-boned this week.,https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video
@@ -230,25 +230,27 @@ SDI-00079,system_named,full_self_driving,Tesla’s Full Self-Driving (Supervised
 SDI-00079,engagement_status,claimed,with Tesla’s Full Self-Driving (Supervised) engaged,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,engagement_claimed_by,driver,I hit a temporary barrier,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,driver_seat_occupied,yes,while driving home,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00090,incident_date,2026-10-31,"On Saturday, October 31, around 2:13 p.m.",https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,incident_type,collision,The two collided right-front to right-front.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,collision_with,passenger_vehicle,an eastbound 2025 Chevrolet Silverado,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,vehicle_make,Tesla,a 2024 Model Y,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,vehicle_model,Model Y,a 2024 Model Y,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,vehicle_model_year,2024,a 2024 Model Y,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,location_city,De Leon Springs,in De Leon Springs in Volusia County,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,location_state_region,Florida,on a Florida highway,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,road_type,highway_or_freeway,on a Florida highway,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,time_of_day,daytime,around 2:13 p.m.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,system_named,autopilot; full_self_driving,Autopilot or “Full Self-Driving” was engaged.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,engagement_status,confirmed_by_official_source,The engagement status is “Verified Engaged.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,engagement_claimed_by,manufacturer,"Tesla filed one for this crash in November, in NHTSA’s latest data release.",https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,driver_seat_occupied,yes,"There were six people in the car: the driver, an adult passenger and four kids aged 4 to 12.",https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,fatalities,1,"The 12-year-old, a boy from Ormond Beach, died at the hospital.",https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,injuries,4,Three other children and the adult passenger were seriously injured.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,persons_harmed,subject_vehicle_passenger,Three other children and the adult passenger were seriously injured.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,police_action,investigating,FHP says the crash is still under investigation.,https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
-SDI-00090,coverage_stage,follow_up_investigation,"Tesla filed one for this crash in November, in NHTSA’s latest data release.",https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/
+SDI-00090,incident_date,2026-10-31,"The incident on October 31, 2026 killed a 12-year-old boy",https://voi.id/en/mobil/606358
+SDI-00090,incident_type,collision,The two vehicles collided head-on.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,collision_with,passenger_vehicle,an oncoming 2025 Chevrolet Silverado. The two vehicles collided head-on.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,vehicle_make,Tesla,a 2024 Model Y was traveling west,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,vehicle_model,Model Y,a 2024 Model Y was traveling west,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,vehicle_model_year,2024,a 2024 Model Y was traveling west,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,location_city,De Leon Springs,"in De Leon Springs, Volusia County",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,location_state_region,Florida,"De Leon Springs, Volusia County, Florida",https://voi.id/en/mobil/606358
+SDI-00090,location_country,United States,"in Florida, USA",https://voi.id/en/mobil/606358
+SDI-00090,time_of_day,daytime,at approximately 2:13 p.m.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,system_named,autopilot; full_self_driving,whether it was Autopilot or FSD,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,engagement_status,confirmed_by_official_source,"The activation status is “Confirmed Activation,” confirming that Autopilot or FSD was active.",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,engagement_claimed_by,manufacturer,Tesla reported this crash in November as part of NHTSA.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,driver_seat_occupied,yes,"There were six people in the vehicle: the driver, an adult passenger, and four children ages 4 to 12.",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,fatalities,1,The 12-year-old boy from Ormond Beach died at the hospital,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,injuries,4,three other children and the adult passenger suffered serious injuries.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,persons_harmed,subject_vehicle_passenger,three other children and the adult passenger suffered serious injuries.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,police_action,investigating,The crash remains under investigation by the FHP.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,regulator_involved,nhtsa,Tesla reported this crash in November as part of NHTSA.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,responsibility_attributed_to,driver,"When the driver attempted to bring the vehicle back, he overreacted, causing the Tesla to swerve left",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,coverage_stage,follow_up_investigation,Tesla reported this crash in November as part of NHTSA.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
 SDI-00020,incident_date,2026-10-30,"on October 30, 2026",https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,incident_type,collision,was involved in a minor collision with a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,collision_with,other,a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
@@ -331,24 +333,22 @@ SDI-00027,engagement_status,claimed,A Cybertruck running Tesla’s Full Self-Dri
 SDI-00027,engagement_claimed_by,news_outlet,A Cybertruck running Tesla’s Full Self-Driving made a pretty wild move Monday morning,https://teslanorth.com/2026/10/05/tesla-cybertruck-fsd-ambulance-red-light/
 SDI-00007,incident_date,2026-09-30,"At 11:43 p.m. on Wednesday, September 30, 2026",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,incident_type,collision,"The SUV left the road, hit a traffic signal pole on the corner of the intersection, and rolled over.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,collision_with,fixed_object,hit a traffic signal pole on the corner of the intersection,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,vehicle_make,Tesla,a 2025 Tesla Model X was heading east on Golden Gate Parkway,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,vehicle_model,Model X,a 2025 Tesla Model X was heading east on Golden Gate Parkway,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,vehicle_model_year,2025,a 2025 Tesla Model X was heading east on Golden Gate Parkway,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,collision_with,fixed_object,"The SUV left the road, hit a traffic signal pole on the corner of the intersection, and rolled over.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,vehicle_make,Tesla,a 2025 Tesla Model X,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,vehicle_model,Model X,a 2025 Tesla Model X,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,vehicle_model_year,2025,a 2025 Tesla Model X,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,location_city,Naples,"A Tesla Model X veered off Golden Gate Parkway in Naples, Florida",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,location_state_region,Florida,"in Naples, Florida",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,location_country,United States,"in Naples, Florida",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,road_type,intersection,approaching the Estuary Boulevard intersection,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,time_of_day,night,"At 11:43 p.m. on Wednesday, September 30, 2026",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,time_of_day,night,At 11:43 p.m.,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,system_named,autopilot; full_self_driving,Autopilot or “Full Self-Driving” was engaged.,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,engagement_status,confirmed_by_official_source,"marks the “Engagement Status” as “Verified Engaged,” meaning Tesla confirmed through its own telematics that Autopilot or FSD was on.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,engagement_claimed_by,manufacturer,Tesla confirmed through its own telematics that Autopilot or FSD was on.,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,driver_seat_occupied,yes,"The 48-year-old driver, also from Fort Myers, went to the hospital with non-life-threatening injuries.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,engagement_status,confirmed_by_official_source,Tesla’s own report to federal regulators says Autopilot or “Full Self-Driving” was engaged.,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,engagement_claimed_by,manufacturer,Tesla’s own report to federal regulators says Autopilot or “Full Self-Driving” was engaged.,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,fatalities,1,"Its passenger, a 50-year-old woman from Fort Myers, was pronounced dead at the scene.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00007,injuries,1,"The 48-year-old driver, also from Fort Myers, went to the hospital with non-life-threatening injuries.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger,"Its passenger, a 50-year-old woman from Fort Myers, was pronounced dead at the scene. The 48-year-old driver, also from Fort Myers, went to the hospital with non-life-threatening injuries.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
+SDI-00007,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger,"A 50-year-old female passenger from Fort Myers died at the scene, while the 48-year-old driver survived with non-life-threatening injuries.",https://www.yahoo.com/news/us/articles/tesla-model-x-autopilot-fsd-150846578.html
 SDI-00007,police_action,investigating,FHP said the crash remains under investigation.,https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,regulator_involved,nhtsa,"Under NHTSA’s Standing General Order, automakers have to report crashes where a Level 2 driver-assist system was engaged within 30 seconds of impact and someone is killed or hurt.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
-SDI-00007,coverage_stage,follow_up_investigation,"FHP said the crash remains under investigation. It hasn’t released the woman’s name, a cause, or anything about speed or impairment.",https://electrek.co/2026/11/16/tesla-autopilot-fsd-model-x-pole-rollover-naples/
 SDI-00029,incident_date,2026-09-19,"Last Saturday, we returned from a trip to Dublin, Ireland, via London Heathrow Airport.",https://www.torquenews.com/11826/tesla-cybertruck-owner-says-he-fell-asleep-while-driving-his-truck-highway-he-adds-after-18
 SDI-00029,incident_type,driver_asleep_or_absent,"It was after dark, and I was definitely feeling drowsy, falling asleep for a few seconds",https://www.torquenews.com/11826/tesla-cybertruck-owner-says-he-fell-asleep-while-driving-his-truck-highway-he-adds-after-18
 SDI-00029,vehicle_make,Tesla,Tesla’s full self-driving software came to the rescue.,https://www.torquenews.com/11826/tesla-cybertruck-owner-says-he-fell-asleep-while-driving-his-truck-highway-he-adds-after-18
