@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -10,7 +10,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00091.html",
    "first_reported": "2026-12-15",
-   "last_reported": "2026-12-15",
+   "last_reported": "2026-12-17",
    "sort_date": "2026-12-15",
    "headline": "A Police Officer Confronts a Driverless Tesla Robotaxi in Miami Beach",
    "headline_publisher": "CubaHeadlines",
@@ -122,6 +122,13 @@
      "url": "https://www.cubaheadlines.com/articles/348259",
      "published": "2026-12-15",
      "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Tampa Bay Times",
+     "title": "A Tesla Cybercab goes rogue in Miami Beach. Police got involved",
+     "url": "https://www.tampabay.com/news/florida/2026/12/17/tesla-cybercab-goes-rogue-miami-beach-florida/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
     }
    ]
   },
@@ -255,19 +262,23 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00087.html",
    "first_reported": "2026-12-13",
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-17",
    "sort_date": "2026-12-13",
-   "headline": "Just three days after its premiere in Miami, they collide with a Tesla robotaxi, and the police clarify who caused the accident",
-   "headline_publisher": "CiberCuba",
-   "source_summary": "A pickup truck collided with a Tesla Cybercab after making an improper turn, according to Miami police. The accident occurred three days after the commercial launch of these robotaxis and did not result in any injuries.",
-   "source_summary_publisher": "CiberCuba",
+   "headline": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning.\n\nMiami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street.\n\nTom Tarasovic was riding his bicycle when he encountered the vehicle.\n\n“Panic, it was sheer panic,” Tarasovic told NBC6. “There was nowhere to go. You’re hoping it didn’t hit you,” he said.\n\n#cybercab #tesla #miamibeach #bike",
+   "headline_publisher": "Facebook",
+   "source_summary": "Just two weeks ago, Tesla was celebrating another expansion of its Robotaxi service in Texas, bringing autonomous transportation to more communities north of Austin. Residents in the newly added areas could request a ride without…",
+   "source_summary_publisher": "Yahoo Autos",
    "auto": {
     "location": "Miami",
-    "model": "Tesla Robotaxi",
+    "model": "Tesla Cybercab",
     "tags": [
      {
       "key": "robotaxi",
       "label": "Robotaxi mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
      }
     ]
    },
@@ -606,11 +617,158 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "Electrek",
+     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+     "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "thetechnews.com",
+     "title": "Tesla Suspends Round Rock Robotaxi Service After Cybercab Crash",
+     "url": "https://thetechnews.com/story/tesla-suspends-round-rock-robotaxi-after-cybercab-crash",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "Yahoo Autos",
      "title": "A Pickup Hit a Tesla Cybercab in Miami. How Do You Move It Without a Steering Wheel?",
      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/pickup-hit-tesla-cybercab-miami-162736402.html",
      "published": "2026-12-16",
      "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "Facebook",
+     "title": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning.\n\nMiami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street.\n\nTom Tarasovic was riding his bicycle when he encountered the vehicle.\n\n“Panic, it was sheer panic,” Tarasovic told NBC6. “There was nowhere to go. You’re hoping it didn’t hit you,” he said.\n\n#cybercab #tesla #miamibeach #bike",
+     "url": "https://www.facebook.com/NBC6SouthFlorida/videos/a-tesla-cybercab-veered-off-the-road-and-onto-the-beachwalk-in-miami-beach-on-we/4202456263392112/",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "KarloBag.eu",
+     "title": "Tesla suspends Robotaxi in Texas after Cybercab crash and imposes new autonomous-driving restrictions",
+     "url": "https://karlobag.eu/en/technology/tesla-suspends-robotaxi-in-texas-after-cybercab-crash-and-imposes-new-autonomous-kjkn5/",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+     "url": "https://www.newsbreak.com/news/5074840917935-tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "EVs & Beyond",
+     "title": "Tesla suspends Robotaxi service in Texas suburbs after Cybercab hits guardrail",
+     "url": "https://evsandbeyond.co.nz/tesla-robotaxi-round-rock-suspended-cybercab-guardrail-crash/",
+     "published": "2026-12-16",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Verge",
+     "title": "Tesla Cybercabs suspended in Round Rock, Texas, following highway crash.",
+     "url": "https://www.theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "MLQ.ai",
+     "title": "Tesla reportedly pauses Round Rock robotaxis after a Cybercab crash",
+     "url": "https://mlq.ai/news/tesla-reportedly-pauses-round-rock-robotaxis-after-a-cybercab-crash/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo",
+     "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
+     "url": "https://www.yahoo.com/news/us/articles/round-rock-cybercab-hit-crash-134924339.html",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "blue News",
+     "title": "Tesla's driverless robotaxi gets lost on a pedestrian promenade in Miami",
+     "url": "https://www.bluewin.ch/en/news/tesla-s-driverless-robotaxi-gets-lost-on-a-pedestrian-promenade-in-miami-li.3714650",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+     "url": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "SecNews.gr",
+     "title": "Tesla suspends Robotaxi in Round Rock, TX after collision",
+     "url": "https://www.secnews.gr/en/759849/tesla-robotaxi-round-rock-sygkrousi/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Martin Cid Magazine",
+     "title": "A cyclist stopped a driverless Tesla Cybercab on Miami Beach’s Beachwalk",
+     "url": "https://www.martincid.com/technology-sv/tesla-cybercab-miami-beach-beachwalk-round-rock-robotaxi-paused/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Autos",
+     "title": "Tesla Suspends Robotaxi Service in Round Rock, Texas, Just Two Weeks After Expansion Following Cybercab Crash",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-suspends-robotaxi-round-rock-121820033.html",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "EVXL.co",
+     "title": "Tesla Cybercab Drove Miami Beach's Beachwalk, Police Want a Geofence",
+     "url": "https://evxl.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist-stops-geofence/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "WIOD",
+     "title": "Tesla Cybercab Enters Miami Beach Walkway, Prompting Police Response",
+     "url": "https://wiod.iheart.com/featured/florida-news/content/2026-12-16-tesla-cybercab-enters-miami-beach-walkway-prompting-police-response/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "evxl.co",
+     "title": "Tesla Robotaxi Riders Saw Round Rock Blocked After a Cybercab Crash",
+     "url": "https://evxl.co/2026/12/17/tesla-cybercab-round-rock-guardrail-crash-service-blocked/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Autos",
+     "title": "'It was sheer panic': Tesla Cybercab wanders onto Miami Beach walkway— as videos reveal separate crash on Texas highway",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/sheer-panic-tesla-cybercab-wanders-132141050.html",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AutoSpies",
+     "title": "Tesla Suspends Robotaxi Service In Austin Suburb After Severe Crash",
+     "url": "https://www.autospies.com/news/index.aspx?submissionid=133148",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Auto Wire",
+     "title": "A Miami Beach Cyclist Stopped a Driverless Cybercab on the Beachwalk With His Bike — Now Florida Law Leaves Police Asking Tesla to Fix It",
+     "url": "https://theautowire.com/2026/12/17/a-miami-beach-cyclist-stopped-a-driverless-cybercab-on-the-beachwalk-with-his-bike-now-florida-law-leaves-police-asking-tesla-to-fix-it/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Drive Tesla Canada",
+     "title": "Tesla Splits Austin Robotaxi Service Area in Two Following Cybercab Crash",
+     "url": "https://driveteslacanada.ca/news/tesla-cybercab-crash-round-rock-robotaxi-restrictions/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
     }
    ]
   },
