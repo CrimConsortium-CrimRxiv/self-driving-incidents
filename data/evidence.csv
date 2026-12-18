@@ -1,4 +1,18 @@
 case_id,variable,value,quote,source_url
+SDI-00092,incident_date,2026-12-15,on December fifteenth,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,incident_type,collision,striking the barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,collision_with,fixed_object,striking the barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,vehicle_make,Tesla,A driverless Tesla Cybercab,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,vehicle_model,Cybercab,A driverless Tesla Cybercab,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,location_city,Round Rock,"in Round Rock, Texas",https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,location_state_region,Texas,"in Round Rock, Texas",https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,system_named,robotaxi_or_driverless_service,A driverless Tesla Cybercab carrying no passengers crashed into a barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,engagement_status,mentioned_only,A driverless Tesla Cybercab carrying no passengers crashed into a barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,driver_seat_occupied,no,An empty Tesla Cybercab hit a barrier in Round Rock,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,injuries,0,No one was hurt,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,police_action,investigating,Police are investigating,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,regulator_involved,nhtsa,The National Highway Traffic Safety Administration told TechCrunch it knows about the crash,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,coverage_stage,follow_up_investigation,Police are seeking Tesla’s video of the passengerless crash.,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
 SDI-00091,incident_type,other,A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab.,https://www.cubaheadlines.com/articles/348259
 SDI-00091,vehicle_make,Tesla,a parked Tesla Cybercab,https://www.cubaheadlines.com/articles/348259
 SDI-00091,vehicle_model,Cybercab,a parked Tesla Cybercab,https://www.cubaheadlines.com/articles/348259

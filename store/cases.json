@@ -26006,7 +26006,7 @@
     ]
    },
    "case_id": "SDI-00087",
-   "code_attempts": 5,
+   "code_attempts": 6,
    "coding": {
     "claims": [
      {
@@ -26610,10 +26610,330 @@
      "summary": "Miami Beach police requested additional software restrictions from Tesla after a driverless Cybercab entered the city's pedestrian Beachwalk and prompted intervention from a cyclist.",
      "title": "Tesla Cybercab Enters Miami Beach Walkway, Prompting Police Response",
      "url": "https://wiod.iheart.com/featured/florida-news/content/2026-12-16-tesla-cybercab-enters-miami-beach-walkway-prompting-police-response/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQUUtcUVZZjBNOHFOQk1DNndNcHlMZmNCSTNyM2sxbXVPSldCZURMTFNMdWNVRnV2Y0REN3BqVFZXMU5wX055SlpTcGJ0SXlSQmhUR3NoTHVTeHBfbkRwb1ltcm00anhsQjdIVzI0RTFCemdWSnlEM1d2LWp0aGYtb1RtdTR6V3BYNTNaYVRsT1BmaUVTdHZPQmRVd0xDNXhVc29xWVctRTlUYUdBdEZTSTVMczRHOGd5dkFFbHNDSGJ3OHEtXzFJU29fLWxkaklEaHVicGQtOHQ0OG1pbnI2eHBWUTEtazcxRnlMb09WOWdGMGZ1dDg3SGotSE44dnd3SjMzREhHbEI?oc=5",
+     "published": "2026-12-17T12:22:41Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Suspends Robotaxi Service in Round Rock, Texas, Just Two Weeks After Expansion Following Cybercab Crash",
+     "url": "https://www.newsbreak.com/guessing-headlights-373736147/5075717498218-tesla-suspends-robotaxi-service-in-round-rock-texas-just-two-weeks-after-expansion-following-cybercab-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNaTdYU2tJTzJRNjRIbTUxekxqeTliTGE4RUZCb20zY0gyYUFHY2t3ZXJyeFFIaE1maF9YdFlYVDl3d3h0ZDNJUFI3UFBhclFSQVI0alN5STc5Xy16cTRzYXMxU1hTaTZBcmJFcGZ6UUZScVIwQUE2YTd3NVh5eS1jOEREcUowdXpDNEZTQ1F3SlFyTmtmM09iUlRLY2FrZ2JPMUNaXzQ2OW1jUFRQMndRSDJxRTZjUmZFQ3ZpdEVSc0ducTd5dWpjU2E4bC1wLVFQNHM4WENWOGgxS0pCRklKRWhxeDl2VU5mY0lhRjNiakFWSlZKMkFHajk5bGpjNDhGSkt3TmZfS0pfV1gwS3R1VHF2Nmh4Z3NTeENRSnFJQzM2aTYtU3VHX282LWFGRFpMdXRwZTB0NExFNEtIMnlUWnpEdmxTeHQ0bWkyVEdfS1NnNTVpcGtr?oc=5",
+     "published": "2026-12-17T16:57:52Z",
+     "publisher": "GuruFocus",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla (TSLA) Pauses Texas Robotaxi Service After Cybercab Crash",
+     "url": "https://www.gurufocus.com/news/9262074/tesla-tsla-pauses-texas-robotaxi-service-after-cybercab-crash?utm_source=marketwatch&utm_medium=syndication&utm_campaign=headlines&utm_term=TSLA&r=4bf001661e6fdd88d0cd7a5659ff9748&mod=mw_quote_news"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzFWckNrMzJlQW4tZjZibG54VG5lejR6elFfOEEwdEdPTEwyM0syRGRTY0hRaDBRd1V5Unh3RTNwVkxERUp1ZGxXbXlITHJWQVhGNWpjdDJiNzh3TVR0U1M3QV9TLUZhaWZKNmRla01MLWp1WG9UUmltMllpMlNmcXZ5RnJuc3pxVE91WFR1UlNuekxTZDVjTkdZRWNoVmpjV2M4ZWp0U1k?oc=5",
+     "published": "2026-12-17T18:12:33Z",
+     "publisher": "Gadget Review",
+     "resolved": true,
+     "summary": "Tesla Robotaxi service is blocked in Round Rock and Pflugerville after a Cybercab hit a guardrail on December 15, with key crash details still unconfirmed.",
+     "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail",
+     "url": "https://www.gadgetreview.com/tesla-blocks-robotaxi-service-in-texas-after-cybercab-crashes-into-guardrail"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0ZPZFRrSTJtOGJ4emUxbmdKdHRuUFBKTjZBMmZGdXpYdnp6LVYxLVZWNVAzSjdkbXlKNnViVUg3bWhvYWpSX2VFZjlMRDMwS1gzOVdwdlVGanFUQlBhaFpFZjRvUUNoXzlsaG9yZUNkWXlKOUpOZG9aR20zZ2pLTzNkc0ZlczkwM1M3OW1JVXR3dzhK?oc=5",
+     "published": "2026-12-17T18:12:33Z",
+     "publisher": "Yahoo",
+     "resolved": true,
+     "summary": "Tesla Robotaxi service is blocked in Round Rock and Pflugerville after a Cybercab hit a guardrail on December 15, with key crash details still unconfirmed.",
+     "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail",
+     "url": "https://www.yahoo.com/news/us/articles/tesla-blocks-robotaxi-texas-cybercab-181233318.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zZ25CVUVXZjZwSGFXYTJoV1RrUE8yaTJYZTFkeHVMT2RZLUYwY2JTT2pFa2RBXzNJajlSVjZJU2RsRTkzV3R1N3ppcE5vczJJV3VOclJhY1h3dEpnSFE?oc=5",
+     "published": "2026-12-17T19:34:00Z",
+     "publisher": "cwibc.co.id",
+     "resolved": true,
+     "summary": "Tesla restricts Robotaxi operations after a Cybercab crashes into a guardrail in Round Rock, Texas, disrupting routes and raising regulatory concerns.",
+     "title": "Tesla Suspends Robotaxi Service After Texas Cybercab Crash",
+     "url": "https://cwibc.co.id/en/tesla-robotaxi-texas-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kMUlvOXdQZXpBX3V6NmRXaWZJanZuTFNFbkJBdms3Uld3dERkaERGbmo2UkQ5eUtsUzV3dnRxN2R0b2hpeXlHQjBsRElscGdvU2paeVNPdGtHT2h2WlQ3U1lkTGh2Nl9aWGhvQjgwUmt5SnlxNmc?oc=5",
+     "published": "2026-12-17T20:35:00Z",
+     "publisher": "BigGo Finance",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Halts Texas Robotaxi Service After Cybercab Strikes Guardrail",
+     "url": "https://finance.biggo.com/news/f6d8e742-f78a-40d1-8ae2-6b04015a2323"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tNlRSSmoyOGxpd1RlUm40U0JXZGhndklCWU5DSGFYWVJlTnRXMXROcUNfVUMtTkZFWEZBRTQ2S1hVbEhGdUNaYXVFQzE2T3VIeHlrZjV0S1lkaE8tU1RJWU1pdDljUQ?oc=5",
+     "published": "2026-12-17T22:08:00Z",
+     "publisher": "Peradaban.id",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
+     "url": "https://peradaban.id/en/tesla-robotaxi-texas-suspension"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRQ2xQSEgzaFhOSmRUNk56TzViQ2JKYjV0VmctaGMyck5aOExuOFJKTFFVcXl6VU1nZ01BeEtOeU12bG9LRUp5UXVTeUdnSEVCM2dEa2kyMVFkQTA3eTRyai1tZkY?oc=5",
+     "published": "2026-12-17T22:09:00Z",
+     "publisher": "cwibc.co.id",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Blocks Texas Robotaxi Service After Cybercab Crash",
+     "url": "https://cwibc.co.id/en/tesla-texas-robotaxi-suspension"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVhhTHNrTUtBMFNNNm1TQk9PNGNkekRoSVJRbTRkRU9JMTJITDJlRlNQUEJ5NGY0c1R5d01EcWVDQl9nSjhRSVZTN2pQLUpiUWp6VmQ0TXZkVGswd0Vkd0lfQVo5WVMyMGNSUWJ2cmE0RmY5ZGwwZXZLaFJPRGstano4S1ozSk9zN2x6T3ZKSlNydExYamZkejJ6c9IBoAFBVV95cUxNUWtGWGc4U2NXajItX1pONzZfQlZsYVVPa3hpajIxTnpIQTE5Y0lKY19ZY0E3bTFxMXVoajZkM2ZTaXg1LWhwM3d3Q1BTdGg2SHdmODhfM3pKWnQwa1lyRUdmNWt4S3FIRnk0VGpJOGNkVW5zSnFlM0c1bmhVVVd2Zlk2Ti10U0V1SnRVMW9ESDFxWmsxM1pTaW42SU9XVXFy?oc=5",
+     "published": "2026-12-17T23:21:58Z",
+     "publisher": "KXAN Austin",
+     "resolved": true,
+     "summary": "Tesla has paused its Cybercab service in Round Rock and Pflugerville, Texas, following a Cybercab crash in the area Tuesday.",
+     "title": "Cybercab service paused in Round Rock, Pflugerville after crash",
+     "url": "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW5JUEFWbUY3bEMzWnJtVHhLbFNBT2ZlRVN2enJqMjc4N211VVh6RXRzcmdtQlF2TVZKLWhmVzFZU1RuSEVMQ3Y0VHcwc3d4Sjd2VUY5ckhHLTFpSWlqOEtTMHh2d3gtTnBkNkxwSTFiNUFsNS1fZ1BMbjhPLWxMRktRdjFSNm1SYm5QNjJSQWZURnNIMkVWMzdwWU9ac1VnVnRUdVBWMnQyNEFybEhmMg?oc=5",
+     "published": "2026-12-18T00:30:00Z",
+     "publisher": "Nacionale",
+     "resolved": true,
+     "summary": "",
+     "title": "Is Tesla robotaxi service paused in Round Rock? What we know about the Cybercab guardrail crash",
+     "url": "https://www.nacionale.com/en/articles/is-tesla-robotaxi-paused-round-rock-cybercab-crash-guardrail-what-we-know"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUzZ6RWNCZEo4bDZ0RVBHUmdwLWczWEVYcElVanA4T1h5Y0xyWTh5b1pEUHdOMnM1a0owT00tS01wc0paTEdQb3EyOG9FbTRQMVVYZkhNeE4xSjd1U2ZTX1dUdzBxUnRfZnNBaUg1X3V4cmlySFF2dXRjWW9YbVNjUFB4dU1EVnZoNm1PUHF5RFVfd1k?oc=5",
+     "published": "2026-12-18T10:36:17Z",
+     "publisher": "www.techtimes.co.uk",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Suspends Robotaxi Service Just Two Weeks After Texas Expansion as Driverless Cybercab Slams Into Road Barrier",
+     "url": "https://www.techtimes.co.uk/tesla-round-rock-robotaxi-restrictions-cybercab-crash-1811236"
+    },
+    {
+     "published": "2026-12-17T14:55:45Z",
+     "publisher": "TechCrunch on MSN",
+     "resolved": true,
+     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+     "url": "https://www.msn.com/en-us/technology/tech-companies/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/ar-AA2jO6Sv"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
+     "published": "2026-12-17T22:55:45Z",
+     "publisher": "TechCrunch",
+     "resolved": true,
+     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+     "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    },
+    {
+     "published": "2026-12-17T16:05:42Z",
+     "publisher": "Austin American-Statesman on MSN",
+     "resolved": true,
+     "summary": "Cybercab took \"evasive action\" to avoid a potential collision before Round Rock crash, police say.",
+     "title": "Tesla robotaxi app blocks some Austin-area trips after crash",
+     "url": "https://www.msn.com/en-us/autos/self-driving-cars/tesla-robotaxi-app-blocks-some-austin-area-trips-after-crash/ar-AA2jP3z4"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbFNKenl0Z09yWkN2Slg3LXBXRlE2WE9UOGZxZlFTWk1uRTA3Uzg5NkJYel85dGE3aUNyaUlxQnVQaXFoTF94bWdwcHcwcm4wUmo3c2F3eVNLWXJfenlVM3VoelhZZ0Z1TnlDTTJLejRuZHUxLU1oNnZxbXJubkRZaTBXdVMyWHBrT0NxU1VuTGg?oc=5",
+     "published": "2026-12-18T01:47:10Z",
+     "publisher": "Austin American-Statesman",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla’s robotaxi app is blocking some trips after a Round Rock crash",
+     "url": "https://www.statesman.com/business/article/tesla-cybercab-crash-round-rock-22586695.php"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5",
+     "published": "2026-12-18T08:58:13Z",
+     "publisher": "Seeking Alpha",
+     "resolved": true,
+     "summary": "Tesla Cybercab with no occupants hits a barrier north of Austin after Round Rock police say it took evasive action; no one was hurt.",
+     "title": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+     "url": "https://seekingalpha.com/news/4684222-tesla-cybercab-crash-police-say-robotaxi-took-evasive-action"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHIxOU5oSnVkdmtCVExUN0VicTh5bjY3M0RHLXg5TndaSF85MVFSUGZCVldJcEl1amRSYjVWb19sYVpValVNVHhOMFVSdjZZVGRsS3RKNFoyZ1NDaFJfRzBMZi1mZmVTVkxkc2NyTE4zdzlrcE14cGQza01ZWk1tdkFXZGloa28?oc=5",
+     "published": "2026-12-18T12:44:00Z",
+     "publisher": "evxl.co",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Cybercab Took Evasive Action Before Barrier Crash, Police Say",
+     "url": "https://evxl.co/2026/12/18/tesla-cybercab-round-rock-crash-evasive-action-nhtsa/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXF0ZnZidHpGSVUyQzhLNU4yVHNtSlphUDZFd09jSURaLWJnYi1yNmI0X2ZfWVBSMENwSzJJcUtaWlJnNnRLYlB3elE4N3VESXdqVnhZNzFLSDhNNzluMXR3QWcxS2c1UW1JUGZCR0V0bTRUUGdYaEJZNEFZVGZJS3lR?oc=5",
+     "published": "2026-12-17T16:46:00Z",
+     "publisher": "Electrek",
+     "resolved": true,
+     "summary": "A driverless Tesla Cybercab drove onto Miami Beach's pedestrian Beachwalk until a cyclist blocked it with his bike. Police now want Tesla to geofence it.",
+     "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+     "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUkwU3pObHBnV0RMZ3J2cDRWRlZrYVBUWjRZZUpKNk5JN0ZBWGVoYWxhNlJMQ3lQY0dFTWUzUjdyOHpMTHJqdkZUMHhVTklGQjYxeU83clRLUHdXSl92ZFA0VnNnVlRvenRKdWRGem14QTY2QkRibjhWUHh6S1lhWi00bTRrMGNNLXpPejhDMHlXcTNKVThBUUVUekRhQmtlNXdIdU5KU083RTJHSElHaFM2eHBLMmpOVThBS1A2Zw?oc=5",
+     "published": "2026-12-17T17:20:00Z",
+     "publisher": "Not a Tesla App",
+     "resolved": true,
+     "summary": "Tesla Robotaxis stopped using 45+ mph roads after a Cybercab crash, splitting Austin’s service area. Tesla hasn’t said if it’s temporary.",
+     "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
+     "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0X0dVeEFkdnNLN2QwdlM5dkJ4MEUyYm5adThhVkhmcjZSaGtKMllTbGN4S0FERUFBSTE2U1YxVDNxZEUtaXhDZVlYRVYzZU1GZTNqZ0M5aDV6RW02RXNEZjEwUmdSNGJuV2FDOFplUXJIdUdwUEdzRjFuWQ?oc=5",
+     "published": "2026-12-17T19:34:00Z",
+     "publisher": "BeritaJejaring.co.id",
+     "resolved": true,
+     "summary": "Tesla restricts Robotaxi operations on roads with speed limits of 45 mph or higher after a Cybercab crashes into a guardrail in Round Rock, Texas.",
+     "title": "Tesla Restricts Robotaxi Routes After Cybercab Crash in Texas",
+     "url": "https://beritajejaring.co.id/en/tesla-robotaxi-texas-crash-restrictions"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XMEh6VFZBQ2hUYTZoLThDdndYX0Vhd3BBWG13dDNEUTNzN2kya3djeFVoSFNqSEtLdm1WRDB3czA4Wl9TN3JJTlEwenJpUDlpTEF6cUNKRmR3SEVMRndBU28zQTVaQQ?oc=5",
+     "published": "2026-12-17T19:35:00Z",
+     "publisher": "Peradaban.id",
+     "resolved": true,
+     "summary": "Tesla suspends Robotaxi service in Round Rock and restricts faster roads after a Cybercab crashes into a guardrail, disrupting connections around Austin.",
+     "title": "Tesla Restricts Robotaxi Roads After Round Rock Cybercab Crash",
+     "url": "https://peradaban.id/en/tesla-robotaxi-round-rock-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2dm5PRDhIUHVMeGVlQmJzeFBvd0hqcUFvMXFiZS16Z1dwX05XbDlUbzNjNi1OVGR1b2xSUmZhUXJqVm04VDhZclNMZXRjX3dhV0t1MEl3QWFwak9JZWZSSWNXcDNOclpHV1RvWC1VdDVUUC05?oc=5",
+     "published": "2026-12-17T19:36:00Z",
+     "publisher": "Limapagi",
+     "resolved": true,
+     "summary": "Tesla restricts Robotaxi operations after a Cybercab struck a guardrail in Round Rock, disrupting connections between Austin-area service zones.",
+     "title": "Tesla Restricts Robotaxi Roads After Cybercab Crash in Texas",
+     "url": "https://www.limapagi.id/en/tesla-robotaxi-texas-crash-restrictions"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkVORGJYM2tPalRtb2tPMnRiMGtDZXM5M1hFaU5GcHJNek9rWGVTY3RvR2tmdkR3S3hHN0NDSVFBSHlLRFQ2bW5ISUZpVVJvc3p0Mkk4Q2VWRHFPMVhhaXpxTW5iUFBIaDFweXhxLUJIdEJrWFAyWTRvdXdpeEdvRGl6SVpSM1VrU25MZGNIZ3NFa0FWZUNQX1cwLWN2UVFjbFNCdS1B?oc=5",
+     "published": "2026-12-17T21:02:17Z",
+     "publisher": "Teslahubs",
+     "resolved": true,
+     "summary": "Tesla Robotaxis appear to be avoiding roads with speed limits of 45 mph or higher following a Cybercab crash into a guardrail in Round Rock, Texas, on December 15.",
+     "title": "Tesla Robotaxis Avoid Faster Roads After Round Rock Cybercab Crash",
+     "url": "https://teslahubs.com/de/blogs/tipps/tesla-robotaxis-avoid-faster-roads-after-round-rock-cybercab-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40cWZYQjA4VVdlb1ltcDFaZEl4TWFyMDRWT2hYd3dQTFNNd3QzQXItdlZNSzVQQ2t2N3lqaGZGT1lqTHlNemhWWUdzWmtob3ZsVWhLOTYwZU5ROUpWcnc0QlZyeHB1N1RtZzVRNWN1OE1GQQ?oc=5",
+     "published": "2026-12-18T12:29:04Z",
+     "publisher": "Quartz",
+     "resolved": true,
+     "summary": "Round Rock police say the driverless Cybercab had no occupants and took evasive action, and NHTSA is seeking information…",
+     "title": "Tesla pulls robotaxis off faster roads after Cybercab crash near Austin",
+     "url": "https://qz.com/tesla-robotaxi-cybercab-crash-austin-roads-121826"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QLWJCakdIVW1YZlZMWTIxQi1ta2JLTy1fd3IyUjJCeVhSZ2hwTlBhb0ZHdldIckVqQy1SWTdYT1FIVUJTRVhxN3RqempsOE1LckhsQmRNd2JjeUxqTENZS25tTnppbDhFeHpzQm52aF85bW8?oc=5",
+     "published": "2026-12-17T23:04:15Z",
+     "publisher": "Crypto Briefing",
+     "resolved": true,
+     "summary": "An empty Tesla Cybercab crashed into a barrier in Round Rock, Texas, weeks after robotaxi expansion. Police say it took evasive action.",
+     "title": "Driverless Tesla Cybercab crashes north of Austin weeks after robotaxi expansion",
+     "url": "https://cryptobriefing.com/tesla-cybercab-crash-round-rock-texas/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3oxQWZvM3Yxc3pzdjMxeEN5RDdzVFlFVTJaUUtEX0ppQXhNNGNtcHU4cjhMYUhBRUJoM3Z1NHdMekFvazI0MW9pZ203Z1hYZFUxQXBYV0NSTTZjOHRScjhoc2VQMkg1UFV0aE9GSHVObkNDVnRLQ1VZU29fc1lDSFJ2a1dOLWxDaWc0cHRPV1BCazNqOFE?oc=5",
+     "published": "2026-12-18T03:42:36Z",
+     "publisher": "GuruFocus",
+     "resolved": true,
+     "summary": "",
+     "title": "TSLA: Tesla Cybercab Hits Barrier in Round Rock Crash",
+     "url": "https://www.gurufocus.com/news/9263051/tsla-tesla-cybercab-hits-barrier-in-round-rock-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01Q05ZUVNyRFRnR25pcndodEd3ZHBOdlZUOEd4eTNBejdXeVViLXlZZVVEU2tYcEYyaTdFcDMyWkpuZG4wNnNGeUJ1RmNFRThxdUdCR1JWMnBIMUxOTzdFUk0zUmNsSjBJR1JCQ3lwUl83dDRIdnc?oc=5",
+     "published": "2026-12-18T06:55:00Z",
+     "publisher": "BigGo Finance",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla's Driverless Cybercab Swerves, Hits Barrier; Operations Suspended in Round Rock",
+     "url": "https://finance.biggo.com/news/415c4711-9c59-47b1-b290-0fbc3ae06474"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXFwaXlUbnJud25rT0lHd0pLMzQ1ZnRlZkRiNG5lYTk0c1V3bEktYjZ3VFM1TXlEWnB2TnBuU2RuR0JoTlo2UmVTNUlBLUM3Z3p4MG9CMUxkZXJIV3lxQjR4UWFnT2t4UEEyMTBjemVaSm5sS0h0NDJIdW0zSkEwLVQ3SU9NdDAyTmc?oc=5",
+     "published": "2026-12-18T08:23:00Z",
+     "publisher": "Interesting Engineering",
+     "resolved": true,
+     "summary": "A Tesla Cybercab reportedly strays onto a Miami Beach pedestrian walkway, forcing a cyclist to intervene.",
+     "title": "Cyclist uses bike to halt errant Tesla Cybercab on Miami Beach path",
+     "url": "https://interestingengineering.com/innovation/errant-tesla-cybercab-in-miami-beach"
+    },
+    {
+     "published": "2026-12-17T19:21:00Z",
+     "publisher": "WSJ",
+     "resolved": false,
+     "summary": "The driverless car, which didn’t have occupants, hit a road barrier in one of the worst crashes it has suffered on public roads to date.",
+     "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0liLXZIdEJuU2R4M1pXT3dZQkxnOXh4V05XOGdHQklnUXpBVGxZcWZsS1laWDY1cWdMXzFZU2N3MjBqTWxLbWpBa1hDMmpJNmcyT3I3V0hRZ0ZBTjNadWNhVktUWVktS0h6Z1FpbGZiYm9PZjdNV2N5OFctTXhnSWJON1V0SWUyVV9zbDBvWlQ4ellwc0E5MXVqSlBTekhyOHpWaQ?oc=5",
+     "published": "2026-12-17T20:16:06Z",
+     "publisher": "Yahoo Finance",
+     "resolved": true,
+     "summary": "Key TakeawaysA Tesla Cybercab hit a guardrail in Round Rock, Texas, on Dec. 15, and Tesla paused Robotaxi rides there the next day.",
+     "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/musk-tesla-superhuman-vision-robotaxi-201606561.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNajBVcjRfdDBRdVc0SUZWS29fcUJPU0MyYXF3WDR0NW1ZTC1PdnRCeTc5LWRJM3g0WXVMdFVMTk1QX2x2Q09sdExwcEU5cUFSTnF0NU9rX3BtV2lEcDhRbzFoWFVPUkRDbzR3ZXpOS3VkRFAwbTJodW9HRllrbTkxcU1KQnVMaFBiOU9OZTFTazFZM1FUdUUxX3p4dlZ5Z2RkQ3VvMVFQSkR2ZmNyVkU1clFhaW92aDFTelVqQUdn?oc=5",
+     "published": "2026-12-18T08:33:54Z",
+     "publisher": "TIKR.com",
+     "resolved": true,
+     "summary": "At 171x earnings, Tesla can’t afford to stay quiet on this one…",
+     "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
+     "url": "https://www.tikr.com/it/blog/musk-tesla-has-superhuman-vision-a-robotaxi-crash-in-round-rock-gives-tesla-bears-an-opening"
+    },
+    {
+     "published": "2026-12-18T00:00:12Z",
+     "publisher": "KVUE",
+     "resolved": false,
+     "summary": "Investigators believe the Cybercab \"took evasive action to avoid a potential collision.\" ...",
+     "title": "Round Rock police investigating crash involving Tesla Cybercab",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTg2SkcwY1Q1WlBWODkwbTJMYnQ2SXhNUnVjMVlqY25VZnIxOFdBYS1ubjVFT1JoVGlySk1fWWtqNWdlbGFpZnA4aWVQeWF5VzdPaG9vVnNyOVBtSjU3VGYzMnRKVjJFMVRxNnNPV1JDMDFLWVQ5V21YMnlrTEFGNkl5NVFYbkd5dWM0U04xc2dqSmczYTFESEFqTzJEYko2RGZkcmNFZ3VDMV81QmQyczMza2F1R2F6UHdWT1dfRThYbDE3SzQ4QkFIdDBBVDg4TGttNEV3?oc=5"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYjNIeHZCVHF4b1dsZ1MxOWFzNGVuMHh5VkRrOGtrNmQxNm54WkdwWDZDd0JicmY5ZjViYzZGOUNiVVJKUEtTSDhyUzdNYnVmM0dCRzk0eVJFYU4yd0pobVNRQ0pRWFMydlI3QWduVmZWUUxTWFBSdU12Si1PTHlYeW9hT2NkTGRrOTRYWHFSUmQ0RkE?oc=5",
+     "published": "2026-12-18T00:32:49Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "A Tesla Cybercab hit a road barrier in Round Rock on Dec. 15 after taking evasive action. No injuries. Here is what is confirmed and what is not.",
+     "title": "Cybercab Crash Near Austin: 0 Injuries, 1 Barrier Hit",
+     "url": "https://shattered.io/tesla-cybercab-crash-round-rock-evasive-action-zero-injuries-dec-18/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2RXZ0ZmNUNGVHlFM0VlVmFhYXNlQXo4QjFUbVNYS2hKdnIxc2ZfVUpiRS1Ja0phbVk2Wk1GaGpWTUhZU2pvendkTm5kRlRBX2lKVWpmVGNxS0lJU2hFTGUxOEFtSmItQjQyUDY4X05iQXlYWGtNVk1WVnF0UlFyLU9wZFh6cjRvNzIxcGdVMGM?oc=5",
+     "published": "2026-12-18T03:18:36Z",
+     "publisher": "NeoTeo",
+     "resolved": true,
+     "summary": "A Tesla Cybercab hit a barrier in Round Rock Dec. 15. KXAN reported that on Dec. 17, Tesla’s app marked both Round Rock…",
+     "title": "Tesla Cybercab crash in Texas: app block reported in two areas",
+     "url": "https://www.neoteo.com/en/tesla-cybercab-crash-in-texas-app-block-reported-in-two-areas"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUV9hbjZfbVJPaFJ2cm1ib3k5YVQxSGNVQWsyU19zdzJWLTdVR3I5T0t4Y3owaWpqRTUzX1lsUjZsVHlEbHdLcEJBdUJBZnlMWTcwWG5HSndLNWM5ZUJ3YTFZdGJXaDd1dktIcE9Jc2RidnVWZEpzU1RIQW93XzV1WG9SRjlaWnlUdWhEZ042TlZ2V09kOHdhcEM2UEN3Rl9LeWhJTmVn?oc=5",
+     "published": "2026-12-18T14:40:09Z",
+     "publisher": "Benzinga",
+     "resolved": true,
+     "summary": "Elon Musk wants to take Tesla (NASDAQ:TSLA) robotaxis nationwide. But following a Cybercab crash in Texas this week, Tesla’s cars appear to be avoiding faster roads, splitting its Austin service area ...",
+     "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64289648/tesla-robotaxi-expansion-texas-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcXhncl9pc0FoME9YSDUydkRQY3BxRDBIb1ljS3ZrM3hOUTJEZEdScFd3WU1KaDNuQmFxajhlOUhjR3hJV3UwU3d4Q0diYzFoSlJybHFtMG9ESXNUVnRHbkpnWmpNNkVkbzU2UFdTX2RCbkNuYkROelZMQTQtV1J3MzdCemFONDBWOHoybnVDajNUamtnaVpVUlFXWW1sMnJId196RXAwRFNZdUxwOG0tQnY0RGxDVmNmZnRUd1lKVmdxcTR5VDhScFlhTmF1R0xQMS1rWHlnamw2ek5nMnpoUmRBVQ?oc=5",
+     "published": "2026-12-18T12:17:00Z",
+     "publisher": "www.foreignpolicyjournal.com",
+     "resolved": true,
+     "summary": "A guardrail collision in suburban Texas is now drawing scrutiny to Tesla (NASDAQ: TSLA) at one of the most consequential moments in its autonomous vehicle push.",
+     "title": "Tesla (NASDAQ: TSLA) Cybercab Crash Threatens Robotaxi Expansion Just As California Permit Review Looms",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/18/tesla-nasdaq-tsla-cybercab-crash-threatens-robotaxi-expansion-just-as-california-permit-review-looms/"
     }
    ],
    "status": "published",
-   "updated": "2026-12-17T16:38:00Z"
+   "updated": "2026-12-18T16:17:29Z"
   },
   {
    "added": "2026-12-14T01:56:27Z",
@@ -27441,7 +27761,7 @@
     ]
    },
    "case_id": "SDI-00091",
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": {
     "claims": [
      {
@@ -27527,9 +27847,9 @@
    "headline_publisher": "CubaHeadlines",
    "key": "k523",
    "maker": "Tesla",
-   "needs_coding": true,
-   "source_summary": "A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab. Approaching the driver's side...",
-   "source_summary_publisher": "CubaHeadlines",
+   "needs_coding": false,
+   "source_summary": "A Tesla CyberCab went rogue Wednesday morning, veering off course into a pedestrian-only area in Miami Beach, according to police. Miami Beach police officers responded just after 9 a.",
+   "source_summary_publisher": "AOL.co.uk",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtR1BJYUo2UEU4Ym1uQi1LaDdOLXhwZlVHU2FVRE1kSEF5c3lqbGlsLV8xR3NFNzlwMmxfTld1VGtNNVlfSnB2SHZpZXlNYVVmSG45TUF0TWY?oc=5",
@@ -27548,10 +27868,19 @@
      "summary": "",
      "title": "A Tesla Cybercab goes rogue in Miami Beach. Police got involved",
      "url": "https://www.tampabay.com/news/florida/2026/12/17/tesla-cybercab-goes-rogue-miami-beach-florida/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWtFR2ZLaTlLSTRlWW84NDk5UVZsbEhpMl80QU0waDFwVnZLV19ZS1FDRnJMQ3BrT1FQck1hNnhzMVV2VnJQRXh6dzdnUU1pY3lPOWpqMGluNVQtdUJQMzdJYWZxMlFiTTlrTEp1X1ZxemxiZUN5dUtoNE84SnBIZzBkQQ?oc=5",
+     "published": "2026-12-17T17:01:13Z",
+     "publisher": "AOL.co.uk",
+     "resolved": true,
+     "summary": "A Tesla CyberCab went rogue Wednesday morning, veering off course into a pedestrian-only area in Miami Beach, according to police. Miami Beach police officers responded just after 9 a.",
+     "title": "A Tesla Cybercab goes rogue in Miami Beach. Police got involved",
+     "url": "https://www.aol.co.uk/articles/tesla-cybercab-goes-rogue-miami-163243000.html"
     }
    ],
    "status": "published",
-   "updated": "2026-12-17T16:37:54Z"
+   "updated": "2026-12-18T16:17:51Z"
   },
   {
    "added": "2026-12-16T19:56:13Z",
@@ -27620,10 +27949,295 @@
    ],
    "status": "excluded",
    "updated": "2026-12-17T16:37:44Z"
+  },
+  {
+   "added": "2026-12-18T16:16:18Z",
+   "auto": {
+    "location": null,
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report covers several separate Cybercab incidents rather than one main event.",
+   "headline": "More Crashes Reported As Tesla Expands Cybercab Driverless Operations, Are We Ready To Accept Them?",
+   "headline_publisher": "autoevolution",
+   "key": "k542",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "As Tesla expands Cybercab operations across the US, crashes are inevitable, but are people willing to treat them the same as human crashes?",
+   "source_summary_publisher": "autoevolution",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbF9udXlRc2dWb2RCRkVURU4tTHluU2hPY0ZYY0FqTXk5QUFrbTkzYVZzMmJFck02TU1yUkZSYnVyQ0E1SmVEX3BrZzZJVjBlQTZ6NFpkdkJjU1BSa21WZ3dKMG8tVElzaUlNNmYwQUpQSi01bHJOSmlGNlVuVzZrUzVPbWkwWEdCb0lnb3NYaEY3bXN2bnJYaExCRmxXREdvS2hvaUtoMHJWS1pacTFVT2Mzb3VKRUVJb2dsVWhnWmlRaWR5MktDaTVOV3RKNXQ2M05yLXJCTFA1SzI2?oc=5",
+     "published": "2026-12-17T17:03:36Z",
+     "publisher": "autoevolution",
+     "resolved": true,
+     "summary": "As Tesla expands Cybercab operations across the US, crashes are inevitable, but are people willing to treat them the same as human crashes?",
+     "title": "More Crashes Reported As Tesla Expands Cybercab Driverless Operations, Are We Ready To Accept Them?",
+     "url": "https://www.autoevolution.com/news/more-crashes-reported-as-tesla-expands-cybercab-driverless-operations-are-we-ready-to-accept-them-280068.html"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-18T16:17:14Z"
+  },
+  {
+   "added": "2026-12-18T16:16:18Z",
+   "auto": {
+    "location": "Texas",
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00092",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "police",
+      "paraphrase": "Police said the Cybercab took evasive action before striking the barrier; they described this as a preliminary account, not a finding about the cause.",
+      "quote": "The department’s preliminary account says the Cybercab took evasive action to avoid a potential collision before hitting the barrier.",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions",
+      "topic": "other"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-18T16:16:42Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "collision_with": {
+      "quote": "striking the barrier",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "coverage_stage": {
+      "quote": "Police are seeking Tesla’s video of the passengerless crash.",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "driver_seat_occupied": {
+      "quote": "An empty Tesla Cybercab hit a barrier in Round Rock",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "engagement_status": {
+      "quote": "A driverless Tesla Cybercab carrying no passengers crashed into a barrier",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "incident_date": {
+      "quote": "on December fifteenth",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "incident_type": {
+      "quote": "striking the barrier",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "injuries": {
+      "quote": "No one was hurt",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "location_city": {
+      "quote": "in Round Rock, Texas",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "location_state_region": {
+      "quote": "in Round Rock, Texas",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "police_action": {
+      "quote": "Police are investigating",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "regulator_involved": {
+      "quote": "The National Highway Traffic Safety Administration told TechCrunch it knows about the crash",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "system_named": {
+      "quote": "A driverless Tesla Cybercab carrying no passengers crashed into a barrier",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "vehicle_make": {
+      "quote": "A driverless Tesla Cybercab",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     },
+     "vehicle_model": {
+      "quote": "A driverless Tesla Cybercab",
+      "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     }
+    },
+    "narrative": "The reports say an empty, driverless Tesla Cybercab struck a barrier while traveling west on RM 620 in Round Rock on December 15. Police say it took evasive action before the collision and are investigating, but the cause remains unknown. NHTSA has contacted Tesla for information but has not opened a formal investigation; no one was hurt.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "collision_with": [
+      "fixed_object"
+     ],
+     "coverage_stage": "follow_up_investigation",
+     "driver_seat_occupied": "no",
+     "engagement_status": "mentioned_only",
+     "incident_date": "2026-12-15",
+     "incident_type": "collision",
+     "injuries": 0,
+     "location_city": "Round Rock",
+     "location_state_region": "Texas",
+     "police_action": "investigating",
+     "regulator_involved": [
+      "nhtsa"
+     ],
+     "system_named": [
+      "robotaxi_or_driverless_service"
+     ],
+     "vehicle_make": "Tesla",
+     "vehicle_model": "Cybercab"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Tesla Cybercab crashes into Texas barrier, prompting police review and federal questions",
+   "headline_publisher": "Superpower Daily",
+   "key": "k546",
+   "maker": "Tesla",
+   "needs_coding": true,
+   "source_summary": "A robotaxi swerved in suburban Austin, and police called it an evasive maneuver. The real damage may come after the wreckage clears, when local officials and regulators take control of a story Tesla and Waymo can never win quickly.",
+   "source_summary_publisher": "Yahoo Finance",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnBqaktqamw1WXBnQTllLXhXN2dFcFdFN2pMeG81SFc4VmtxSUc3WkxzUGJyRnY0bDY5cmZVbEtvRlZUanZzWThUc0Vfd3dzelZNbjE0LWJlMnNEY05ZTm5GckQ3bkVkZ2RNY1Z0RkFyTmJ4dkEwVGpER3VSVU1EU3Y0YWZfRzctS2pYX3JmTVJ1U0p3d1ZMWmVNdi03T2FwcDZSR2JtUjNwOFV3VUlEcHdxcHIxTE1QZ21pdnhR?oc=5",
+     "published": "2026-12-18T00:14:00Z",
+     "publisher": "Superpower Daily",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Cybercab crashes into Texas barrier, prompting police review and federal questions",
+     "url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzNVa3o1aHFPcmZzZ2FKd2txeGpuaERPa3lOTTVaQmo3Um1rN0FGcV9pc3BKeExZTnFqbEtZblJlZVNvX2hRRG0zUGJRWFhUSlJXSk52YjBoT1pNcFJ0OWZKR2xyUUl4YnRPMU9MZTdPVjhSTEV0YndJdUJhaDlsWXRZSFJobFJqTEtMT3NvRGVRUHZJZkE?oc=5",
+     "published": "2026-12-18T12:55:59Z",
+     "publisher": "Moomoo",
+     "resolved": true,
+     "summary": "A Tesla Cybercab recently crashed into a road barrier in Austin, Texas. Investors need to be ready to evaluate those types of incidents.",
+     "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+     "url": "https://www.moomoo.com/news/post/1008042806/tesla-cybercab-crash-is-a-trillion-dollar-issue"
+    },
+    {
+     "published": "2026-12-18T15:12:00Z",
+     "publisher": "Barron's",
+     "resolved": false,
+     "summary": "A Tesla Cybercab recently crashed into a road barrier in Austin, Texas. Investors need to be ready to evaluate those types of incidents.",
+     "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
+    },
+    {
+     "published": "2026-12-18T15:38:00Z",
+     "publisher": "24/7 Wall St.",
+     "resolved": false,
+     "summary": "For some reason, driverless cab crashes trigger big, front-page headlines. Maybe it is just those of Alphabet’’s (NASDAQ: GOOG) Waymo, or Tesla’s (NASDAQ: TSLA) robotaxi because they are such large ...",
+     "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWFfMDNUWnpUQkJKTmFhdXlvWkMzOF9LME43Q2kxMkZPbFdhOU9UTmdOdnEtTnJlTEZkYXJ5QWhFSm1qQWVIQW1pT3pjYWtmMTA2R3BOUldqUlk5NHJkSG54R1VjZHZVa0J3eE9zcjhkUmZxd3lueVN4WlE0VGZOMnVMWktIUWRkaDR3VlUzTEpnWGF2aE5BRzRwSTdEOG5jYkE?oc=5",
+     "published": "2026-12-18T15:38:37Z",
+     "publisher": "Yahoo Finance",
+     "resolved": true,
+     "summary": "A robotaxi swerved in suburban Austin, and police called it an evasive maneuver. The real damage may come after the wreckage clears, when local officials and regulators take control of a story Tesla and Waymo can never win quickly.",
+     "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+     "url": "https://finance.yahoo.com/technology/ai/articles/another-threat-future-tesla-robotaxi-153837571.html"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-18T16:17:07Z"
+  },
+  {
+   "added": "2026-12-18T16:16:18Z",
+   "auto": {
+    "location": "Michigan",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report describes a closed-track test of multiple driving scenarios, not one identifiable incident.",
+   "headline": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+   "headline_publisher": "Supercar Blondie",
+   "key": "k549",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "This Michigan YouTuber wanted to put a self-driving Tesla to the test, so he had his friends essentially bully it with their own cars…",
+   "source_summary_publisher": "Supercar Blondie",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZThSSHYzb3pjOHp5MVhuUk1SNkk1S1F2Zk1lLXN3SU9WYWtXZUF2Vjd3bTc5LXd1bnVyNVQ5dFJWZGEzSEJGdjBkczhPa2dqTnc1Tk1YWm9TTlNsa3BDRjNXSmJ2eEF3WkVMVW1aOGt5SlhIbWlJMkNxVHMxUQ?oc=5",
+     "published": "2026-12-18T10:58:00Z",
+     "publisher": "Supercar Blondie",
+     "resolved": true,
+     "summary": "This Michigan YouTuber wanted to put a self-driving Tesla to the test, so he had his friends essentially bully it with their own cars…",
+     "title": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+     "url": "https://supercarblondie.com/self-driving-tesla-real-world-scenarios-test/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-18T16:16:45Z"
+  },
+  {
+   "added": "2026-12-18T16:16:18Z",
+   "auto": {
+    "location": "Austin",
+    "model": "Tesla Robotaxi",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The headline identifies a robotaxi crash but gives too little information to establish a particular event and incident time.",
+   "headline": "A Tesla robotaxi crash in suburban Austin highl...",
+   "headline_publisher": "Pluang",
+   "key": "k554",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGdJUTFfZ2hpLXh3MlJ4UXJpTkdjb0pyaVYtVENmWXduYlZ0MHNKNVhJOGI1dldNbkhwQkc1ZXVnQWwtOVdyaXZ5V2JuQ0J1MWp0dEVBMnJWUFJHRXFQS0xVbUtKcEl5RUFFTFliTEpvV2dBNEwzWkhaRHExd1JtZnpsWGxNWXNITzZTUHluR1R1ZDVmTE40OWw1NE13OHFqRXc?oc=5",
+     "published": "2026-12-18T15:53:23Z",
+     "publisher": "Pluang",
+     "resolved": true,
+     "summary": "",
+     "title": "A Tesla robotaxi crash in suburban Austin highl...",
+     "url": "https://pluang.com/en/news-feed/kecelakaan-robotaxi-tesla-picu-kekhawatiran-keselamatan-dan-regulasi"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-18T16:17:11Z"
   }
  ],
- "next_id": 92,
- "next_key": 542,
+ "next_id": 93,
+ "next_key": 555,
  "retired": [
   {
    "case_id": "SDI-00061",

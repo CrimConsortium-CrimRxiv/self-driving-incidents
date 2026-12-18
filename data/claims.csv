@@ -1,4 +1,5 @@
 case_id,claim_no,claimant,topic,paraphrase,quote,source_url
+SDI-00092,1,police,other,"Police said the Cybercab took evasive action before striking the barrier; they described this as a preliminary account, not a finding about the cause.",The department’s preliminary account says the Cybercab took evasive action to avoid a potential collision before hitting the barrier.,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
 SDI-00091,1,news_outlet,other,The report describes the Cybercab as operating without a driver.,This Cybercab operates without a driver.,https://www.cubaheadlines.com/articles/348259
 SDI-00089,1,other,automation_engaged,The vehicle owner says Full Self-Driving activated.,his Tesla Cybertruck’s Full Self-Driving system kicked in,https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7
 SDI-00089,2,other,automation_performance,The vehicle owner says the system helped avoid a head-on crash.,helped avoid a head-on crash,https://www.msn.com/en-us/news/other/cybertruck-fsd-helps-avoid-head-on-crash-near-white-sands/vi-AA2g69K7
