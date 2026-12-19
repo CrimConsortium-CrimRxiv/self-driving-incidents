@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -17,8 +17,8 @@
    "source_summary": "A robotaxi swerved in suburban Austin, and police called it an evasive maneuver. The real damage may come after the wreckage clears, when local officials and regulators take control of a story Tesla and Waymo can never win quickly.",
    "source_summary_publisher": "Yahoo Finance",
    "auto": {
-    "model": "Tesla Cybercab",
     "location": "Texas",
+    "model": "Tesla Cybercab",
     "tags": [
      {
       "key": "robotaxi",
@@ -26,10 +26,10 @@
      }
     ]
    },
-   "narrative": "The reports say an empty, driverless Tesla Cybercab struck a barrier while traveling west on RM 620 in Round Rock on December 15. Police say it took evasive action before the collision and are investigating, but the cause remains unknown. NHTSA has contacted Tesla for information but has not opened a formal investigation; no one was hurt.",
+   "narrative": "Reports describe a driverless Tesla Cybercab crashing on RM 620 in Round Rock on Tuesday; another report says it crashed into a road barrier. Police described the crash as involving an evasive maneuver. A city spokesperson said no one was aboard, and the report said no one was hurt.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-18T16:16:42Z",
+   "coded_at": "2026-12-19T15:30:30Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
    "unsupported_values_removed": 0,
@@ -51,87 +51,101 @@
     "system_named": [
      "robotaxi_or_driverless_service"
     ],
-    "engagement_status": "mentioned_only",
-    "engagement_claimed_by": null,
+    "engagement_status": "claimed",
+    "engagement_claimed_by": [
+     "news_outlet"
+    ],
     "driver_seat_occupied": "no",
     "driver_condition_mentioned": null,
-    "fatalities": null,
+    "fatalities": 0,
     "injuries": 0,
     "persons_harmed": null,
-    "police_action": "investigating",
+    "police_action": null,
     "criminal_charges": null,
     "criminal_case_stage": null,
     "civil_litigation": null,
-    "regulator_involved": [
-     "nhtsa"
-    ],
+    "regulator_involved": null,
     "responsibility_attributed_to": null,
-    "coverage_stage": "follow_up_investigation"
+    "coverage_stage": "initial_report"
    },
    "evidence": {
     "incident_date": {
-     "quote": "on December fifteenth",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "on Tuesday",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "incident_type": {
-     "quote": "striking the barrier",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "crashed into a road barrier in Austin, Texas",
+     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
     },
     "collision_with": {
-     "quote": "striking the barrier",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "crashed into a road barrier in Austin, Texas",
+     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
     },
     "vehicle_make": {
-     "quote": "A driverless Tesla Cybercab",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "A Tesla Cybercab with no one aboard",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "vehicle_model": {
-     "quote": "A driverless Tesla Cybercab",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "A Tesla Cybercab with no one aboard",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "location_city": {
-     "quote": "in Round Rock, Texas",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "crashed on RM 620 in Round Rock",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "location_state_region": {
-     "quote": "in Round Rock, Texas",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "in Austin, Texas",
+     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
     },
     "system_named": {
-     "quote": "A driverless Tesla Cybercab carrying no passengers crashed into a barrier",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "engagement_status": {
-     "quote": "A driverless Tesla Cybercab carrying no passengers crashed into a barrier",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
+    },
+    "engagement_claimed_by": {
+     "quote": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "driver_seat_occupied": {
-     "quote": "An empty Tesla Cybercab hit a barrier in Round Rock",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "A Tesla Cybercab with no one aboard",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
+    },
+    "fatalities": {
+     "quote": "no one hurt",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "injuries": {
-     "quote": "No one was hurt",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
-    },
-    "police_action": {
-     "quote": "Police are investigating",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
-    },
-    "regulator_involved": {
-     "quote": "The National Highway Traffic Safety Administration told TechCrunch it knows about the crash",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "no one hurt",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "coverage_stage": {
-     "quote": "Police are seeking Tesla’s video of the passengerless crash.",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions"
+     "quote": "A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     }
    },
    "claims": [
     {
+     "claimant": "news_outlet",
+     "paraphrase": "The report describes the Cybercab as driverless during the crash.",
+     "quote": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
+     "topic": "automation_engaged"
+    },
+    {
      "claimant": "police",
-     "paraphrase": "Police said the Cybercab took evasive action before striking the barrier; they described this as a preliminary account, not a finding about the cause.",
-     "quote": "The department’s preliminary account says the Cybercab took evasive action to avoid a potential collision before hitting the barrier.",
-     "source_url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions",
+     "paraphrase": "Police described the crash as involving an evasive maneuver.",
+     "quote": "which police blamed on an evasive maneuver",
+     "source_url": "https://finance.yahoo.com/technology/ai/articles/another-threat-future-tesla-robotaxi-153837571.html",
+     "topic": "cause_or_responsibility"
+    },
+    {
+     "claimant": "other",
+     "paraphrase": "A city spokesperson said no one was aboard the Cybercab.",
+     "quote": "A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday, a city spokesperson said.",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
      "topic": "other"
     }
    ],
@@ -141,7 +155,14 @@
      "title": "Tesla Cybercab crashes into Texas barrier, prompting police review and federal questions",
      "url": "https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions",
      "published": "2026-12-18",
-     "read_by_coder": "full_text"
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "KVUE",
+     "title": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
+     "url": "https://www.kvue.com/video/news/local/tesla-cybercab-crash-tuesday-round-rock-police-rm-620-westbound/269-fe4166a9-a915-4121-b9b1-595c90488053",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "Moomoo",
@@ -151,25 +172,46 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "Barron's on MSN",
+     "title": "Tesla Cybercab crash is a trillion-dollar issue",
+     "url": "https://www.msn.com/en-us/news/other/tesla-cybercab-crash-is-a-trillion-dollar-issue/ar-AA2jRkS1",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "Barron's",
      "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5",
      "published": "2026-12-18",
-     "read_by_coder": "not_read"
+     "read_by_coder": "summary"
     },
     {
      "publisher": "24/7 Wall St.",
      "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
      "published": "2026-12-18",
-     "read_by_coder": "not_read"
+     "read_by_coder": "summary"
     },
     {
      "publisher": "Yahoo Finance",
      "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
      "url": "https://finance.yahoo.com/technology/ai/articles/another-threat-future-tesla-robotaxi-153837571.html",
      "published": "2026-12-18",
-     "read_by_coder": "not_read"
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "The Globe and Mail",
+     "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/TSLA/pressreleases/9351225/another-threat-to-its-future-tesla-robotaxi-crash/",
+     "published": "2026-12-18",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "KEYE",
+     "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+     "url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
+     "published": "2026-12-18",
+     "read_by_coder": "summary"
     }
    ]
   },
@@ -437,7 +479,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00087.html",
    "first_reported": "2026-12-13",
-   "last_reported": "2026-12-18",
+   "last_reported": "2026-12-19",
    "sort_date": "2026-12-13",
    "headline": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning.\n\nMiami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street.\n\nTom Tarasovic was riding his bicycle when he encountered the vehicle.\n\n“Panic, it was sheer panic,” Tarasovic told NBC6. “There was nowhere to go. You’re hoping it didn’t hit you,” he said.\n\n#cybercab #tesla #miamibeach #bike",
    "headline_publisher": "Facebook",
@@ -447,6 +489,10 @@
     "location": "Miami",
     "model": "Tesla Cybercab",
     "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
      {
       "key": "robotaxi",
       "label": "Robotaxi mentioned in coverage"
@@ -932,6 +978,13 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "TechRadar",
+     "title": "'It was sheer panic': Tesla Cybercab wanders onto Miami Beach walkway — as videos reveal separate crash on Texas highway",
+     "url": "https://www.techradar.com/transport/self-driving-vehicles/tesla-cybercabs-cause-chaos-as-one-drives-onto-miami-beachwalk-and-another-crashes-into-a-texas-highway-guardrail",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "AutoSpies",
      "title": "Tesla Suspends Robotaxi Service In Austin Suburb After Severe Crash",
      "url": "https://www.autospies.com/news/index.aspx?submissionid=133148",
@@ -1163,6 +1216,13 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "Yahoo",
+     "title": "Round Rock Police Are Investigating a Tesla Cybercab Crash",
+     "url": "https://www.yahoo.com/news/videos/round-rock-police-investigating-tesla-091026934.html",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "www.techtimes.co.uk",
      "title": "Tesla Suspends Robotaxi Service Just Two Weeks After Texas Expansion as Driverless Cybercab Slams Into Road Barrier",
      "url": "https://www.techtimes.co.uk/tesla-round-rock-robotaxi-restrictions-cybercab-crash-1811236",
@@ -1195,6 +1255,62 @@
      "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",
      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64289648/tesla-robotaxi-expansion-texas-crash",
      "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Florida Cyclist Blocks Driverless Tesla With His Bicycle After It Goes Off Course",
+     "url": "https://www.newsbreak.com/guessing-headlights-373736147/5078175994536-florida-cyclist-blocks-driverless-tesla-with-his-bicycle-after-it-goes-off-course",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Jalopnik",
+     "title": "Tesla Cybercab Cyber-Crashes In Austin While Taking 'Evasive Action'",
+     "url": "https://www.jalopnik.com/2350624/tesla-cybercab-crash-austin-evasive-action/",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-tesla-tsla-face-bigger-191341995.html",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Autos",
+     "title": "Elon Musk Has a Blunt Reponse to Cyclists Circling a Tesla Cybercab Like Sharks: ‘They Will Get Bored a Lot Faster…’",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/elon-musk-blunt-reponse-cyclists-193005695.html",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Tesla Robotaxi Hits Barrier While Swerving to Avoid Crash",
+     "url": "https://en.sedaily.com/world/2026/12/19/tesla-robotaxi-hits-barrier-while-swerving-to-avoid-crash",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Hoodline",
+     "title": "Tesla Cybercab Crash in Round Rock Blocks Robotaxi Service",
+     "url": "https://hoodline.com/2026/12/police-seek-tesla-video-after-round-rock-cybercab-crash-service-reports-differ/",
+     "published": "2026-12-19",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "KEYE",
+     "title": "Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash",
+     "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash",
+     "published": "2026-12-19",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Autoblog",
+     "title": "Tesla Cybercab Rollout Hits an Early Roadblock After Texas Crash",
+     "url": "https://www.autoblog.com/news/tesla-cybercab-rollout-hits-an-early-roadblock-after-texas-crash",
+     "published": "2026-12-19",
      "read_by_coder": "not_read"
     }
    ]
@@ -3988,7 +4104,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00090.html",
    "first_reported": "2026-12-15",
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-19",
    "sort_date": "2026-10-31",
    "headline": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
    "headline_publisher": "UA.NEWS",
@@ -4012,13 +4128,13 @@
      }
     ]
    },
-   "narrative": "The reports describe a Tesla Model Y and a Chevrolet Silverado colliding on State Road 40 in De Leon Springs on October 31, 2026. FHP reported that the Tesla veered toward the right side of the road and the driver overcorrected left; one passenger died and four others were seriously injured. Tesla’s report recorded Autopilot or FSD as engaged within the reporting period, but the reports say it does not establish whether the system was steering at impact or which system was active.",
+   "narrative": "Reports describe a Tesla Model Y crossing into the path of an oncoming pickup on State Road 40 in De Leon Springs; a 12-year-old passenger died and four other passengers were seriously injured. The Florida Highway Patrol's account said the vehicle drifted toward the road's right edge and the driver overcorrected. Tesla's report classified a driver-assist system as “Verified Engaged” within the reporting window, but the reports say it does not establish whether the system was steering at impact.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-16T19:58:11Z",
+   "coded_at": "2026-12-19T15:30:14Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
-   "unsupported_values_removed": 0,
+   "unsupported_values_removed": 1,
    "merged_ids": [],
    "variables": {
     "incident_date": "2026-10-31",
@@ -4031,7 +4147,7 @@
     "vehicle_model_year": 2024,
     "location_city": "De Leon Springs",
     "location_state_region": "Florida",
-    "location_country": "United States",
+    "location_country": null,
     "road_type": null,
     "time_of_day": "daytime",
     "system_named": [
@@ -4046,76 +4162,66 @@
     "driver_condition_mentioned": null,
     "fatalities": 1,
     "injuries": 4,
-    "persons_harmed": [
-     "subject_vehicle_passenger"
-    ],
+    "persons_harmed": null,
     "police_action": "investigating",
     "criminal_charges": null,
     "criminal_case_stage": null,
     "civil_litigation": null,
-    "regulator_involved": [
-     "nhtsa"
-    ],
-    "responsibility_attributed_to": [
-     "driver"
-    ],
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
     "coverage_stage": "follow_up_investigation"
    },
    "evidence": {
     "incident_date": {
-     "quote": "The incident on October 31, 2026 killed a 12-year-old boy",
-     "source_url": "https://voi.id/en/mobil/606358"
+     "quote": "The crash occurred Oct. 31, 2026, in De Leon Springs along State Road 40",
+     "source_url": "https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/"
     },
     "incident_type": {
      "quote": "The two vehicles collided head-on.",
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
     },
     "collision_with": {
-     "quote": "an oncoming 2025 Chevrolet Silverado. The two vehicles collided head-on.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "collided with an oncoming 2025 Chevrolet Silverado",
+     "source_url": "https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek"
     },
     "vehicle_make": {
-     "quote": "a 2024 Model Y was traveling west",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "a 2024 Tesla Model Y",
+     "source_url": "https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek"
     },
     "vehicle_model": {
-     "quote": "a 2024 Model Y was traveling west",
+     "quote": "a 2024 Model Y",
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
     },
     "vehicle_model_year": {
-     "quote": "a 2024 Model Y was traveling west",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "a 2024 Tesla Model Y",
+     "source_url": "https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek"
     },
     "location_city": {
      "quote": "in De Leon Springs, Volusia County",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "source_url": "https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek"
     },
     "location_state_region": {
-     "quote": "De Leon Springs, Volusia County, Florida",
-     "source_url": "https://voi.id/en/mobil/606358"
-    },
-    "location_country": {
-     "quote": "in Florida, USA",
-     "source_url": "https://voi.id/en/mobil/606358"
+     "quote": "in De Leon Springs, Florida",
+     "source_url": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/"
     },
     "time_of_day": {
      "quote": "at approximately 2:13 p.m.",
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
     },
     "system_named": {
-     "quote": "whether it was Autopilot or FSD",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "Autopilot or Full Self-Driving",
+     "source_url": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/"
     },
     "engagement_status": {
-     "quote": "The activation status is “Confirmed Activation,” confirming that Autopilot or FSD was active.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "The engagement status is “Verified Engaged,” Tesla’s own classification",
+     "source_url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/"
     },
     "engagement_claimed_by": {
-     "quote": "Tesla reported this crash in November as part of NHTSA.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "Tesla’s own crash report to the National Highway Traffic Safety Administration (NHTSA) says a driver-assist system was “Verified Engaged",
+     "source_url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/"
     },
     "driver_seat_occupied": {
-     "quote": "There were six people in the vehicle: the driver, an adult passenger, and four children ages 4 to 12.",
+     "quote": "When the driver attempted to bring the vehicle back",
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
     },
     "fatalities": {
@@ -4123,50 +4229,38 @@
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
     },
     "injuries": {
-     "quote": "three other children and the adult passenger suffered serious injuries.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
-    },
-    "persons_harmed": {
-     "quote": "three other children and the adult passenger suffered serious injuries.",
+     "quote": "three other children and the adult passenger suffered serious injuries",
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
     },
     "police_action": {
-     "quote": "The crash remains under investigation by the FHP.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
-    },
-    "regulator_involved": {
-     "quote": "Tesla reported this crash in November as part of NHTSA.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
-    },
-    "responsibility_attributed_to": {
-     "quote": "When the driver attempted to bring the vehicle back, he overreacted, causing the Tesla to swerve left",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "The Florida Highway Patrol was investigating",
+     "source_url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/"
     },
     "coverage_stage": {
-     "quote": "Tesla reported this crash in November as part of NHTSA.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/"
+     "quote": "The Florida Highway Patrol is investigating the De Leon Springs crash.",
+     "source_url": "https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/"
     }
    },
    "claims": [
     {
      "claimant": "manufacturer",
-     "paraphrase": "Tesla’s report recorded Autopilot or FSD as active, without identifying which system.",
-     "quote": "The activation status is “Confirmed Activation,” confirming that Autopilot or FSD was active.",
-     "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/",
+     "paraphrase": "Tesla's report classified a driver-assist system as verified engaged before the crash.",
+     "quote": "The engagement status is “Verified Engaged,” Tesla’s own classification",
+     "source_url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/",
      "topic": "automation_engaged"
     },
     {
      "claimant": "police",
-     "paraphrase": "FHP said the driver overcorrected while bringing the vehicle back, causing it to swerve left.",
+     "paraphrase": "The Florida Highway Patrol's account said the driver overcorrected while bringing the vehicle back onto the road.",
      "quote": "When the driver attempted to bring the vehicle back, he overreacted, causing the Tesla to swerve left",
      "source_url": "https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/",
-     "topic": "cause_or_responsibility"
+     "topic": "driver_behavior"
     },
     {
      "claimant": "news_outlet",
-     "paraphrase": "EVXL said the filing does not establish whether the system was steering at the moment of impact.",
-     "quote": "It does not show the system was steering at impact.",
-     "source_url": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/",
+     "paraphrase": "The report says the engagement status covers the 30-second window and does not establish that the system was steering at impact.",
+     "quote": "So the status shows the system was on in that window, not that it was steering at impact.",
+     "source_url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/",
      "topic": "automation_performance"
     }
    ],
@@ -4179,18 +4273,25 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "AutoSpies",
+     "title": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It",
+     "url": "https://www.autospies.com/mobile/article_mobile.aspx?artid=133116",
+     "published": "2026-12-15",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "NewsBreak: Local News & Alerts",
      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
      "url": "https://www.newsbreak.com/news/5071618838987-tesla-says-autopilot-fsd-was-engaged-in-crash-that-killed-a-12-year-old",
      "published": "2026-12-15",
-     "read_by_coder": "full_text"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "UA.NEWS",
      "title": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
      "url": "https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek",
      "published": "2026-12-15",
-     "read_by_coder": "not_read"
+     "read_by_coder": "full_text"
     },
     {
      "publisher": "Dosya Haber",
@@ -4225,7 +4326,7 @@
      "title": "Tesla Admits Autopilot or FSD Active in Accident that Killed a 12-Year-Old Child",
      "url": "https://voi.id/en/mobil/606358",
      "published": "2026-12-15",
-     "read_by_coder": "full_text"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "EVXL.co",
@@ -4253,6 +4354,20 @@
      "title": "Tesla Logged Driver Assist On in Fatal Florida Crash, Details Redacted",
      "url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/",
      "published": "2026-12-16",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "The Cool Down on MSN",
+     "title": "Tesla filing reveals driver-assist link local reports missed in crash that killed 12-year-old",
+     "url": "https://www.msn.com/en-us/news/other/tesla-filing-reveals-driver-assist-link-local-reports-missed-in-crash-that-killed-12-year-old/ar-AA2jUD6n",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Cool Down",
+     "title": "Tesla filing reveals driver-assist link local reports missed in crash that killed 12-year-old",
+     "url": "https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/",
+     "published": "2026-12-19",
      "read_by_coder": "full_text"
     }
    ]

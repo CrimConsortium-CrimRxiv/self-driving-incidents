@@ -1,18 +1,18 @@
 case_id,variable,value,quote,source_url
-SDI-00092,incident_date,2026-12-15,on December fifteenth,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,incident_type,collision,striking the barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,collision_with,fixed_object,striking the barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,vehicle_make,Tesla,A driverless Tesla Cybercab,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,vehicle_model,Cybercab,A driverless Tesla Cybercab,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,location_city,Round Rock,"in Round Rock, Texas",https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,location_state_region,Texas,"in Round Rock, Texas",https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,system_named,robotaxi_or_driverless_service,A driverless Tesla Cybercab carrying no passengers crashed into a barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,engagement_status,mentioned_only,A driverless Tesla Cybercab carrying no passengers crashed into a barrier,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,driver_seat_occupied,no,An empty Tesla Cybercab hit a barrier in Round Rock,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,injuries,0,No one was hurt,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,police_action,investigating,Police are investigating,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,regulator_involved,nhtsa,The National Highway Traffic Safety Administration told TechCrunch it knows about the crash,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
-SDI-00092,coverage_stage,follow_up_investigation,Police are seeking Tesla’s video of the passengerless crash.,https://superpowerdaily.com/posts/tesla-cybercab-crashes-into-texas-barrier-prompting-police-review-and-federal-questions
+SDI-00092,incident_date,2026-12-15,on Tuesday,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,incident_type,collision,"crashed into a road barrier in Austin, Texas",https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5
+SDI-00092,collision_with,fixed_object,"crashed into a road barrier in Austin, Texas",https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5
+SDI-00092,vehicle_make,Tesla,A Tesla Cybercab with no one aboard,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,vehicle_model,Cybercab,A Tesla Cybercab with no one aboard,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,location_city,Round Rock,crashed on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,location_state_region,Texas,"in Austin, Texas",https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5
+SDI-00092,system_named,robotaxi_or_driverless_service,Driverless Tesla Cybercab crashes on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,engagement_status,claimed,Driverless Tesla Cybercab crashes on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,engagement_claimed_by,news_outlet,Driverless Tesla Cybercab crashes on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,driver_seat_occupied,no,A Tesla Cybercab with no one aboard,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,fatalities,0,no one hurt,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,injuries,0,no one hurt,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,coverage_stage,initial_report,A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
 SDI-00091,incident_type,other,A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab.,https://www.cubaheadlines.com/articles/348259
 SDI-00091,vehicle_make,Tesla,a parked Tesla Cybercab,https://www.cubaheadlines.com/articles/348259
 SDI-00091,vehicle_model,Cybercab,a parked Tesla Cybercab,https://www.cubaheadlines.com/articles/348259
@@ -244,27 +244,23 @@ SDI-00079,system_named,full_self_driving,Tesla’s Full Self-Driving (Supervised
 SDI-00079,engagement_status,claimed,with Tesla’s Full Self-Driving (Supervised) engaged,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,engagement_claimed_by,driver,I hit a temporary barrier,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,driver_seat_occupied,yes,while driving home,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00090,incident_date,2026-10-31,"The incident on October 31, 2026 killed a 12-year-old boy",https://voi.id/en/mobil/606358
+SDI-00090,incident_date,2026-10-31,"The crash occurred Oct. 31, 2026, in De Leon Springs along State Road 40",https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/
 SDI-00090,incident_type,collision,The two vehicles collided head-on.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,collision_with,passenger_vehicle,an oncoming 2025 Chevrolet Silverado. The two vehicles collided head-on.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,vehicle_make,Tesla,a 2024 Model Y was traveling west,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,vehicle_model,Model Y,a 2024 Model Y was traveling west,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,vehicle_model_year,2024,a 2024 Model Y was traveling west,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,location_city,De Leon Springs,"in De Leon Springs, Volusia County",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,location_state_region,Florida,"De Leon Springs, Volusia County, Florida",https://voi.id/en/mobil/606358
-SDI-00090,location_country,United States,"in Florida, USA",https://voi.id/en/mobil/606358
+SDI-00090,collision_with,passenger_vehicle,collided with an oncoming 2025 Chevrolet Silverado,https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
+SDI-00090,vehicle_make,Tesla,a 2024 Tesla Model Y,https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
+SDI-00090,vehicle_model,Model Y,a 2024 Model Y,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,vehicle_model_year,2024,a 2024 Tesla Model Y,https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
+SDI-00090,location_city,De Leon Springs,"in De Leon Springs, Volusia County",https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
+SDI-00090,location_state_region,Florida,"in De Leon Springs, Florida",https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
 SDI-00090,time_of_day,daytime,at approximately 2:13 p.m.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,system_named,autopilot; full_self_driving,whether it was Autopilot or FSD,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,engagement_status,confirmed_by_official_source,"The activation status is “Confirmed Activation,” confirming that Autopilot or FSD was active.",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,engagement_claimed_by,manufacturer,Tesla reported this crash in November as part of NHTSA.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,driver_seat_occupied,yes,"There were six people in the vehicle: the driver, an adult passenger, and four children ages 4 to 12.",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,system_named,autopilot; full_self_driving,Autopilot or Full Self-Driving,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
+SDI-00090,engagement_status,confirmed_by_official_source,"The engagement status is “Verified Engaged,” Tesla’s own classification",https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
+SDI-00090,engagement_claimed_by,manufacturer,Tesla’s own crash report to the National Highway Traffic Safety Administration (NHTSA) says a driver-assist system was “Verified Engaged,https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
+SDI-00090,driver_seat_occupied,yes,When the driver attempted to bring the vehicle back,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
 SDI-00090,fatalities,1,The 12-year-old boy from Ormond Beach died at the hospital,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,injuries,4,three other children and the adult passenger suffered serious injuries.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,persons_harmed,subject_vehicle_passenger,three other children and the adult passenger suffered serious injuries.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,police_action,investigating,The crash remains under investigation by the FHP.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,regulator_involved,nhtsa,Tesla reported this crash in November as part of NHTSA.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,responsibility_attributed_to,driver,"When the driver attempted to bring the vehicle back, he overreacted, causing the Tesla to swerve left",https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,coverage_stage,follow_up_investigation,Tesla reported this crash in November as part of NHTSA.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,injuries,4,three other children and the adult passenger suffered serious injuries,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,police_action,investigating,The Florida Highway Patrol was investigating,https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
+SDI-00090,coverage_stage,follow_up_investigation,The Florida Highway Patrol is investigating the De Leon Springs crash.,https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/
 SDI-00020,incident_date,2026-10-30,"on October 30, 2026",https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,incident_type,collision,was involved in a minor collision with a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,collision_with,other,a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
