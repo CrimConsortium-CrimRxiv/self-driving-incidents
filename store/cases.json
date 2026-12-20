@@ -26010,7 +26010,7 @@
     ]
    },
    "case_id": "SDI-00087",
-   "code_attempts": 7,
+   "code_attempts": 8,
    "coding": {
     "claims": [
      {
@@ -27024,10 +27024,46 @@
      "summary": "Reports say the Cybercab struck a roadside barrier while taking evasive action to avoid a potential collision.",
      "title": "Tesla Cybercab Rollout Hits an Early Roadblock After Texas Crash",
      "url": "https://www.autoblog.com/news/tesla-cybercab-rollout-hits-an-early-roadblock-after-texas-crash"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX01tdTVWQkZ1WkhEamJETW9lbzhqZjZnV0pyT1RYb3V5RFpSTzdyRi1vS1ZWeVZnaktkQjcxcHZQcHRhU0xIa3g1NE5qMlEyc0xCQzBzOHYtMmx3WERZdmxEdGMxVExJMjJDZzBweTliYjJUT3VZc19jZnlHbE94ZGhLb2cxNTZ6akx5NUJGZS05QU1KZ2plMTQ2TDVzWDc4a0xTYlh0YzVWb2JnSnhhQ0Z4aUJVdjJCU1pnVTBoUVR2dko2dC1WdWVMZ2pUbG1PcVlGNnZfRjkyOTltNWVyX2RYMDJXdTlGTlcxUk5YSG13Z3N6?oc=5",
+     "published": "2026-12-17T13:52:21Z",
+     "publisher": "The Auto Wire",
+     "resolved": true,
+     "summary": "A Tesla Cybercab, the gold two-seater with no steering wheel or pedals that Tesla started offering for $5 rides in Miami last week, ended up against a guardrail crash cushion in Round Rock, Texas, on ...",
+     "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
+     "url": "https://theautowire.com/2026/12/17/a-round-rock-cybercab-hit-a-crash-cushion-two-weeks-after-tesla-arrived-texas-can-only-step-in-if-someone-could-get-badly-hurt/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2RXg5TWpiUFc1SWc2b21iaFVZakR3Tjc1RFFXQ3NPOWhPQXBrd0UwWE53SDJmT191YkVlODFJckdrZEc2TDNrd3piR0JzOHYzem52cklwbkUwZU5FYTFad2VTai05dUJxM2puTkVXWjRwTjg?oc=5",
+     "published": "2026-12-18T10:09:00Z",
+     "publisher": "Auto Spies",
+     "resolved": true,
+     "summary": "Tesla has suspended service in Round Rock, Texas, just north of Austin, just two weeks after expanding into the area. The suspension comes after a Cybercab crashed into a highway guardrail, in a ...",
+     "title": "Tesla Suspends Robotaxi Service In Austin Suburb After Severe Crash",
+     "url": "https://www.autospies.com/mobile/article_mobile.aspx?artid=133148"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1lIRE9qS0FuX3V3c0wyajNjQUlGZ2wyLUppRmNJM3Fnam5BWlRLZmx2NWJxOXpaeFhkY2hfSHE4UHIxRV9xb0V0eFlNQ0tVbTFFQkdqWFIxWmViZ0JDWHBaLWNER2tURGZvUGN3Wjl2V1ZIM0kxaWttMEJUVkQzYkUxVDFNNFd5MEQ0a1V6WXRUVnJrYU91VVR6UDk0MnhBUlQzVU44OFBuY3o5N1N6dExDUkZwdUQyeGhZaC1uaC15T2Q5Y25Jc1RMdWlZT00?oc=5",
+     "published": "2026-12-20T10:24:22Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "A self-driving Tesla Cybercab traveling without passengers crashed into a barrier on a stretch of road north of Austin on Tuesday. No injuries resulted. Th…",
+     "title": "Driverless Tesla Cybercab Crashes Into Barrier Near Austin With No Injuries",
+     "url": "https://www.newsbreak.com/dmr-news-321522575/5081297628877-driverless-tesla-cybercab-crashes-into-barrier-near-austin-with-no-injuries"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeDhST2t1Nk1Vb05Vc0c4ejdNWFQ4UjhIRTVMMGFMVWxReVVObk5DODZpUmV6ZUVqNFFsY0c4MEs2aERpUHFaSW5paHVPMVRienRlSWRHZ0cyeDhDSVRZZlN5REd0RG9XaXpfOU9wWnMwV3d5SnMtUW11UHFtLU5KdjBBREFOa1poUkc5d3hXLS1mT0VFdTlLQXp5eGI0Vmt2aXY0Z0RZVHh2UzNBU3FtT1lPdVFqWHFlcThCVVZpV093SVdBTVdxT0ZpcWtqdzByM1lsZUpUbTRUckk?oc=5",
+     "published": "2026-12-20T00:19:49Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "An unoccupied Tesla Cybercab struck a road barrier in Round Rock, Texas, after taking what police described as evasive action to avoid a potential collisio…",
+     "title": "Tesla Cybercab Crashes Into Road Barrier in Texas as Robotaxi Safety Faces Scrutiny",
+     "url": "https://www.newsbreak.com/daxstreet-308709646/5080640320467-tesla-cybercab-crashes-into-road-barrier-in-texas-as-robotaxi-safety-faces-scrutiny"
     }
    ],
    "status": "published",
-   "updated": "2026-12-19T15:29:58Z"
+   "updated": "2026-12-20T15:43:10Z"
   },
   {
    "added": "2026-12-14T01:56:27Z",
@@ -28088,6 +28124,10 @@
     "model": "Tesla Cybercab",
     "tags": [
      {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
       "key": "robotaxi",
       "label": "Robotaxi mentioned in coverage"
      }
@@ -28234,7 +28274,7 @@
    "headline_publisher": "Superpower Daily",
    "key": "k546",
    "maker": "Tesla",
-   "needs_coding": false,
+   "needs_coding": true,
    "source_summary": "A robotaxi swerved in suburban Austin, and police called it an evasive maneuver. The real damage may come after the wreckage clears, when local officials and regulators take control of a story Tesla and Waymo can never win quickly.",
    "source_summary_publisher": "Yahoo Finance",
    "sources": [
@@ -28315,10 +28355,18 @@
      "summary": "Video shows the aftermath of a single-vehicle crash involving a Tesla Cybercab on Tuesday along RM 620 westbound in Round Rock.",
      "title": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
      "url": "https://www.kvue.com/video/news/local/tesla-cybercab-crash-tuesday-round-rock-police-rm-620-westbound/269-fe4166a9-a915-4121-b9b1-595c90488053"
+    },
+    {
+     "published": "2026-12-19T17:08:00Z",
+     "publisher": "CarBuzz",
+     "resolved": true,
+     "summary": "It's still unclear if the vehicle's software is partially or wholly to blame, but authorities are looking into it as we speak.",
+     "title": "Tesla Cybercab Crash In Texas Brings Self-Driving Car Safety Into Question Once Again",
+     "url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
     }
    ],
    "status": "published",
-   "updated": "2026-12-19T15:30:30Z"
+   "updated": "2026-12-20T15:42:52Z"
   },
   {
    "added": "2026-12-18T16:16:18Z",
@@ -28507,10 +28555,73 @@
    ],
    "status": "excluded",
    "updated": "2026-12-19T15:29:24Z"
+  },
+  {
+   "added": "2026-12-20T15:42:26Z",
+   "auto": {
+    "location": "Texas",
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The reports focus on Cybercab sales and safety news while discussing the Round Rock crash alongside other crash incidents.",
+   "headline": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
+   "headline_publisher": "BigGo Finance",
+   "key": "k566",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla is preparing to put its driverless Cybercabs in the hands of select private buyers, but a crash in Texas and an ongoing US safety probe have raised fresh questions about the company's autonomous vehicle ambitions.",
+   "source_summary_publisher": "Mint on MSN",
+   "sources": [
+    {
+     "published": "2026-12-19T19:54:00Z",
+     "publisher": "Mint on MSN",
+     "resolved": true,
+     "summary": "Tesla is preparing to put its driverless Cybercabs in the hands of select private buyers, but a crash in Texas and an ongoing US safety probe have raised fresh questions about the company's autonomous vehicle ambitions.",
+     "title": "Elon Musk’s Tesla pushes through to bring $29,990 driverless Cybercab to Americans, but crash clouds ambitions",
+     "url": "https://www.msn.com/en-in/news/other/elon-musk-s-tesla-pushes-through-to-bring-29990-driverless-cybercab-to-americans-but-crash-clouds-ambitions/ar-AA2jY1t9"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSmZpTDl5LVJKallHNE4tY3J3UDJQVTNPdDJ6MENLSHRMWHNUcllneXdPQjVfZmdRUlBBeFZyN3gxQTF0akpSSVNPUVpOa3dmUnp0QndjSnZmSDcwcFlzcTJZNXZWYWk3Z18wSzNIV2JNaDZGZVh6Yno3VFRrY3BLcERoQm5QS2xuVU1iMDk5X0dKVGl5bHpTRlFkU0dBM1NxVjF4ekVjWEprWnViSG9WMGNzRnFPX3lRdmo4UmNqRDRodFhJOTh5SHpnTmc0endmbFVfdHBINnZua2VoYi1XdTE0bDB0M0stMldRMlJyZlg2RV9lQTB5STcydlXSAYICQVVfeXFMT1M5Tkp1emJCZ3p5MkZPeWNmQ2pweTJXTmRPMXlUWXNRZ1E4WFlOR05mUnNyUzZTSXNKNTNCYV9kOGxGMHFFQ3dnV1IzSHl2NXRjYm1JXzJCVmFmNHhsVU0yNW5HNDE1Q3U2dEVXNk5KUV9zRVloM1JyOXJYYmllR3Vwck5QX3BsQWNMY3lCUC1Db2x0enh3cHk0ODljRXNyRHdCQVdkVG4yN0xzM3Zmcnh3UUFzRkppazZ1OThkMlN6VW41RHM1bmJJX19wX0dHVndyUlN3eGM5RWpCMnpSaGIwd3RKbmhGa01NYkRfZ2ZGN0ZyNlB5X1RQdHJ1TGlEX19B?oc=5",
+     "published": "2026-12-20T03:53:05Z",
+     "publisher": "Livemint",
+     "resolved": true,
+     "summary": "Tesla is preparing to put its driverless Cybercabs in the hands of select private buyers, but a crash in Texas and an ongoing US safety probe have raised fresh questions about the company's autonomous vehicle ambitions.",
+     "title": "Elon Musk’s Tesla pushes through to bring $29,990 driverless Cybercab to Americans, but crash clouds ambitions",
+     "url": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4Y0VWQUU2U2tuYnBkbElxUHZFMEpVUFZmU1NPWUhJTWdzU3VYenVuQ29TMUZhOURKeHlhT0JGcUsxQVRBbE92RkgyMktsYUZhM0FsSzlSSklucnluSmY5cVlxeHlLazJEWUp2a3Y0aDZCZVh3aHc?oc=5",
+     "published": "2026-12-20T04:05:00Z",
+     "publisher": "BigGo Finance",
+     "resolved": true,
+     "summary": "Tesla is offering its $29,990 Cybercab to a small, invitation-only group of private buyers, with a $299 monthly subscription covering autonomous…",
+     "title": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
+     "url": "https://finance.biggo.com/news/50e9238d-8a5e-4f8d-ab42-341c53e2d367"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWZxZmZqMmROUmlWWVJfZ1ZTdjhSUkxreVloV0xacnlQVkRtOVlmYkVaT25NVzNXV0l0dk9Pb21VNGh2eWJYQ3JiSjJEdm94ZEpOZ0pDdUNLUXYxZmZEeHY4cndvcTFtem1rWkVRNkg4VEJWN0ViZXFNVDhLNnVUTEd2SEI4TEYxUk1mYnhOMjJiVkVxOEhCRjFzT3NkQTJOOWh1eXZCSjFyWi0xSEY1dkE3Z9IBuwFBVV95cUxNYkFEVlFwdDdzUTR5bDd0MnBXQ3ZTX25lX0xJQUZfcE9HQ0hBSXR1NGdfUlUwYUVmQ2pvWHV5LTVrM09pYmpUWmQ3V3A0QTZXV0Y5NUpuYy1HRDN5d19XLXROcmpNVTR3aWR4c3ZXczhUSEI0ZkdjLUk5VXhXOFd4U2JqRERIV18zQ1cwUzdEWlJqR3FSTXVoamkyLTV2N01kX29IR05Ed2lpSHJBSnF6QTc0VEtIQ09BU0Fj?oc=5",
+     "published": "2026-12-20T07:29:21Z",
+     "publisher": "NDTV",
+     "resolved": true,
+     "summary": "Tesla has invited a small group of customers to buy its steering-wheel-free Cybercab for $29,990 before taxes, The Wall Street Journal reported. \"Hail your car and use it for errands, commuting and ...",
+     "title": "Tesla Invites Select Buyers To Purchase $29,990 Cybercab Amid Crash Concerns",
+     "url": "https://www.ndtv.com/feature/tesla-invites-select-buyers-to-purchase-29-990-cybercab-amid-crash-concerns-12489755"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-20T15:42:36Z"
   }
  ],
  "next_id": 93,
- "next_key": 565,
+ "next_key": 569,
  "retired": [
   {
    "case_id": "SDI-00061",

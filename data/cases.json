@@ -1,7 +1,7 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
@@ -10,7 +10,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00092.html",
    "first_reported": "2026-12-18",
-   "last_reported": "2026-12-18",
+   "last_reported": "2026-12-19",
    "sort_date": "2026-12-15",
    "headline": "Tesla Cybercab crashes into Texas barrier, prompting police review and federal questions",
    "headline_publisher": "Superpower Daily",
@@ -20,6 +20,10 @@
     "location": "Texas",
     "model": "Tesla Cybercab",
     "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
      {
       "key": "robotaxi",
       "label": "Robotaxi mentioned in coverage"
@@ -212,6 +216,13 @@
      "url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
      "published": "2026-12-18",
      "read_by_coder": "summary"
+    },
+    {
+     "publisher": "CarBuzz",
+     "title": "Tesla Cybercab Crash In Texas Brings Self-Driving Car Safety Into Question Once Again",
+     "url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/",
+     "published": "2026-12-19",
+     "read_by_coder": "not_read"
     }
    ]
   },
@@ -479,7 +490,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00087.html",
    "first_reported": "2026-12-13",
-   "last_reported": "2026-12-19",
+   "last_reported": "2026-12-20",
    "sort_date": "2026-12-13",
    "headline": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning.\n\nMiami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street.\n\nTom Tarasovic was riding his bicycle when he encountered the vehicle.\n\n“Panic, it was sheer panic,” Tarasovic told NBC6. “There was nowhere to go. You’re hoping it didn’t hit you,” he said.\n\n#cybercab #tesla #miamibeach #bike",
    "headline_publisher": "Facebook",
@@ -993,6 +1004,13 @@
     },
     {
      "publisher": "The Auto Wire",
+     "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
+     "url": "https://theautowire.com/2026/12/17/a-round-rock-cybercab-hit-a-crash-cushion-two-weeks-after-tesla-arrived-texas-can-only-step-in-if-someone-could-get-badly-hurt/",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Auto Wire",
      "title": "A Miami Beach Cyclist Stopped a Driverless Cybercab on the Beachwalk With His Bike — Now Florida Law Leaves Police Asking Tesla to Fix It",
      "url": "https://theautowire.com/2026/12/17/a-miami-beach-cyclist-stopped-a-driverless-cybercab-on-the-beachwalk-with-his-bike-now-florida-law-leaves-police-asking-tesla-to-fix-it/",
      "published": "2026-12-17",
@@ -1223,6 +1241,13 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "Auto Spies",
+     "title": "Tesla Suspends Robotaxi Service In Austin Suburb After Severe Crash",
+     "url": "https://www.autospies.com/mobile/article_mobile.aspx?artid=133148",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "www.techtimes.co.uk",
      "title": "Tesla Suspends Robotaxi Service Just Two Weeks After Texas Expansion as Driverless Cybercab Slams Into Road Barrier",
      "url": "https://www.techtimes.co.uk/tesla-round-rock-robotaxi-restrictions-cybercab-crash-1811236",
@@ -1311,6 +1336,20 @@
      "title": "Tesla Cybercab Rollout Hits an Early Roadblock After Texas Crash",
      "url": "https://www.autoblog.com/news/tesla-cybercab-rollout-hits-an-early-roadblock-after-texas-crash",
      "published": "2026-12-19",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla Cybercab Crashes Into Road Barrier in Texas as Robotaxi Safety Faces Scrutiny",
+     "url": "https://www.newsbreak.com/daxstreet-308709646/5080640320467-tesla-cybercab-crashes-into-road-barrier-in-texas-as-robotaxi-safety-faces-scrutiny",
+     "published": "2026-12-20",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Driverless Tesla Cybercab Crashes Into Barrier Near Austin With No Injuries",
+     "url": "https://www.newsbreak.com/dmr-news-321522575/5081297628877-driverless-tesla-cybercab-crashes-into-barrier-near-austin-with-no-injuries",
+     "published": "2026-12-20",
      "read_by_coder": "not_read"
     }
    ]
