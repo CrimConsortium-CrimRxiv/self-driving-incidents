@@ -1,18 +1,33 @@
 case_id,variable,value,quote,source_url
-SDI-00092,incident_date,2026-12-15,on Tuesday,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
-SDI-00092,incident_type,collision,"crashed into a road barrier in Austin, Texas",https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5
-SDI-00092,collision_with,fixed_object,"crashed into a road barrier in Austin, Texas",https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5
+SDI-00094,incident_date,2026-12-17,on Wednesday,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,incident_type,near_miss_or_erratic_driving,It almost hit a young mom with a baby in a stroller.,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,vehicle_make,Tesla,a Tesla Cybercab,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,vehicle_model,Cybercab,a Tesla Cybercab,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,location_city,Miami Beach,"in Miami Beach, Florida",https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,location_state_region,Florida,"in Miami Beach, Florida",https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,road_type,other,on to a beachwalk in Miami Beach,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,time_of_day,daytime,at around 9:15 a.m,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,system_named,robotaxi_or_driverless_service,The driverless Cybercab rolled on to a beachwalk,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,engagement_status,claimed,The driverless Cybercab rolled on to a beachwalk,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,engagement_claimed_by,news_outlet,The driverless Cybercab rolled on to a beachwalk,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,driver_seat_occupied,no,The driverless Cybercab rolled on to a beachwalk,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00094,injuries,0,no injuries were reported,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
+SDI-00092,incident_date,2026-12-15,A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,incident_type,collision,which then led to it hitting a crash attenuator,https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
+SDI-00092,collision_with,fixed_object,hitting a crash attenuator,https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
 SDI-00092,vehicle_make,Tesla,A Tesla Cybercab with no one aboard,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
 SDI-00092,vehicle_model,Cybercab,A Tesla Cybercab with no one aboard,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
 SDI-00092,location_city,Round Rock,crashed on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
-SDI-00092,location_state_region,Texas,"in Austin, Texas",https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5
+SDI-00092,location_state_region,Texas,recent incident in Texas,https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
+SDI-00092,road_type,other,crashed on RM 620,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
 SDI-00092,system_named,robotaxi_or_driverless_service,Driverless Tesla Cybercab crashes on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
 SDI-00092,engagement_status,claimed,Driverless Tesla Cybercab crashes on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
 SDI-00092,engagement_claimed_by,news_outlet,Driverless Tesla Cybercab crashes on RM 620 in Round Rock,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
-SDI-00092,driver_seat_occupied,no,A Tesla Cybercab with no one aboard,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
-SDI-00092,fatalities,0,no one hurt,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
-SDI-00092,injuries,0,no one hurt,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
-SDI-00092,coverage_stage,initial_report,A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,driver_seat_occupied,no,A Tesla Cybercab with no one aboard crashed,https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt
+SDI-00092,injuries,0,"Thankfully, nobody was hurt",https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
+SDI-00092,police_action,investigating,which will be investigated to determine how it unfolded,https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
+SDI-00092,regulator_involved,nhtsa,The NHTSA will reportedly be looking into it,https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
+SDI-00092,coverage_stage,follow_up_investigation,which will be investigated to determine how it unfolded,https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/
 SDI-00091,incident_type,other,A Miami Beach police officer recently became the center of a viral sensation when he confronted a parked Tesla Cybercab.,https://www.cubaheadlines.com/articles/348259
 SDI-00091,vehicle_make,Tesla,a parked Tesla Cybercab,https://www.cubaheadlines.com/articles/348259
 SDI-00091,vehicle_model,Cybercab,a parked Tesla Cybercab,https://www.cubaheadlines.com/articles/348259
@@ -927,6 +942,16 @@ SDI-00034,injuries,4,The Tesla's driver and three passengers were taken to a hos
 SDI-00034,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger; other_vehicle_occupant,The Tesla's driver and three passengers were taken to a hospital with moderate injuries.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,police_action,investigating,The investigation remains open.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,coverage_stage,follow_up_investigation,This is part of an ongoing Electrek investigation matching reported crashes to Tesla’s redacted NHTSA data.,https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/
+SDI-00093,incident_date,2025-05,The May 2025 crash,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,incident_type,collision,crash with semitruck,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,collision_with,truck_or_bus,crash with semitruck,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,vehicle_make,Tesla,Tesla owner,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,location_state_region,Illinois,in Illinois,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,system_named,autopilot,‘Autopilot’ crash,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,engagement_status,alleged_in_legal_filing,while allegedly using the Autopilot software,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,fatalities,1,owner was decapitated,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,civil_litigation,lawsuit_filed,widow’s lawsuit says,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
+SDI-00093,coverage_stage,legal_proceeding,widow’s lawsuit says,https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884
 SDI-00037,incident_date,2025-04-14,"Around 3 p.m. on Monday, April 14, 2025",https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,incident_type,collision,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,collision_with,fixed_object,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/

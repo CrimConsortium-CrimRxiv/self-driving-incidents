@@ -1,10 +1,158 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00094",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00094.html",
+   "first_reported": "2026-12-20",
+   "last_reported": "2026-12-20",
+   "sort_date": "2026-12-17",
+   "headline": "Bicyclist Stops Tesla Cybercab From Driving On Crowded Beachwalk: 'It Almost Hit A Young Mom With A Baby In A Stroller'",
+   "headline_publisher": "Jalopnik",
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "auto": {
+    "model": "Tesla Cybercab",
+    "location": null,
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "Jalopnik reported that a driverless Tesla Cybercab entered a Miami Beach beachwalk at about 9:15 a.m. Wednesday, December 17, 2026. The report says a bicyclist placed his bicycle in front of the Cybercab, stopping it, and quoted him saying it almost hit a woman with a baby in a stroller. The report said no injuries were reported and that the Miami Beach Police Department was working with Tesla on geofencing restrictions for pedestrian-only areas.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-21T19:50:27Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": "2026-12-17",
+    "incident_type": "near_miss_or_erratic_driving",
+    "collision_with": null,
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Cybercab",
+    "vehicle_model_year": null,
+    "location_city": "Miami Beach",
+    "location_state_region": "Florida",
+    "location_country": null,
+    "road_type": "other",
+    "time_of_day": "daytime",
+    "system_named": [
+     "robotaxi_or_driverless_service"
+    ],
+    "engagement_status": "claimed",
+    "engagement_claimed_by": [
+     "news_outlet"
+    ],
+    "driver_seat_occupied": "no",
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": 0,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": null
+   },
+   "evidence": {
+    "incident_date": {
+     "quote": "on Wednesday",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "incident_type": {
+     "quote": "It almost hit a young mom with a baby in a stroller.",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "vehicle_make": {
+     "quote": "a Tesla Cybercab",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "vehicle_model": {
+     "quote": "a Tesla Cybercab",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "location_city": {
+     "quote": "in Miami Beach, Florida",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "location_state_region": {
+     "quote": "in Miami Beach, Florida",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "road_type": {
+     "quote": "on to a beachwalk in Miami Beach",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "time_of_day": {
+     "quote": "at around 9:15 a.m",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "system_named": {
+     "quote": "The driverless Cybercab rolled on to a beachwalk",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "engagement_status": {
+     "quote": "The driverless Cybercab rolled on to a beachwalk",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "engagement_claimed_by": {
+     "quote": "The driverless Cybercab rolled on to a beachwalk",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "driver_seat_occupied": {
+     "quote": "The driverless Cybercab rolled on to a beachwalk",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    },
+    "injuries": {
+     "quote": "no injuries were reported",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "The report describes the Cybercab as driverless while it traveled onto the beachwalk.",
+     "quote": "The driverless Cybercab rolled on to a beachwalk",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "witness",
+     "paraphrase": "A bicyclist said the Cybercab nearly hit a woman with a baby in a stroller.",
+     "quote": "It almost hit a young mom with a baby in a stroller.",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/",
+     "topic": "automation_performance"
+    },
+    {
+     "claimant": "police",
+     "paraphrase": "The police department said it was working with Tesla on geofencing restrictions for pedestrian-only areas after the incident.",
+     "quote": "The Miami Beach Police Department is working with Tesla to implement geofencing restrictions across all pedestrian-only areas citywide following an incident involving a Tesla Cybercab traveling along the Beachwalk.",
+     "source_url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/",
+     "topic": "other"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Jalopnik",
+     "title": "Bicyclist Stops Tesla Cybercab From Driving On Crowded Beachwalk: 'It Almost Hit A Young Mom With A Baby In A Stroller'",
+     "url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/",
+     "published": "2026-12-20",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00092",
    "maker": "Tesla",
@@ -30,10 +178,10 @@
      }
     ]
    },
-   "narrative": "Reports describe a driverless Tesla Cybercab crashing on RM 620 in Round Rock on Tuesday; another report says it crashed into a road barrier. Police described the crash as involving an evasive maneuver. A city spokesperson said no one was aboard, and the report said no one was hurt.",
+   "narrative": "A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday, December 15, 2026. Round Rock police said the robotaxi took evasive action to avoid a potential collision and then hit a crash attenuator; the report says nobody was hurt. Police sought footage for an investigation, and the report said the NHTSA would reportedly look into the crash.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-19T15:30:30Z",
+   "coded_at": "2026-12-21T19:51:28Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
    "unsupported_values_removed": 0,
@@ -50,7 +198,7 @@
     "location_city": "Round Rock",
     "location_state_region": "Texas",
     "location_country": null,
-    "road_type": null,
+    "road_type": "other",
     "time_of_day": null,
     "system_named": [
      "robotaxi_or_driverless_service"
@@ -61,29 +209,31 @@
     ],
     "driver_seat_occupied": "no",
     "driver_condition_mentioned": null,
-    "fatalities": 0,
+    "fatalities": null,
     "injuries": 0,
     "persons_harmed": null,
-    "police_action": null,
+    "police_action": "investigating",
     "criminal_charges": null,
     "criminal_case_stage": null,
     "civil_litigation": null,
-    "regulator_involved": null,
+    "regulator_involved": [
+     "nhtsa"
+    ],
     "responsibility_attributed_to": null,
-    "coverage_stage": "initial_report"
+    "coverage_stage": "follow_up_investigation"
    },
    "evidence": {
     "incident_date": {
-     "quote": "on Tuesday",
+     "quote": "A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday",
      "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "incident_type": {
-     "quote": "crashed into a road barrier in Austin, Texas",
-     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
+     "quote": "which then led to it hitting a crash attenuator",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
     },
     "collision_with": {
-     "quote": "crashed into a road barrier in Austin, Texas",
-     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
+     "quote": "hitting a crash attenuator",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
     },
     "vehicle_make": {
      "quote": "A Tesla Cybercab with no one aboard",
@@ -98,8 +248,12 @@
      "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "location_state_region": {
-     "quote": "in Austin, Texas",
-     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5"
+     "quote": "recent incident in Texas",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
+    },
+    "road_type": {
+     "quote": "crashed on RM 620",
+     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "system_named": {
      "quote": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock",
@@ -114,43 +268,40 @@
      "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "driver_seat_occupied": {
-     "quote": "A Tesla Cybercab with no one aboard",
-     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
-    },
-    "fatalities": {
-     "quote": "no one hurt",
+     "quote": "A Tesla Cybercab with no one aboard crashed",
      "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
     },
     "injuries": {
-     "quote": "no one hurt",
-     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
+     "quote": "Thankfully, nobody was hurt",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
+    },
+    "police_action": {
+     "quote": "which will be investigated to determine how it unfolded",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
+    },
+    "regulator_involved": {
+     "quote": "The NHTSA will reportedly be looking into it",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
     },
     "coverage_stage": {
-     "quote": "A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday",
-     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt"
+     "quote": "which will be investigated to determine how it unfolded",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/"
     }
    },
    "claims": [
     {
      "claimant": "news_outlet",
-     "paraphrase": "The report describes the Cybercab as driverless during the crash.",
+     "paraphrase": "The report describes the Cybercab as driverless at the time of the crash.",
      "quote": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock",
      "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
      "topic": "automation_engaged"
     },
     {
      "claimant": "police",
-     "paraphrase": "Police described the crash as involving an evasive maneuver.",
-     "quote": "which police blamed on an evasive maneuver",
-     "source_url": "https://finance.yahoo.com/technology/ai/articles/another-threat-future-tesla-robotaxi-153837571.html",
-     "topic": "cause_or_responsibility"
-    },
-    {
-     "claimant": "other",
-     "paraphrase": "A city spokesperson said no one was aboard the Cybercab.",
-     "quote": "A Tesla Cybercab with no one aboard crashed on RM 620 in Round Rock on Tuesday, a city spokesperson said.",
-     "source_url": "https://cbsaustin.com/news/local/gallery/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
-     "topic": "other"
+     "paraphrase": "Police said the robotaxi took evasive action to avoid a possible collision, then hit a crash attenuator.",
+     "quote": "took evasive action to avoid a potential collision",
+     "source_url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/",
+     "topic": "automation_performance"
     }
    ],
    "sources": [
@@ -187,7 +338,7 @@
      "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5",
      "published": "2026-12-18",
-     "read_by_coder": "summary"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "24/7 Wall St.",
@@ -222,7 +373,7 @@
      "title": "Tesla Cybercab Crash In Texas Brings Self-Driving Car Safety Into Question Once Again",
      "url": "https://carbuzz.com/tesla-cybercab-crash-texas-december-2026/",
      "published": "2026-12-19",
-     "read_by_coder": "not_read"
+     "read_by_coder": "full_text"
     }
    ]
   },
@@ -490,7 +641,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00087.html",
    "first_reported": "2026-12-13",
-   "last_reported": "2026-12-20",
+   "last_reported": "2026-12-21",
    "sort_date": "2026-12-13",
    "headline": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning.\n\nMiami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street.\n\nTom Tarasovic was riding his bicycle when he encountered the vehicle.\n\n“Panic, it was sheer panic,” Tarasovic told NBC6. “There was nowhere to go. You’re hoping it didn’t hit you,” he said.\n\n#cybercab #tesla #miamibeach #bike",
    "headline_publisher": "Facebook",
@@ -947,6 +1098,13 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "The Wall Street Journal",
+     "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
+     "url": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "Yahoo Autos",
      "title": "Tesla Suspends Robotaxi Service in Round Rock, Texas, Just Two Weeks After Expansion Following Cybercab Crash",
      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-suspends-robotaxi-round-rock-121820033.html",
@@ -1020,6 +1178,13 @@
      "publisher": "TechCrunch on MSN",
      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
      "url": "https://www.msn.com/en-us/technology/tech-companies/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/ar-AA2jO6Sv",
+     "published": "2026-12-17",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AOL.co.uk",
+     "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+     "url": "https://www.aol.co.uk/articles/tesla-faces-robotaxi-setback-crash-151419000.html",
      "published": "2026-12-17",
      "read_by_coder": "not_read"
     },
@@ -1181,6 +1346,13 @@
      "publisher": "shattered.io",
      "title": "Cybercab Crash Near Austin: 0 Injuries, 1 Barrier Hit",
      "url": "https://shattered.io/tesla-cybercab-crash-round-rock-evasive-action-zero-injuries-dec-18/",
+     "published": "2026-12-18",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "TechRitual",
+     "title": "A Tesla Cybercab veered onto a sidewalk in Miami Beach, prompting a cyclist to intervene and prevent a potential accident.",
+     "url": "https://www.techritual.com/engineering/en/news/tesla-cc917bac/",
      "published": "2026-12-18",
      "read_by_coder": "not_read"
     },
@@ -1350,6 +1522,20 @@
      "title": "Driverless Tesla Cybercab Crashes Into Barrier Near Austin With No Injuries",
      "url": "https://www.newsbreak.com/dmr-news-321522575/5081297628877-driverless-tesla-cybercab-crashes-into-barrier-near-austin-with-no-injuries",
      "published": "2026-12-20",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Drive Tesla Canada",
+     "title": "Tesla Robotaxi Rides Return to Parts of Round Rock After Cybercab Crash",
+     "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+     "published": "2026-12-20",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Softonic",
+     "title": "Tesla Robotaxi now limits Round Rock service after Cybercab crash",
+     "url": "https://en.softonic.com/articles/tesla-robotaxi-now-limits-round-rock-service-after-cybercab-crash",
+     "published": "2026-12-21",
      "read_by_coder": "not_read"
     }
    ]
@@ -13227,6 +13413,128 @@
    ]
   },
   {
+   "case_id": "SDI-00093",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00093.html",
+   "first_reported": "2026-12-21",
+   "last_reported": "2026-12-21",
+   "sort_date": "2025-05-01",
+   "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+   "headline_publisher": "NBC News",
+   "source_summary": "The May 2025 crash in Illinois followed other instances of Tesla vehicles colliding with semitrucks while allegedly using the Autopilot software.",
+   "source_summary_publisher": "NBC News",
+   "auto": {
+    "model": null,
+    "location": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The report says a Tesla owner died in a May 2025 crash with a semitruck in Illinois. The widow’s lawsuit alleges the vehicle was using Autopilot.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-21T19:50:12Z",
+   "codebook_version": "0.1",
+   "text_basis": "summary",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": "2025-05",
+    "incident_type": "collision",
+    "collision_with": [
+     "truck_or_bus"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": null,
+    "vehicle_model_year": null,
+    "location_city": null,
+    "location_state_region": "Illinois",
+    "location_country": null,
+    "road_type": null,
+    "time_of_day": null,
+    "system_named": [
+     "autopilot"
+    ],
+    "engagement_status": "alleged_in_legal_filing",
+    "engagement_claimed_by": null,
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": 1,
+    "injuries": null,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": "lawsuit_filed",
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": "legal_proceeding"
+   },
+   "evidence": {
+    "incident_date": {
+     "quote": "The May 2025 crash",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "incident_type": {
+     "quote": "crash with semitruck",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "collision_with": {
+     "quote": "crash with semitruck",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "vehicle_make": {
+     "quote": "Tesla owner",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "location_state_region": {
+     "quote": "in Illinois",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "system_named": {
+     "quote": "‘Autopilot’ crash",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "engagement_status": {
+     "quote": "while allegedly using the Autopilot software",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "fatalities": {
+     "quote": "owner was decapitated",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "civil_litigation": {
+     "quote": "widow’s lawsuit says",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    },
+    "coverage_stage": {
+     "quote": "widow’s lawsuit says",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "plaintiff_or_plaintiff_lawyer",
+     "paraphrase": "The widow’s lawsuit alleges the Tesla was using Autopilot during the crash.",
+     "quote": "‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+     "source_url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884",
+     "topic": "automation_engaged"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+     "url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884",
+     "published": "2026-12-21",
+     "read_by_coder": "summary"
+    }
+   ]
+  },
+  {
    "case_id": "SDI-00037",
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00037.html",
@@ -15370,7 +15678,7 @@
    "case_id": "SDI-00005",
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00005.html",
-   "first_reported": "2026-02-20",
+   "first_reported": "2025-08-01",
    "last_reported": "2026-11-10",
    "sort_date": "2019-04-25",
    "headline": "Tesla Challenges $243 Million Florida Crash Verdict, Says Driver Ignored Autopilot Warnings",
@@ -15589,6 +15897,13 @@
     }
    ],
    "sources": [
+    {
+     "publisher": "Insider",
+     "title": "Tesla must pay over $242M in damages after being found partly at fault for deadly Autopilot crash",
+     "url": "https://www.businessinsider.com/tesla-federal-trial-verdict-deadly-autopilot-crash-florida-2025-8",
+     "published": "2025-08-01",
+     "read_by_coder": "not_read"
+    },
     {
      "publisher": "Reuters",
      "title": "US judge upholds $243 million verdict against Tesla over fatal Autopilot crash",
