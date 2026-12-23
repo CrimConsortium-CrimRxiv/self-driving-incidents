@@ -1,24 +1,22 @@
 case_id,variable,value,quote,source_url
-SDI-00095,incident_date,2026-12-20,"when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,incident_date,2026-12-20,"on Sunday, December 20",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,incident_type,collision,a passing Tesla struck and killed him,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
 SDI-00095,collision_with,pedestrian,a passing Tesla struck and killed him,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
 SDI-00095,vehicle_make,Tesla,a Tesla Model 3 hit him,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,vehicle_model,Model 3,a Tesla Model 3 hit him,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,location_city,Pittsburg,"near Railroad Avenue in Pittsburg, California",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,location_state_region,California,"near Railroad Avenue in Pittsburg, California",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,road_type,highway_or_freeway,on westbound Highway 4 near Railroad Avenue,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,time_of_day,night,at about 3:41 a.m.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,system_named,autopilot; full_self_driving; unspecified,"whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,engagement_status,claimed,his initial claim was that the car was in some kind of self-driving mode,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,engagement_claimed_by,driver,The driver claimed the Tesla was operating in a self-driving mode when the crash occurred.,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
-SDI-00095,driver_seat_occupied,yes,The 21-year-old Tesla driver was arrested on suspicion of felony hit-and-run,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
-SDI-00095,driver_condition_mentioned,alcohol_or_drugs,"He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,fatalities,1,a passing Tesla struck and killed him,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
+SDI-00095,engagement_claimed_by,driver,The Tesla’s driver ... initial claim was that the car was in some kind of self-driving mode,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,driver_condition_mentioned,alcohol_or_drugs,"arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,fatalities,1,was killed at about 3:41 a.m.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,injuries,1,A woman riding in the Tesla was taken to a hospital with possible injuries.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,persons_harmed,emergency_or_road_worker,a passing Tesla struck and killed him,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
+SDI-00095,persons_harmed,subject_vehicle_passenger; pedestrian,A woman riding in the Tesla was taken to a hospital with possible injuries.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,police_action,arrest_made,He was later arrested on suspicion of DUI,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,criminal_charges,Suspected DUI; felony hit-and-run; DUI causing injury; vehicular manslaughter while intoxicated,"He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,responsibility_attributed_to,driver; road_or_weather_conditions,Barclay also said [name] “lost his life due to an impaired driver.” Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,criminal_charges,Felony hit-and-run; driving under the influence; vehicular manslaughter while intoxicated,"He faces charges of felony hit-and-run, driving under the influence, and vehicular manslaughter while intoxicated.",https://woodradio.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/
+SDI-00095,responsibility_attributed_to,driver; road_or_weather_conditions,Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,coverage_stage,initial_report,The crash remains under investigation,https://woodradio.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/
 SDI-00094,incident_date,2026-12-17,on Wednesday,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
 SDI-00094,incident_type,near_miss_or_erratic_driving,It almost hit a young mom with a baby in a stroller.,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
@@ -233,6 +231,14 @@ SDI-00014,system_named,full_self_driving,whether its Full Self-Driving (FSD) fea
 SDI-00014,injuries,1,the Camry driver was described as being in extremely critical condition.,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
 SDI-00014,persons_harmed,other_vehicle_occupant,the Camry driver was described as being in extremely critical condition.,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
 SDI-00014,coverage_stage,initial_report,A series of videos circulating on X appears to show a Tesla moving out of the path of a speeding vehicle,https://www.yahoo.com/news/us/articles/tesla-driver-credits-self-driving-231452981.html
+SDI-00097,incident_date,2026-11-03,crashed for the first time on November 3,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,incident_type,collision,The car crashed,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,vehicle_make,Tesla,A Tesla Model Y,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,vehicle_model,Model Y,A Tesla Model Y,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,location_city,Brea,"in Brea, a city in southern Los Angeles",https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,system_named,full_self_driving,Tesla's 'Full Self-Driving' (FSD) beta mode,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,engagement_status,claimed,operating on Tesla's 'Full Self-Driving' (FSD) beta mode,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
+SDI-00097,engagement_claimed_by,news_outlet,operating on Tesla's 'Full Self-Driving' (FSD) beta mode,https://techpana.com/en/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A5%8B-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AD/
 SDI-00018,incident_date,2026-11-03,At 4:17 a.m. on November 3,https://contreras-law.com/articles/south-el-monte-ca-tesla-crash-self-driving-mode-hydrant-santa-anita-ave
 SDI-00018,incident_type,collision,A Tesla had crashed into a hydrant,https://contreras-law.com/articles/south-el-monte-ca-tesla-crash-self-driving-mode-hydrant-santa-anita-ave
 SDI-00018,collision_with,fixed_object,crashed into a hydrant,https://contreras-law.com/articles/south-el-monte-ca-tesla-crash-self-driving-mode-hydrant-santa-anita-ave
@@ -280,23 +286,25 @@ SDI-00079,system_named,full_self_driving,Tesla’s Full Self-Driving (Supervised
 SDI-00079,engagement_status,claimed,with Tesla’s Full Self-Driving (Supervised) engaged,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,engagement_claimed_by,driver,I hit a temporary barrier,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
 SDI-00079,driver_seat_occupied,yes,while driving home,https://www.aol.com/articles/tesla-crash-limits-self-driving-171107000.html
-SDI-00090,incident_date,2026-10-31,"The crash occurred Oct. 31, 2026, in De Leon Springs along State Road 40",https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/
-SDI-00090,incident_type,collision,The two vehicles collided head-on.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,collision_with,passenger_vehicle,collided with an oncoming 2025 Chevrolet Silverado,https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
-SDI-00090,vehicle_make,Tesla,a 2024 Tesla Model Y,https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
-SDI-00090,vehicle_model,Model Y,a 2024 Model Y,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,vehicle_model_year,2024,a 2024 Tesla Model Y,https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
-SDI-00090,location_city,De Leon Springs,"in De Leon Springs, Volusia County",https://ua.news/en/dovkolo-svitu/tesla-povidomila-pro-aktivnu-sistemu-dopomogi-vodiievi-pered-smertelnoiu-dtp-u-floridi-electrek
+SDI-00090,incident_date,2026-10-31,"the crash on October 31, 2026",https://peradaban.id/en/tesla-fatal-florida-crash-report
+SDI-00090,incident_type,collision,collided with an approaching pickup truck,https://peradaban.id/en/tesla-fatal-florida-crash-report
+SDI-00090,collision_with,passenger_vehicle,into an eastbound 2025 Chevrolet Silverado,https://peradaban.id/en/tesla-fatal-florida-crash-report
+SDI-00090,vehicle_make,Tesla,a 2024 Model Y,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
+SDI-00090,vehicle_model,Model Y,a 2024 Model Y,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
+SDI-00090,vehicle_model_year,2024,a 2024 Model Y,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
+SDI-00090,location_city,De Leon Springs,"in De Leon Springs, Florida",https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
 SDI-00090,location_state_region,Florida,"in De Leon Springs, Florida",https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
-SDI-00090,time_of_day,daytime,at approximately 2:13 p.m.,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,time_of_day,daytime,at 2:13 p.m.,https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
 SDI-00090,system_named,autopilot; full_self_driving,Autopilot or Full Self-Driving,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
 SDI-00090,engagement_status,confirmed_by_official_source,"The engagement status is “Verified Engaged,” Tesla’s own classification",https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
-SDI-00090,engagement_claimed_by,manufacturer,Tesla’s own crash report to the National Highway Traffic Safety Administration (NHTSA) says a driver-assist system was “Verified Engaged,https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
-SDI-00090,driver_seat_occupied,yes,When the driver attempted to bring the vehicle back,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,fatalities,1,The 12-year-old boy from Ormond Beach died at the hospital,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
-SDI-00090,injuries,4,three other children and the adult passenger suffered serious injuries,https://www.secnews.gr/en/759352/tesla-autopilot-fsd-dystyxima-12xrono/
+SDI-00090,engagement_claimed_by,manufacturer,Tesla has told NHTSA that a driver-assist system,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
+SDI-00090,driver_seat_occupied,yes,including the driver,https://beritajejaring.co.id/en/tesla-florida-crash-driver-assist
+SDI-00090,fatalities,1,The boy died at a hospital,https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/
+SDI-00090,injuries,4,Three other children and an adult passenger sustained serious injuries,https://peradaban.id/en/tesla-fatal-florida-crash-report
+SDI-00090,persons_harmed,subject_vehicle_passenger,an adult passenger and four children,https://beritajejaring.co.id/en/tesla-florida-crash-driver-assist
 SDI-00090,police_action,investigating,The Florida Highway Patrol was investigating,https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/
-SDI-00090,coverage_stage,follow_up_investigation,The Florida Highway Patrol is investigating the De Leon Springs crash.,https://www.thecooldown.com/green-tech/tesla-autopilot-crash-de-leon-springs/
+SDI-00090,regulator_involved,nhtsa,the National Highway Traffic Safety Administration (NHTSA),https://peradaban.id/en/tesla-fatal-florida-crash-report
+SDI-00090,coverage_stage,follow_up_investigation,FHP continues to investigate the Florida collision.,https://beritajejaring.co.id/en/tesla-florida-crash-driver-assist
 SDI-00020,incident_date,2026-10-30,"on October 30, 2026",https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,incident_type,collision,was involved in a minor collision with a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
 SDI-00020,collision_with,other,a party bike,https://www.basenor.com/blogs/news/tesla-cybercab-hit-in-austin-what-owners-should-know
@@ -972,29 +980,25 @@ SDI-00034,injuries,4,The Tesla's driver and three passengers were taken to a hos
 SDI-00034,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger; other_vehicle_occupant,The Tesla's driver and three passengers were taken to a hospital with moderate injuries.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,police_action,investigating,The investigation remains open.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,coverage_stage,follow_up_investigation,This is part of an ongoing Electrek investigation matching reported crashes to Tesla’s redacted NHTSA data.,https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/
-SDI-00093,incident_date,2025-05-15,"died on May 15, 2025",https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,incident_type,collision,struck the underside of a crossing tractor-trailer,https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,collision_with,truck_or_bus,struck the underside of a crossing tractor-trailer,https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,vehicle_make,Tesla,2025 Tesla Model 3,https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,vehicle_model,Model 3,2025 Model 3,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,vehicle_model_year,2025,2025 Model 3,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,location_city,Monmouth,near Monmouth,https://www.gadgetreview.com/tesla-driver-killed-in-horrific-autopilot-crash-with-semi-truck-widow-demands-answers
-SDI-00093,location_state_region,Illinois,western Illinois,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,location_country,United States,on US 67,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,road_type,highway_or_freeway,a divided highway,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,time_of_day,daytime,shortly after 2 p.m. local time,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,system_named,autopilot,Autosteer and Traffic-Aware Cruise Control (the core components of Autopilot),https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,engagement_status,alleged_in_legal_filing,The lawsuit alleges that Autopilot was engaged at the time.,https://www.jalopnik.com/2354046/doctor-decapitated-tesla-autopilot-slammed-semi/
-SDI-00093,engagement_claimed_by,plaintiff_or_plaintiff_lawyer,The claim that Autosteer and Traffic-Aware Cruise Control were active before impact comes from the plaintiffs' legal team and the filed complaint.,https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,driver_seat_occupied,yes,the driver appeared to take manual control roughly two seconds before impact,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,driver_condition_mentioned,not_supervising,may have had his eyes off the road longer than he should have,https://www.jalopnik.com/2354046/doctor-decapitated-tesla-autopilot-slammed-semi/
-SDI-00093,fatalities,1,"Dr. [name] died on May 15, 2025",https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,persons_harmed,subject_vehicle_driver,"Dr. [name] died on May 15, 2025",https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,police_action,citation_issued,Police had issued Pocevicius a citation for failing to yield the right-of-way when entering the intersection.,https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,civil_litigation,lawsuit_filed,subsequently amended an existing wrongful-death lawsuit to name Tesla as a defendant,https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,regulator_involved,nhtsa,"NHTSA is aware of this crash, and has been in communication with the manufacturer and law enforcement to gather and analyze additional information",https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla
-SDI-00093,responsibility_attributed_to,automation_or_manufacturer,"The complaint makes two distinct claims: the system failed to respond to the truck, and Tesla misrepresented what Autopilot can actually do.",https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html
-SDI-00093,coverage_stage,legal_proceeding,An amended complaint has now added Tesla as a defendant,https://en.newsner.com/news/tesla-driver-accident-sue/
+SDI-00093,incident_date,2025-05-15,"on May 15, 2025.",https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,incident_type,collision,Dr. [name] died when his car collided with the semi,https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,collision_with,truck_or_bus,a tractor-trailer pulled into its path,https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,vehicle_make,Tesla,his Model 3,https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,vehicle_model,Model 3,his Model 3,https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,location_city,Monmouth,"near Monmouth, Illinois",https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,location_state_region,Illinois,"near Monmouth, Illinois",https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,road_type,rural_road,on a rural Illinois highway,https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,time_of_day,daytime,"at about 2:32 p.m. on May 15, 2025",https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,system_named,autopilot,with Autopilot engaged,https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,engagement_status,alleged_in_legal_filing,"with Autopilot engaged when a tractor-trailer pulled into its path, according to the complaint",https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,engagement_claimed_by,plaintiff_or_plaintiff_lawyer,"with Autopilot engaged when a tractor-trailer pulled into its path, according to the complaint",https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,driver_seat_occupied,yes,was driving north on US Route 67,https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,fatalities,1,died when his car collided with the semi,https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,persons_harmed,subject_vehicle_driver,died when his car collided with the semi,https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,civil_litigation,lawsuit_filed,The wrongful death lawsuit is the latest,https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,regulator_involved,nhtsa,"NHTSA ""is aware of this crash and has been in communication with the manufacturer and law enforcement",https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html
+SDI-00093,responsibility_attributed_to,automation_or_manufacturer,his family's attorneys say the vehicle's Autopilot system is to blame,https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
+SDI-00093,coverage_stage,legal_proceeding,The family of a 44-year-old Peoria doctor has added Tesla as a defendant in a wrongful-death lawsuit,https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/
 SDI-00037,incident_date,2025-04-14,"Around 3 p.m. on Monday, April 14, 2025",https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,incident_type,collision,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,collision_with,fixed_object,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
