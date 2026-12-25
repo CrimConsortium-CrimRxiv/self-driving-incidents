@@ -1,10 +1,1090 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00093",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00093.html",
+   "first_reported": "2026-12-21",
+   "last_reported": "2026-12-25",
+   "sort_date": "2026-12-21",
+   "headline": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+   "headline_publisher": "uInterview",
+   "source_summary": "Dec 23 : The family of an Illinois doctor killed in a 2025 crash has sued Tesla, alleging the company's driver-assistance software failed to warn or brake after detecting a semi-truck crossing the car's path on a highway.The wrongful death…",
+   "source_summary_publisher": "CNA",
+   "auto": {
+    "location": "Illinois",
+    "model": "Tesla Model 3",
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The reports say a Tesla Model 3 went beneath a semi-trailer crossing U.S. 67 near Monmouth, Illinois, on May 15, 2025, and the driver died. The lawsuit alleges Autopilot was engaged and that the system detected the truck but did not warn or brake; the reports do not describe that as an established finding. Police attributed the crash to the truck driver’s failure to stop fully and yield. The reports also say NHTSA was in contact with Tesla and local authorities.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2026-12-25T17:15:39Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 3,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": null,
+    "collision_with": [
+     "truck_or_bus"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Model 3",
+    "vehicle_model_year": 2025,
+    "location_city": "Monmouth",
+    "location_state_region": null,
+    "location_country": "United States",
+    "road_type": "rural_road",
+    "time_of_day": null,
+    "system_named": [
+     "autopilot"
+    ],
+    "engagement_status": "alleged_in_legal_filing",
+    "engagement_claimed_by": [
+     "plaintiff_or_plaintiff_lawyer"
+    ],
+    "driver_seat_occupied": "yes",
+    "driver_condition_mentioned": null,
+    "fatalities": 1,
+    "injuries": null,
+    "persons_harmed": [
+     "subject_vehicle_driver"
+    ],
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": "lawsuit_filed",
+    "regulator_involved": [
+     "nhtsa"
+    ],
+    "responsibility_attributed_to": [
+     "other_road_user"
+    ],
+    "coverage_stage": "legal_proceeding"
+   },
+   "evidence": {
+    "collision_with": {
+     "quote": "a semi-truck making a left turn crossed into his path",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    "vehicle_make": {
+     "quote": "Tesla Model 3",
+     "source_url": "https://shattered.io/tesla-sued-fatal-autopilot-crash-truck-detected-11-2-seconds-dec-24/"
+    },
+    "vehicle_model": {
+     "quote": "his 2025 Model 3",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    "vehicle_model_year": {
+     "quote": "his 2025 Model 3",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    "location_city": {
+     "quote": "northbound U.S. 67 near Monmouth",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    "location_country": {
+     "quote": "the first known death in the United States tied to the technology",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "road_type": {
+     "quote": "crossing a rural highway",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    "system_named": {
+     "quote": "Autopilot was engaged",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "engagement_status": {
+     "quote": "According to the lawsuit, filed December 21, 2026, Autopilot was engaged",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "engagement_claimed_by": {
+     "quote": "According to the lawsuit, filed December 21, 2026, Autopilot was engaged",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "driver_seat_occupied": {
+     "quote": "was driving home after seeing patients at a hospital in Macomb",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "fatalities": {
+     "quote": "[name] died at the scene",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "persons_harmed": {
+     "quote": "drove beneath the trailer, decapitating him and killing him instantly",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    "civil_litigation": {
+     "quote": "The widow of Dr. [name] has taken Tesla to court",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "regulator_involved": {
+     "quote": "The agency said it is in contact with Tesla and local authorities",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "responsibility_attributed_to": {
+     "quote": "Police named the truck as the cause of the crash",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+    },
+    "coverage_stage": {
+     "quote": "The lawsuit’s key allegation is that Tesla’s system saw the truck coming",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "plaintiff_or_plaintiff_lawyer",
+     "paraphrase": "The lawsuit alleges Autopilot was engaged during the crash.",
+     "quote": "According to the complaint, his 2025 Model 3 was traveling at highway speed with Autopilot engaged.",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology",
+     "topic": "automation_engaged"
+    },
+    {
+     "claimant": "plaintiff_or_plaintiff_lawyer",
+     "paraphrase": "The complaint alleges the system did not warn, brake, or take action to avoid or reduce the crash.",
+     "quote": "never issued a forward collision warning, never engaged automatic emergency braking, and took no action to avoid or lessen the crash",
+     "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology",
+     "topic": "automation_performance"
+    },
+    {
+     "claimant": "police",
+     "paraphrase": "Police attributed the crash to the truck driver failing to stop fully and yield.",
+     "quote": "Police named the truck as the cause of the crash, since its driver hadn't come to a complete stop before pulling onto the highway and hadn't yielded.",
+     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
+     "topic": "cause_or_responsibility"
+    },
+    {
+     "claimant": "plaintiff_or_plaintiff_lawyer",
+     "paraphrase": "A family attorney said Tesla bore substantial responsibility.",
+     "quote": "we also believe that Tesla bears a great deal of responsibility",
+     "source_url": "https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/",
+     "topic": "cause_or_responsibility"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "VOI.ID",
+     "title": "Tesla Sued over Doctor's Death in Crash Allegedly Involving Autopilot",
+     "url": "https://voi.id/en/mobil/607188",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NBC News",
+     "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+     "url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NBC News",
+     "title": "What the dashcam video shows in a Tesla death suit",
+     "url": "https://www.nbcnews.com/news/us-news/dashcam-video-shows-tesla-death-suit-rcna615868",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Electrek",
+     "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+     "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+     "url": "https://www.newsbreak.com/nbc-news-510074/5083614849402-tesla-owner-was-decapitated-in-autopilot-crash-with-semitruck-widow-s-lawsuit-says",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo",
+     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+     "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-tesla-marketing-tech-051904858.html",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "WQAD on MSN",
+     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+     "url": "https://www.msn.com/en-us/autos/self-driving-cars/lawsuit-accuses-tesla-of-marketing-tech-failures-surrounding-autopilot-features-in-a-deadly-2025-monmouth-crash/ar-AA2k6krS",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+     "url": "https://www.newsbreak.com/news/5083980972978-tesla-sued-over-doctor-s-death-in-autopilot-crash-with-crossing-semi",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "KarloBag.eu",
+     "title": "Tesla Autopilot faces new lawsuit after fatal crash",
+     "url": "https://karlobag.eu/en/technology/tesla-faces-new-autopilot-lawsuit-after-doctor-s-death-as-questions-grow-over-dr-83gv8/",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Auto Spies",
+     "title": "Widow Sues Tesla, Alleging an Autopilot Tracked a Crossing Semi for 11 Seconds and Never Braked Before Killing an Illinois Doctor",
+     "url": "https://www.autospies.com/news/index.aspx?submissionid=133198",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "VT on MSN",
+     "title": "Tesla driver decapitated in horror crash while using Autopilot as widow is now suing Tesla",
+     "url": "https://www.msn.com/en-gb/cars/general/tesla-driver-decapitated-in-horror-crash-while-using-autopilot-as-widow-is-now-suing-tesla/ar-AA2k7ml7",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "WQAD",
+     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+     "url": "https://www.wqad.com/article/tech/lawsuit-tesla-autopilot-failure-accusations-deadly-2025-monmouth-illinois-crash/526-ec4d269d-a6c3-4071-99fa-8835b39c6b51",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+     "url": "https://www.newsbreak.com/wqad-524563/5084458862554-lawsuit-accuses-tesla-of-marketing-tech-failures-surrounding-autopilot-features-in-a-deadly-2025-monmouth-crash",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NBC New York",
+     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+     "url": "https://www.nbcnewyork.com/news/national-international/tesla-sued-widow-illinois-doctor-autopilot-crash/6587644/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo",
+     "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
+     "url": "https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "MLQ.ai",
+     "title": "Widow sues Tesla, alleging Autopilot failed to stop for a crossing semi",
+     "url": "https://mlq.ai/news/widow-sues-tesla-alleging-autopilot-failed-to-stop-for-a-crossing-semi/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "WQAD",
+     "title": "Lawsuit blames Tesla Autopilot in fatal May 2025 crash",
+     "url": "https://www.wqad.com/video/tech/lawsuit-blames-tesla-autopilot-in-fatal-may-2025-crash/526-a5901c07-a4c9-4acc-9a56-4f7b0e11492a",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Bloomberg",
+     "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+     "url": "https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "VT",
+     "title": "Tesla driver decapitated in horror crash while 'using Autopilot' as widow is now suing Tesla",
+     "url": "https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Newsner",
+     "title": "Widow sues Tesla after husband decapitated in autopilot accident",
+     "url": "https://en.newsner.com/news/tesla-driver-accident-sue/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "www.techtimes.co.uk",
+     "title": "Widow Sues Tesla After Doctor Husband Was Decapitated in Crash While Allegedly Using Autopilot",
+     "url": "https://www.techtimes.co.uk/widow-sues-tesla-over-fatal-illinois-crash-1811349",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Jalopnik",
+     "title": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
+     "url": "https://www.jalopnik.com/2354046/doctor-decapitated-tesla-autopilot-slammed-semi/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Gadget Review",
+     "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
+     "url": "https://www.gadgetreview.com/tesla-driver-killed-in-horrific-autopilot-crash-with-semi-truck-widow-demands-answers",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Lawsuit: Doctor Decapitated After His Tesla in Autopilot Mode Drove Under Semi Truck",
+     "url": "https://www.newsbreak.com/news/5085553931300-lawsuit-doctor-decapitated-after-his-tesla-in-autopilot-mode-drove-under-semi-truck",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "www.techtimes.co.uk",
+     "title": "Tesla Autopilot Lawsuit: Widow Alleges Carmaker Misled Drivers After Doctor's Fatal Lorry Crash",
+     "url": "https://www.techtimes.co.uk/tesla-autopilot-lawsuit-illinois-doctor-death-1811371",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Bloomberg.com",
+     "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+     "url": "https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "FOX 32 Chicago",
+     "title": "Tesla sued over deadly Illinois autopilot crash",
+     "url": "https://www.fox32chicago.com/video/fmc-av9mal0ybjozqgrr",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo",
+     "title": "Tesla sued over deadly Illinois autopilot crash",
+     "url": "https://www.yahoo.com/news/videos/tesla-sued-over-deadly-illinois-192613124.html",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Quartz",
+     "title": "Illinois doctor's widow sues Tesla over fatal Autopilot crash with semi",
+     "url": "https://qz.com/tesla-autopilot-lawsuit-illinois-doctor-semi-crash-122226",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Global News",
+     "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+     "url": "https://globalnews.ca/news/12203019/doctor-decapitated-tesla-crash-autopilot-lawsuit/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo News Canada",
+     "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+     "url": "https://ca.news.yahoo.com/doctor-decapitated-tesla-crash-while-200037057.html",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NBC 5 Chicago",
+     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+     "url": "https://www.nbcchicago.com/news/national-international/tesla-sued-widow-illinois-doctor-autopilot-crash/4032159/",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Periskopi",
+     "title": "Doctor decapitated in Tesla crash; widow sues over Autopilot, lawsuit says",
+     "url": "https://periskopi.com/en/2026/12/doctor-decapitated-in-tesla-crash-widow-sues-over-autopilot-lawsuit-says",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+     "url": "https://www.newsbreak.com/nbc-chicago-509956/5085843121321-tesla-sued-by-widow-of-illinois-doctor-decapitated-in-autopilot-crash",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Bloomberg.com",
+     "title": "Watch Another Fatal Tesla Crash Points To Autopilot Danger Around Semis",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "FOX 32 Chicago",
+     "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+     "url": "https://www.fox32chicago.com/news/tesla-lawsuit-illinois-doctor-was-decapitated-autopilot-crash",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Khaleej Times on MSN",
+     "title": "Tesla sued over 2025 crash that killed US doctor after driver-assistance tech failure",
+     "url": "https://www.msn.com/en-ae/news/world/tesla-sued-over-2025-crash-that-killed-us-doctor-after-driver-assistance-tech-failure/ar-AA2kaxhL",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Daily Mail",
+     "title": "Man killed after 'autopilot' Tesla slammed into truck, lawsuit says",
+     "url": "https://www.dailymail.com/news/article-16389321/illinois-doctor-dies-tesla-autopilot-crash-truck-lawsuit-decapitated.html",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Newser",
+     "title": "Lawsuit: Doctor Was Decapitated in Autopilot Crash",
+     "url": "https://www.newser.com/story/402135/widow-sues-tesla-over-fatal-autopilot-crash.html",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Fox Business",
+     "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
+     "url": "https://www.foxbusiness.com/technology/tesla-facing-wrongful-death-lawsuit-after-illinois-doctor-decapitated-autopilot-crash",
+     "published": "2026-12-22",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+     "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Traders Union",
+     "title": "Tesla faces Autopilot safety lawsuit after fatal Illinois crash",
+     "url": "https://tradersunion.com/news/companies/show/4832500-tesla-autopilot-safety-lawsuit-illinois-crash/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+     "url": "https://www.newsbreak.com/moneywise-339807688/5086185319342-illinois-doctor-44-decapitated-after-his-tesla-on-autopilot-didn-t-stop-for-a-semi-truck-family-s-lawsuit-alleges",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Breitbart",
+     "title": "Lawsuit: Doctor Decapitated After His Tesla in Autopilot Mode Drove Under Semi Truck",
+     "url": "https://www.breitbart.com/tech/2026/12/22/lawsuit-doctor-decapitated-after-his-tesla-in-autopilot-mode-drove-under-semi-truck/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "JournalArta",
+     "title": "Tesla Sued Over Alleged Autopilot Failure in Fatal Crash",
+     "url": "https://journalarta.com/en/2026/12/23/tesla-added-to-lawsuit-alleging-autopilot-failure-in-doctors-fatal-crash/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Finimize",
+     "title": "Tesla Faces Wrongful Death Lawsuit Over Autopilot Crash",
+     "url": "https://finimize.com/content/tesla-faces-wrongful-death-lawsuit-over-autopilot-crash",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Durham Herald Sun",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.heraldsun.com/news/nation-world/national/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo News Singapore",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://sg.news.yahoo.com/tesla-sued-over-fatal-2025-021943398.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Fresno Bee",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.fresnobee.com/news/nation-world/national/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Tri-City Herald",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.tri-cityherald.com/news/nation-world/national/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Hilton Head Island Packet",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.islandpacket.com/news/nation-world/national/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "CNA",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "BigGo Finance",
+     "title": "Family of Man Killed in Tesla Autopilot Crash Sues, Says Vehicle Detected Trailer but Neither Warned nor Braked",
+     "url": "https://finance.biggo.com/news/16dd0b32-7918-49c1-99a5-8edc48c923c0",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Idaho Statesman",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.idahostatesman.com/news/business/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Bradenton Herald",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.bradenton.com/news/business/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Tacoma News Tribune",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.thenewstribune.com/news/business/article318694913.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "GuruFocus",
+     "title": "TSLA: Tesla Sued Over Fatal Autopilot Crash in Illinois",
+     "url": "https://www.gurufocus.com/news/9268569/tsla-tesla-sued-over-fatal-autopilot-crash-in-illinois",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBytes",
+     "title": "Tesla sued after fatal Autopilot crash killed Illinois doctor",
+     "url": "https://www.newsbytesapp.com/news/auto/tesla-sued-after-fatal-autopilot-crash-killed-illinois-doctor/tldr",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Straits Times",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.straitstimes.com/world/united-states/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "BASENOR",
+     "title": "Tesla Faces Illinois Lawsuit After 2025 Model 3 Fatal Autopilot Crash",
+     "url": "https://www.basenor.com/blogs/news/tesla-faces-illinois-lawsuit-after-2025-model-3-fatal-autopilot-crash",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Seeking Alpha",
+     "title": "Tesla faces a wrongful death lawsuit in Illinois over Autopilot",
+     "url": "https://seekingalpha.com/news/4686053-tesla-faces-a-wrongful-death-lawsuit-in-illinois-over-autopilot",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Livemint",
+     "title": "Tesla's Autopilot detected truck 11 seconds before fatal crash but allegedly failed to act, lawsuit claims",
+     "url": "https://www.livemint.com/auto-news/teslas-autopilot-detected-truck-11-seconds-before-fatal-crash-but-allegedly-failed-to-act-lawsuit-claims-11797999510514.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "GuruFocus",
+     "title": "Tesla (TSLA) Sued Over Fatal Crash Linked to FSD System",
+     "url": "https://www.gurufocus.com/news/9268589/tesla-tsla-sued-over-fatal-crash-linked-to-fsd-system",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Oninvest",
+     "title": "Achilles' Heel: Tesla Faces Lawsuit Over Fatal Crash Involving Autopilot",
+     "url": "https://en.oninvest.com/article/achilles-heel-tesla-faces-lawsuit-over-fatal-crash-involving-autopilot",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Tesla sued after roof sheared off, doctor decapitated in autopilot crash",
+     "url": "https://finance.yahoo.com/video/tesla-sued-roof-sheared-off-053346573.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "FOX One",
+     "title": "Watch Tesla sued after roof sheared off, doctor decapitated in autopilot crash - FBN",
+     "url": "https://www.fox.com/watch/clip/6410078193112/tesla-sued-after-roof-sheared-off-doctor-decapitated-in-autopilot-crash",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Economic Times",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://m.economictimes.com/tech/technology/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/amp_articleshow/136969930.cms",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "헤럴드경제",
+     "title": "Tesla sued again over Autopilot death; family says truck detected 11 seconds before crash",
+     "url": "https://mbiz.heraldcorp.com/article/10978613",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "news.sbs.co.kr",
+     "title": "Family of Driver Killed in Tesla Autopilot Crash Files Lawsuit",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008906763",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "ACKO Drive",
+     "title": "Tesla Sued Over Fatal Crash, Family Alleges Autopilot Failure",
+     "url": "https://ackodrive.com/news/tesla-sued-over-fatal-crash-family-alleges-autopilot-failure/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "BigGo Finance",
+     "title": "Tesla Sued Over Fatal Autopilot Crash: Vehicle Detected Truck 11 Seconds Before Impact but Never Braked",
+     "url": "https://finance.biggo.com/news/9320bf70-d32a-481c-8d07-425b2a19dfdb",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Fox Business",
+     "title": "Tesla sued after roof sheared off, doctor decapitated in autopilot crash",
+     "url": "https://www.foxbusiness.com/video/6410078193112",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "New York Post",
+     "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
+     "url": "https://nypost.com/2026/12/23/business/tesla-sued-over-2025-fatal-crash-of-illinois-doctor-syed-imam-due-to-driver-assistance/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Reuters on MSN",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.msn.com/en-us/news/other/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/ar-AA2kdlMv",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBytes",
+     "title": "Tesla faces fresh safety lawsuit over fatal Autopilot crash",
+     "url": "https://www.newsbytesapp.com/news/auto/tesla-faces-fresh-safety-lawsuit-over-fatal-autopilot-crash/story",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "FourWeekMBA",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash With a Truck",
+     "url": "https://fourweekmba.com/ai-tesla-sued-over-fatal-2025-autopilot-crash-with-a-truck/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Times of India",
+     "title": "Illinois doctor was killed in Tesla Autopilot crash in 2025. His widow now sues Elon Musk's company, alle",
+     "url": "https://timesofindia.indiatimes.com/world/us/illinois-doctor-was-killed-in-tesla-autopilot-crash-in-2025-his-widow-now-sues-elon-musks-company-alleges-safety-system-failed-to-stop-car/articleshow/136976640.cms",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Mirror US - News, Sports, Celebrities and Showbiz",
+     "title": "Illinois doctor decapitated when Tesla on autopilot drove under truck at 'highway speed,' lawsuit claims",
+     "url": "https://www.themirror.com/news/us-news/illinois-octor-decapitated-tesla-autopilot-2141081",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AOL.co.uk",
+     "title": "Illinois doctor decapitated when Tesla on autopilot drove under truck at 'highway speed,' lawsuit claims",
+     "url": "https://www.aol.co.uk/articles/illinois-octor-decapitated-tesla-autopilot-091916000.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "IDNFinancials",
+     "title": "Tesla faces new lawsuit following fatal Autopilot crash",
+     "url": "https://www.idnfinancials.com/news/73659/tesla-faces-new-lawsuit-following-fatal-autopilot-crash",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Reuters",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "TipRanks",
+     "title": "Tesla sued over fatal crash tied to driver assistance software, Reuters reports",
+     "url": "https://www.tipranks.com/news/the-fly/tesla-sued-over-fatal-crash-tied-to-driver-assistance-software-reuters-reports-thefly-news",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "CBT News",
+     "title": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
+     "url": "https://www.cbtnews.com/tesla-wrongful-death-lawsuit-autopilot/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Digg",
+     "title": "Tesla sued over alleged Autopilot failure in fatal Illinois truck crash",
+     "url": "https://digg.com/world-business/i6yg7buo",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "https://www.businesstimes-bd.com/",
+     "title": "Tesla Faces Wrongful Death Lawsuit Over Fatal 2025 Autopilot Crash",
+     "url": "https://www.businesstimes-bd.com/technology/13435",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Kalkine India",
+     "title": "Tesla (NASDAQ: TSLA) Faces Lawsuit Over a Fatal Autopilot Crash Into a Crossing Truck",
+     "url": "https://www.kalkine.co.in/article/consumer/tesla-nasdaq-tsla-faces-lawsuit-over-a-fatal-autopilot-crash-into-a-crossing-truck",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Seeking Alpha",
+     "title": "Tesla faces a wrongful death lawsuit in Illinois over Autopilot (TSLA)",
+     "url": "https://seekingalpha.com/news/4686053-tesla-faces-a-wrongful-death-lawsuit-in-illinois-over-autopilot",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Hill",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Hoodline",
+     "title": "Peoria Doctor's Widow Sues Tesla, Says Autopilot Watched Semi for 11 Seconds, Never Braked",
+     "url": "https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Lufkin Daily News",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "GuruFocus",
+     "title": "Tesla (TSLA) Faces Wrongful Death Suit Over Autopilot Crash",
+     "url": "https://www.gurufocus.com/news/9269103/tesla-tsla-faces-wrongful-death-suit-over-autopilot-crash",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBytes",
+     "title": "Widow sues Tesla over fatal Autopilot crash in 2025",
+     "url": "https://www.newsbytesapp.com/news/world/widow-sues-tesla-over-fatal-autopilot-crash-in-2025/tldr",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "marketscreener.com",
+     "title": "Tesla Added to Wrongful-Death Lawsuit Over Fatal Autopilot Crash in Illinois",
+     "url": "https://www.marketscreener.com/news/tesla-added-to-wrongful-death-lawsuit-over-fatal-autopilot-crash-in-illinois-ce7959dadf81f127",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "CEO Economy",
+     "title": "Tesla sued over fatal 2025 Illinois crash linked to Autopilot, Reuters reports",
+     "url": "https://ceoeconomy.com/article/tesla-sued-over-fatal-2025-illinois-crash-linked-to-autopilot-reuters",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Car Complaints",
+     "title": "Lawsuit Blames Tesla's Autopilot For Death of Syed Imam",
+     "url": "https://www.carcomplaints.com/news/2026/lawsuit-tesla-autopilot-death-of-syed-imam.shtml",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Howl.link",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://t.co/qneaOU6nrS",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "CTV News",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://www.ctvnews.ca/sci-tech/article/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The News International",
+     "title": "Tesla sued over fatal 2025 autopilot crash after allegedly spotting semi-truck",
+     "url": "https://www.thenews.com.pk/latest/1428793-tesla-sued-over-fatal-2025-autopilot-crash-after-allegedly-spotting-semi-truck",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsNation",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.newsnationnow.com/business/tech/tesla-autopilot-crash-illinois-doctor-decapitated/amp/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Audacy",
+     "title": "Tesla on autopilot drives underneath truck, kills driver",
+     "url": "https://www.audacy.com/national/news/clone-tesla-on-autopilot-drives-underneath-truck-kills-driver",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "TechSpot",
+     "title": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
+     "url": "https://www.techspot.com/news/115085-tesla-sued-over-fatal-autopilot-crash-crossing-semi.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "BigGo Finance",
+     "title": "Tesla Faces Another Fatal Accident Lawsuit: Autopilot Detected Semi-Truck 11 Seconds Early but Failed to Brake",
+     "url": "https://finance.biggo.com/news/20426dff-37ed-451f-a034-078831657849",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AOL.com",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://www.aol.com/articles/tesla-faces-lawsuit-over-fatal-212520000.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AOL.co.uk",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://www.aol.co.uk/articles/tesla-faces-lawsuit-over-fatal-212520000.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "AOL.ca",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://www.aol.ca/articles/tesla-faces-lawsuit-over-fatal-212520000.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "The Korea Daily",
+     "title": "Tesla Autopilot Lawsuit — Family Sues After Fatal Truck Collision",
+     "url": "https://en.koreadaily.com/tesla-autopilot-lawsuit/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "tippinsights",
+     "title": "Tesla Faces Wrongful-Death Lawsuit Over Fatal 2025 Autopilot Crash",
+     "url": "https://tippinsights.com/tesla-faces-wrongful-death-lawsuit-over-fatal-2025-autopilot-crash/",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NeoTeo",
+     "title": "Tesla added to Illinois wrongful-death lawsuit over Autopilot",
+     "url": "https://www.neoteo.com/en/tesla-added-to-illinois-wrongful-death-lawsuit-over-autopilot",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Tekedia",
+     "title": "Waymo faces proposed $2.5m California penalty as Tesla confronts new Autopilot wrongful-death lawsuit",
+     "url": "https://www.tekedia.com/waymo-faces-proposed-2-5m-california-penalty-as-tesla-confronts-new-autopilot-wrongful-death-lawsuit/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "TechJuice",
+     "title": "Tesla Faces Lawsuit After Autopilot Crash Kills Father of Three",
+     "url": "https://www.techjuice.pk/tesla-faces-lawsuit-after-autopilot-crash-kills-father-of-three/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "ProPakistani",
+     "title": "Tesla Sued Over Autopilot Crash That Killed Pakistani-Origin Doctor in US",
+     "url": "https://propakistani.pk/2026/12/24/tesla-sued-over-autopilot-crash-that-killed-pakistani-origin-doctor-in-us/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Autoblog on MSN",
+     "title": "Tesla sued over fatal crash after allegedly detecting truck 11 seconds earlier",
+     "url": "https://www.msn.com/en-us/autos/self-driving-cars/tesla-sued-over-fatal-crash-after-allegedly-detecting-truck-11-seconds-earlier/ar-AA2khk9E",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+     "url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Tesla Sued After Autopilot Crash: \"Truck Detected, No Braking\"",
+     "url": "https://en.sedaily.com/world/2026/12/24/tesla-sued-after-autopilot-crash-truck-detected-no-braking",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Gotrade",
+     "title": "Tesla (TSLA) Faces Autopilot Lawsuit Over Fatal 2025 Crash",
+     "url": "https://www.heygotrade.com/en/news/tesla-tsla-autopilot-lawsuit-fatal-illinois-crash/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "UrduPoint",
+     "title": "Pakistani-American Doctor Syed Imam Killed in Tesla Autopilot Crash; Wife Sues Company",
+     "url": "https://www.urdupoint.com/en/world/syed-imam-wife-sues-tesla-autopilot-crash-2319694.html",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "uInterview",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+     "url": "https://uinterview.com/news/tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "CTV News",
+     "title": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+     "url": "https://www.ctvnews.ca/video/2026/12/24/family-of-us-doctor-killed-in-crash-while-using-tesla-autopilot-files-lawsuit/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "shattered.io",
+     "title": "Tesla Autopilot Lawsuit: Truck Seen 11.2 Seconds Out",
+     "url": "https://shattered.io/tesla-sued-fatal-autopilot-crash-truck-detected-11-2-seconds-dec-24/",
+     "published": "2026-12-24",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "International Business Times UK",
+     "title": "Tesla Sued Over Doctor's Decapitation as Autopilot Allegedly Detected Truck 11 Seconds Before Fatal Crash",
+     "url": "https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Pasquale Pillitteri",
+     "title": "Doctor dies as Tesla on Autopilot hits a truck, lawsuit follows",
+     "url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
+     "published": "2026-12-24",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "shattered.io",
+     "title": "Imam Tesla Autopilot Lawsuit: 11 Seconds, $243M Verdict",
+     "url": "https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/",
+     "published": "2026-12-24",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "KSN.com",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.ksn.com/news/national-world/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/amp/",
+     "published": "2026-12-24",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+     "url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology",
+     "published": "2026-12-25",
+     "read_by_coder": "full_text"
+    },
+    {
+     "publisher": "https://www.nxsmediawire.com/",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.nxsmediawire.com/news/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/",
+     "published": "2026-12-25",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "FreightWire on MSN",
+     "title": "Another Tesla crash? Widow says autopilot saw the semi 11 seconds before impact — but never hit the brakes",
+     "url": "https://www.msn.com/en-us/news/other/another-tesla-crash-widow-says-autopilot-saw-the-semi-11-seconds-before-impact-but-never-hit-the-brakes/ar-AA2kjTTM",
+     "published": "2026-12-25",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "IMDb",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+     "url": "https://www.imdb.com/news/ni66167117/?ref_=nmnw_art_perm",
+     "published": "2026-12-25",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "YourErie on MSN",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.msn.com/en-us/news/other/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/ar-AA2kk57N",
+     "published": "2026-12-25",
+     "read_by_coder": "summary"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00095",
    "maker": "Tesla",
@@ -34,13 +1114,13 @@
      }
     ]
    },
-   "narrative": "A Tesla Model 3 struck and killed a CHP officer on westbound Highway 4 near Railroad Avenue in Pittsburg on December 20, 2026. The driver initially claimed the car was in a self-driving mode, but investigators had not confirmed whether an automated mode was engaged. The driver was arrested on suspicion of DUI and other offenses; a woman riding in the Tesla was taken to a hospital with possible injuries. CHP officials cited driver impairment and heavy fog as factors under consideration.",
+   "narrative": "A Tesla Model 3 struck and killed a CHP officer on westbound Highway 4 near Railroad Avenue in Pittsburg on December 20, 2026. CHP said the driver initially claimed the car was in some kind of self-driving mode, but investigators had not confirmed whether an automated mode was engaged. The driver was arrested on suspicion of DUI and other offenses; a woman riding in the Tesla was taken to a hospital with possible injuries. CHP officials also cited impairment and heavy fog as factors.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-23T17:22:22Z",
+   "coded_at": "2026-12-25T17:16:04Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
-   "unsupported_values_removed": 1,
+   "unsupported_values_removed": 0,
    "merged_ids": [],
    "variables": {
     "incident_date": "2026-12-20",
@@ -54,7 +1134,7 @@
     "location_city": "Pittsburg",
     "location_state_region": "California",
     "location_country": null,
-    "road_type": null,
+    "road_type": "highway_or_freeway",
     "time_of_day": "night",
     "system_named": [
      "autopilot",
@@ -73,10 +1153,10 @@
     "injuries": 1,
     "persons_harmed": [
      "subject_vehicle_passenger",
-     "pedestrian"
+     "emergency_or_road_worker"
     ],
     "police_action": "arrest_made",
-    "criminal_charges": "Felony hit-and-run; driving under the influence; vehicular manslaughter while intoxicated",
+    "criminal_charges": "Suspected DUI; felony hit-and-run; DUI causing injury; vehicular manslaughter while intoxicated",
     "criminal_case_stage": null,
     "civil_litigation": null,
     "regulator_involved": null,
@@ -84,19 +1164,19 @@
      "driver",
      "road_or_weather_conditions"
     ],
-    "coverage_stage": "initial_report"
+    "coverage_stage": "follow_up_investigation"
    },
    "evidence": {
     "incident_date": {
-     "quote": "on Sunday, December 20",
+     "quote": "when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California.",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "incident_type": {
-     "quote": "a passing Tesla struck and killed him",
-     "source_url": "https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/"
+     "quote": "when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California.",
+     "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "collision_with": {
-     "quote": "a passing Tesla struck and killed him",
+     "quote": "As [name] attempted to wake the occupants, a passing Tesla struck and killed him.",
      "source_url": "https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/"
     },
     "vehicle_make": {
@@ -115,6 +1195,10 @@
      "quote": "near Railroad Avenue in Pittsburg, California",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
+    "road_type": {
+     "quote": "on westbound Highway 4",
+     "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
+    },
     "time_of_day": {
      "quote": "at about 3:41 a.m.",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
@@ -124,15 +1208,15 @@
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "engagement_status": {
-     "quote": "his initial claim was that the car was in some kind of self-driving mode",
+     "quote": "CHP says his initial claim was that the car was in some kind of self-driving mode",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "engagement_claimed_by": {
-     "quote": "The Tesla’s driver ... initial claim was that the car was in some kind of self-driving mode",
+     "quote": "CHP says his initial claim was that the car was in some kind of self-driving mode",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "driver_condition_mentioned": {
-     "quote": "arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated",
+     "quote": "He was later arrested on suspicion of DUI",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "fatalities": {
@@ -152,37 +1236,37 @@
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "criminal_charges": {
-     "quote": "He faces charges of felony hit-and-run, driving under the influence, and vehicular manslaughter while intoxicated.",
-     "source_url": "https://woodradio.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/"
+     "quote": "He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",
+     "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "responsibility_attributed_to": {
      "quote": "Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     },
     "coverage_stage": {
-     "quote": "The crash remains under investigation",
-     "source_url": "https://woodradio.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/"
+     "quote": "investigators have not confirmed whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",
+     "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
     }
    },
    "claims": [
     {
      "claimant": "driver",
-     "paraphrase": "The driver initially claimed the Tesla was in a self-driving mode.",
-     "quote": "his initial claim was that the car was in some kind of self-driving mode",
+     "paraphrase": "The driver initially claimed the Tesla was in some kind of self-driving mode.",
+     "quote": "CHP says his initial claim was that the car was in some kind of self-driving mode",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/",
      "topic": "automation_engaged"
     },
     {
      "claimant": "police",
-     "paraphrase": "A CHP sergeant said the officer died because of an impaired driver.",
-     "quote": "Barclay also said [name] “lost his life due to an impaired driver.",
+     "paraphrase": "A CHP sergeant attributed the officer's death to an impaired driver.",
+     "quote": "[name] “lost his life due to an impaired driver.",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/",
-     "topic": "driver_behavior"
+     "topic": "cause_or_responsibility"
     },
     {
      "claimant": "police",
-     "paraphrase": "The CHP commissioner said heavy fog was a factor; another account described it as a possible factor.",
-     "quote": "Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.",
+     "paraphrase": "The CHP commissioner said heavy fog was a factor.",
+     "quote": "the fog was very heavy at the time and that it was a factor.",
      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/",
      "topic": "cause_or_responsibility"
     }
@@ -242,14 +1326,14 @@
      "title": "Driver Claims Tesla Was Self-Driving In Fatal CHP Crash",
      "url": "https://1430kasi.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/",
      "published": "2026-12-22",
-     "read_by_coder": "full_text"
+     "read_by_coder": "not_read"
     },
     {
      "publisher": "flyingpenguin",
      "title": "CA Tesla Autopilot Kills One CHP Officer",
      "url": "https://www.flyingpenguin.com/ca-tesla-autopilot-kills-one-chp-officer/",
      "published": "2026-12-24",
-     "read_by_coder": "not_read"
+     "read_by_coder": "full_text"
     }
    ]
   },
@@ -893,8 +1977,8 @@
    "sort_date": "2026-12-13",
    "headline": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning.\n\nMiami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street.\n\nTom Tarasovic was riding his bicycle when he encountered the vehicle.\n\n“Panic, it was sheer panic,” Tarasovic told NBC6. “There was nowhere to go. You’re hoping it didn’t hit you,” he said.\n\n#cybercab #tesla #miamibeach #bike",
    "headline_publisher": "Facebook",
-   "source_summary": "Just two weeks ago, Tesla was celebrating another expansion of its Robotaxi service in Texas, bringing autonomous transportation to more communities north of Austin. Residents in the newly added areas could request a ride without…",
-   "source_summary_publisher": "Yahoo Autos",
+   "source_summary": "A cyclist in Miami stopped a driverless Tesla Cybercab by placing his bicycle against its hood. Tom Terasovic called the police, saying he was concerned that the autonomous vehicle could put pedestrians and other road users at risk.",
+   "source_summary_publisher": "Asianet Newsable",
    "auto": {
     "location": "Miami",
     "model": "Tesla Cybercab",
@@ -1752,6 +2836,13 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail",
+     "url": "https://www.newsbreak.com/gadget-review-324582152/5076351351877-tesla-blocks-robotaxi-service-in-texas-after-cybercab-crashes-into-guardrail",
+     "published": "2026-12-19",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "Hoodline",
      "title": "Tesla Cybercab Crash in Round Rock Blocks Robotaxi Service",
      "url": "https://hoodline.com/2026/12/police-seek-tesla-video-after-round-rock-cybercab-crash-service-reports-differ/",
@@ -1787,6 +2878,13 @@
      "read_by_coder": "not_read"
     },
     {
+     "publisher": "Asianet Newsable",
+     "title": "Viral Video: Cyclist Blocks Driverless Tesla Cybercab In Miami! (WATCH)",
+     "url": "https://newsable.asianetnews.com/world/cyclist-blocks-driverless-tesla-cybercab-in-miami-articleshow-x6uymeo",
+     "published": "2026-12-20",
+     "read_by_coder": "not_read"
+    },
+    {
      "publisher": "Drive Tesla Canada",
      "title": "Tesla Robotaxi Rides Return to Parts of Round Rock After Cybercab Crash",
      "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
@@ -1797,6 +2895,13 @@
      "publisher": "Softonic",
      "title": "Tesla Robotaxi now limits Round Rock service after Cybercab crash",
      "url": "https://en.softonic.com/articles/tesla-robotaxi-now-limits-round-rock-service-after-cybercab-crash",
+     "published": "2026-12-21",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning. Miami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street. Tom Taras",
+     "url": "https://www.newsbreak.com/random-videos--347796597/5083697866635-a-tesla-cybercab-veered-off-the-road-and-onto-the-beachwalk-in-miami-beach-on-wednesday-morning-miami-beach-police-said-no-one-was-injured-in-the-incident-which-happened-around-10-a-m-near-ocean-drive-and-13th-street-tom-taras",
      "published": "2026-12-21",
      "read_by_coder": "not_read"
     },
@@ -1825,6 +2930,13 @@
      "publisher": "Yahoo Finance",
      "title": "Tesla Halts Cybercab Service Following Texas Crash",
      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-following-texas-111902045.html",
+     "published": "2026-12-23",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "GuruFocus",
+     "title": "Tesla Halts Cybercab Service Following Texas Crash",
+     "url": "https://www.gurufocus.com/news/9263921/tesla-halts-cybercab-service-following-texas-crash?utm_source=yahoo_finance&utm_medium=syndication&utm_campaign=headlines&r=caf6fe0e0db70d936033da5461e60141",
      "published": "2026-12-23",
      "read_by_coder": "not_read"
     },
@@ -13963,1041 +15075,6 @@
      "title": "New Jersey Tesla that ran stop sign and killed 82-year-old had driver-assist engaged, records show",
      "url": "https://www.yahoo.com/news/us/articles/jersey-tesla-ran-stop-sign-202300784.html",
      "published": "2026-09-12",
-     "read_by_coder": "full_text"
-    }
-   ]
-  },
-  {
-   "case_id": "SDI-00093",
-   "maker": "Tesla",
-   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00093.html",
-   "first_reported": "2026-12-21",
-   "last_reported": "2026-12-24",
-   "sort_date": "2025-05-15",
-   "headline": "Widow Sues Tesla, Alleging an Autopilot Tracked a Crossing Semi for 11 Seconds and Never Braked Before Killing an Illinois Doctor",
-   "headline_publisher": "Auto Spies",
-   "source_summary": "Dec 23 : The family of an Illinois doctor killed in a 2025 crash has sued Tesla, alleging the company's driver-assistance software failed to warn or brake after detecting a semi-truck crossing the car's path on a highway.The wrongful death…",
-   "source_summary_publisher": "CNA",
-   "auto": {
-    "location": "Illinois",
-    "model": "Tesla Model 3",
-    "tags": [
-     {
-      "key": "autopilot",
-      "label": "Autopilot mentioned in coverage"
-     },
-     {
-      "key": "fsd",
-      "label": "Full Self-Driving mentioned in coverage"
-     },
-     {
-      "key": "robotaxi",
-      "label": "Robotaxi mentioned in coverage"
-     },
-     {
-      "key": "fatality",
-      "label": "Fatality mentioned in coverage"
-     }
-    ]
-   },
-   "narrative": "The reports say a Tesla Model 3 went beneath a semi-truck trailer on U.S. 67 near Monmouth on May 15, 2025, and the driver died. The lawsuit alleges Autopilot was engaged and that the system detected the truck but did not warn, brake, or steer to avoid it. Police attributed the crash to the truck driver failing to stop completely and yield; coverage also reports footage showing the Tesla at about 84 mph in a 55 mph zone.",
-   "review_status": "machine-coded, not yet reviewed",
-   "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-24T17:18:39Z",
-   "codebook_version": "0.1",
-   "text_basis": "full_text",
-   "unsupported_values_removed": 0,
-   "merged_ids": [],
-   "variables": {
-    "incident_date": "2025-05-15",
-    "incident_type": "collision",
-    "collision_with": [
-     "truck_or_bus"
-    ],
-    "vehicle_make": "Tesla",
-    "vehicle_model": "Model 3",
-    "vehicle_model_year": 2025,
-    "location_city": "Monmouth",
-    "location_state_region": "Illinois",
-    "location_country": "United States",
-    "road_type": "highway_or_freeway",
-    "time_of_day": null,
-    "system_named": [
-     "autopilot",
-     "full_self_driving"
-    ],
-    "engagement_status": "alleged_in_legal_filing",
-    "engagement_claimed_by": [
-     "plaintiff_or_plaintiff_lawyer"
-    ],
-    "driver_seat_occupied": "yes",
-    "driver_condition_mentioned": null,
-    "fatalities": 1,
-    "injuries": null,
-    "persons_harmed": [
-     "subject_vehicle_driver"
-    ],
-    "police_action": "citation_issued",
-    "criminal_charges": null,
-    "criminal_case_stage": null,
-    "civil_litigation": "lawsuit_filed",
-    "regulator_involved": [
-     "nhtsa"
-    ],
-    "responsibility_attributed_to": [
-     "automation_or_manufacturer",
-     "other_road_user"
-    ],
-    "coverage_stage": "legal_proceeding"
-   },
-   "evidence": {
-    "incident_date": {
-     "quote": "on May 15, 2025",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "incident_type": {
-     "quote": "The Model 3, a 2025 model bought three months earlier, went under the trailer.",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "collision_with": {
-     "quote": "a semi pulling out of a nearby truck stop began turning left across his lane.",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "vehicle_make": {
-     "quote": "a Tesla Model 3",
-     "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-    },
-    "vehicle_model": {
-     "quote": "a Tesla Model 3",
-     "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-    },
-    "vehicle_model_year": {
-     "quote": "The Model 3, a 2025 model bought three months earlier",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "location_city": {
-     "quote": "on US 67 near Monmouth",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "location_state_region": {
-     "quote": "in Illinois on May 15, 2025",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "location_country": {
-     "quote": "U.S. 67 near Monmouth",
-     "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-    },
-    "road_type": {
-     "quote": "began turning left across his lane",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "system_named": {
-     "quote": "equipped with the latest hardware supporting Tesla's Full Self-Driving (FSD) software",
-     "source_url": "https://en.sedaily.com/world/2026/12/24/tesla-sued-after-autopilot-crash-truck-detected-no-braking"
-    },
-    "engagement_status": {
-     "quote": "According to the lawsuit, filed December 21, 2026, Autopilot was engaged",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "engagement_claimed_by": {
-     "quote": "According to the lawsuit, filed December 21, 2026, Autopilot was engaged",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "driver_seat_occupied": {
-     "quote": "Dr. [name]... was driving home",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "fatalities": {
-     "quote": "[name] died at the scene.",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "persons_harmed": {
-     "quote": "[name] died at the scene.",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "police_action": {
-     "quote": "He was issued a traffic citation",
-     "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-    },
-    "civil_litigation": {
-     "quote": "added Tesla to the lawsuit on Monday",
-     "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-    },
-    "regulator_involved": {
-     "quote": "The agency said it is in contact with Tesla and local authorities.",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "responsibility_attributed_to": {
-     "quote": "Police named the truck as the cause of the crash",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    },
-    "coverage_stage": {
-     "quote": "The widow of Dr. [name] has taken Tesla to court",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-    }
-   },
-   "claims": [
-    {
-     "claimant": "plaintiff_or_plaintiff_lawyer",
-     "paraphrase": "The lawsuit says Autopilot was engaged when the crash happened.",
-     "quote": "According to the lawsuit, filed December 21, 2026, Autopilot was engaged",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
-     "topic": "automation_engaged"
-    },
-    {
-     "claimant": "plaintiff_or_plaintiff_lawyer",
-     "paraphrase": "The complaint alleges the system detected the truck but did not warn, brake, or steer to avoid it.",
-     "quote": "the vision system detected the truck 11.2 seconds before the crash",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
-     "topic": "automation_performance"
-    },
-    {
-     "claimant": "police",
-     "paraphrase": "Police attributed the crash to the truck driver not stopping completely or yielding before entering the highway.",
-     "quote": "Police named the truck as the cause of the crash",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
-     "topic": "cause_or_responsibility"
-    },
-    {
-     "claimant": "news_outlet",
-     "paraphrase": "Coverage reports that footage showed the Tesla traveling about 84 mph where the speed limit was 55 mph.",
-     "quote": "Front camera footage analyzed by Bloomberg shows the Model 3 doing about 84 mph (135 km/h) on a stretch with a 55 mph limit",
-     "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
-     "topic": "driver_behavior"
-    },
-    {
-     "claimant": "plaintiff_or_plaintiff_lawyer",
-     "paraphrase": "The family's lawyer said Tesla bears substantial responsibility.",
-     "quote": "we also believe that Tesla bears a great deal of responsibility.",
-     "source_url": "https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/",
-     "topic": "cause_or_responsibility"
-    }
-   ],
-   "sources": [
-    {
-     "publisher": "VOI.ID",
-     "title": "Tesla Sued over Doctor's Death in Crash Allegedly Involving Autopilot",
-     "url": "https://voi.id/en/mobil/607188",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NBC News",
-     "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
-     "url": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NBC News",
-     "title": "What the dashcam video shows in a Tesla death suit",
-     "url": "https://www.nbcnews.com/news/us-news/dashcam-video-shows-tesla-death-suit-rcna615868",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Electrek",
-     "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
-     "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
-     "url": "https://www.newsbreak.com/nbc-news-510074/5083614849402-tesla-owner-was-decapitated-in-autopilot-crash-with-semitruck-widow-s-lawsuit-says",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo",
-     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-     "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-tesla-marketing-tech-051904858.html",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "WQAD on MSN",
-     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-     "url": "https://www.msn.com/en-us/autos/self-driving-cars/lawsuit-accuses-tesla-of-marketing-tech-failures-surrounding-autopilot-features-in-a-deadly-2025-monmouth-crash/ar-AA2k6krS",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
-     "url": "https://www.newsbreak.com/news/5083980972978-tesla-sued-over-doctor-s-death-in-autopilot-crash-with-crossing-semi",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "KarloBag.eu",
-     "title": "Tesla Autopilot faces new lawsuit after fatal crash",
-     "url": "https://karlobag.eu/en/technology/tesla-faces-new-autopilot-lawsuit-after-doctor-s-death-as-questions-grow-over-dr-83gv8/",
-     "published": "2026-12-21",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Auto Spies",
-     "title": "Widow Sues Tesla, Alleging an Autopilot Tracked a Crossing Semi for 11 Seconds and Never Braked Before Killing an Illinois Doctor",
-     "url": "https://www.autospies.com/news/index.aspx?submissionid=133198",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "VT on MSN",
-     "title": "Tesla driver decapitated in horror crash while using Autopilot as widow is now suing Tesla",
-     "url": "https://www.msn.com/en-gb/cars/general/tesla-driver-decapitated-in-horror-crash-while-using-autopilot-as-widow-is-now-suing-tesla/ar-AA2k7ml7",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "WQAD",
-     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-     "url": "https://www.wqad.com/article/tech/lawsuit-tesla-autopilot-failure-accusations-deadly-2025-monmouth-illinois-crash/526-ec4d269d-a6c3-4071-99fa-8835b39c6b51",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-     "url": "https://www.newsbreak.com/wqad-524563/5084458862554-lawsuit-accuses-tesla-of-marketing-tech-failures-surrounding-autopilot-features-in-a-deadly-2025-monmouth-crash",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NBC New York",
-     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
-     "url": "https://www.nbcnewyork.com/news/national-international/tesla-sued-widow-illinois-doctor-autopilot-crash/6587644/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo",
-     "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
-     "url": "https://www.yahoo.com/news/us/articles/tesla-driver-killed-horrific-autopilot-164452196.html",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "MLQ.ai",
-     "title": "Widow sues Tesla, alleging Autopilot failed to stop for a crossing semi",
-     "url": "https://mlq.ai/news/widow-sues-tesla-alleging-autopilot-failed-to-stop-for-a-crossing-semi/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "WQAD",
-     "title": "Lawsuit blames Tesla Autopilot in fatal May 2025 crash",
-     "url": "https://www.wqad.com/video/tech/lawsuit-blames-tesla-autopilot-in-fatal-may-2025-crash/526-a5901c07-a4c9-4acc-9a56-4f7b0e11492a",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Bloomberg",
-     "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
-     "url": "https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "VT",
-     "title": "Tesla driver decapitated in horror crash while 'using Autopilot' as widow is now suing Tesla",
-     "url": "https://vt.co/news/us/tesla-driver-decapitated-horror-crash-autopilot-widow-suing-tesla",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Newsner",
-     "title": "Widow sues Tesla after husband decapitated in autopilot accident",
-     "url": "https://en.newsner.com/news/tesla-driver-accident-sue/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "www.techtimes.co.uk",
-     "title": "Widow Sues Tesla After Doctor Husband Was Decapitated in Crash While Allegedly Using Autopilot",
-     "url": "https://www.techtimes.co.uk/widow-sues-tesla-over-fatal-illinois-crash-1811349",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Jalopnik",
-     "title": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
-     "url": "https://www.jalopnik.com/2354046/doctor-decapitated-tesla-autopilot-slammed-semi/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Gadget Review",
-     "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
-     "url": "https://www.gadgetreview.com/tesla-driver-killed-in-horrific-autopilot-crash-with-semi-truck-widow-demands-answers",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Lawsuit: Doctor Decapitated After His Tesla in Autopilot Mode Drove Under Semi Truck",
-     "url": "https://www.newsbreak.com/news/5085553931300-lawsuit-doctor-decapitated-after-his-tesla-in-autopilot-mode-drove-under-semi-truck",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "www.techtimes.co.uk",
-     "title": "Tesla Autopilot Lawsuit: Widow Alleges Carmaker Misled Drivers After Doctor's Fatal Lorry Crash",
-     "url": "https://www.techtimes.co.uk/tesla-autopilot-lawsuit-illinois-doctor-death-1811371",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Bloomberg.com",
-     "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
-     "url": "https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "FOX 32 Chicago",
-     "title": "Tesla sued over deadly Illinois autopilot crash",
-     "url": "https://www.fox32chicago.com/video/fmc-av9mal0ybjozqgrr",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo",
-     "title": "Tesla sued over deadly Illinois autopilot crash",
-     "url": "https://www.yahoo.com/news/videos/tesla-sued-over-deadly-illinois-192613124.html",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Quartz",
-     "title": "Illinois doctor's widow sues Tesla over fatal Autopilot crash with semi",
-     "url": "https://qz.com/tesla-autopilot-lawsuit-illinois-doctor-semi-crash-122226",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Global News",
-     "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
-     "url": "https://globalnews.ca/news/12203019/doctor-decapitated-tesla-crash-autopilot-lawsuit/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo News Canada",
-     "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
-     "url": "https://ca.news.yahoo.com/doctor-decapitated-tesla-crash-while-200037057.html",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NBC 5 Chicago",
-     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
-     "url": "https://www.nbcchicago.com/news/national-international/tesla-sued-widow-illinois-doctor-autopilot-crash/4032159/",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Periskopi",
-     "title": "Doctor decapitated in Tesla crash; widow sues over Autopilot, lawsuit says",
-     "url": "https://periskopi.com/en/2026/12/doctor-decapitated-in-tesla-crash-widow-sues-over-autopilot-lawsuit-says",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
-     "url": "https://www.newsbreak.com/nbc-chicago-509956/5085843121321-tesla-sued-by-widow-of-illinois-doctor-decapitated-in-autopilot-crash",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Bloomberg.com",
-     "title": "Watch Another Fatal Tesla Crash Points To Autopilot Danger Around Semis",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "FOX 32 Chicago",
-     "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
-     "url": "https://www.fox32chicago.com/news/tesla-lawsuit-illinois-doctor-was-decapitated-autopilot-crash",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Khaleej Times on MSN",
-     "title": "Tesla sued over 2025 crash that killed US doctor after driver-assistance tech failure",
-     "url": "https://www.msn.com/en-ae/news/world/tesla-sued-over-2025-crash-that-killed-us-doctor-after-driver-assistance-tech-failure/ar-AA2kaxhL",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Daily Mail",
-     "title": "Man killed after 'autopilot' Tesla slammed into truck, lawsuit says",
-     "url": "https://www.dailymail.com/news/article-16389321/illinois-doctor-dies-tesla-autopilot-crash-truck-lawsuit-decapitated.html",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Newser",
-     "title": "Lawsuit: Doctor Was Decapitated in Autopilot Crash",
-     "url": "https://www.newser.com/story/402135/widow-sues-tesla-over-fatal-autopilot-crash.html",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Fox Business",
-     "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
-     "url": "https://www.foxbusiness.com/technology/tesla-facing-wrongful-death-lawsuit-after-illinois-doctor-decapitated-autopilot-crash",
-     "published": "2026-12-22",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo Finance",
-     "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
-     "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Traders Union",
-     "title": "Tesla faces Autopilot safety lawsuit after fatal Illinois crash",
-     "url": "https://tradersunion.com/news/companies/show/4832500-tesla-autopilot-safety-lawsuit-illinois-crash/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
-     "url": "https://www.newsbreak.com/moneywise-339807688/5086185319342-illinois-doctor-44-decapitated-after-his-tesla-on-autopilot-didn-t-stop-for-a-semi-truck-family-s-lawsuit-alleges",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Breitbart",
-     "title": "Lawsuit: Doctor Decapitated After His Tesla in Autopilot Mode Drove Under Semi Truck",
-     "url": "https://www.breitbart.com/tech/2026/12/22/lawsuit-doctor-decapitated-after-his-tesla-in-autopilot-mode-drove-under-semi-truck/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "JournalArta",
-     "title": "Tesla Sued Over Alleged Autopilot Failure in Fatal Crash",
-     "url": "https://journalarta.com/en/2026/12/23/tesla-added-to-lawsuit-alleging-autopilot-failure-in-doctors-fatal-crash/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Finimize",
-     "title": "Tesla Faces Wrongful Death Lawsuit Over Autopilot Crash",
-     "url": "https://finimize.com/content/tesla-faces-wrongful-death-lawsuit-over-autopilot-crash",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Durham Herald Sun",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.heraldsun.com/news/nation-world/national/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo News Singapore",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://sg.news.yahoo.com/tesla-sued-over-fatal-2025-021943398.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Fresno Bee",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.fresnobee.com/news/nation-world/national/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Tri-City Herald",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.tri-cityherald.com/news/nation-world/national/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Hilton Head Island Packet",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.islandpacket.com/news/nation-world/national/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "CNA",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "BigGo Finance",
-     "title": "Family of Man Killed in Tesla Autopilot Crash Sues, Says Vehicle Detected Trailer but Neither Warned nor Braked",
-     "url": "https://finance.biggo.com/news/16dd0b32-7918-49c1-99a5-8edc48c923c0",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Idaho Statesman",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.idahostatesman.com/news/business/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Bradenton Herald",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.bradenton.com/news/business/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Tacoma News Tribune",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.thenewstribune.com/news/business/article318694913.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "GuruFocus",
-     "title": "TSLA: Tesla Sued Over Fatal Autopilot Crash in Illinois",
-     "url": "https://www.gurufocus.com/news/9268569/tsla-tesla-sued-over-fatal-autopilot-crash-in-illinois",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBytes",
-     "title": "Tesla sued after fatal Autopilot crash killed Illinois doctor",
-     "url": "https://www.newsbytesapp.com/news/auto/tesla-sued-after-fatal-autopilot-crash-killed-illinois-doctor/tldr",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Straits Times",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.straitstimes.com/world/united-states/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "BASENOR",
-     "title": "Tesla Faces Illinois Lawsuit After 2025 Model 3 Fatal Autopilot Crash",
-     "url": "https://www.basenor.com/blogs/news/tesla-faces-illinois-lawsuit-after-2025-model-3-fatal-autopilot-crash",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Seeking Alpha",
-     "title": "Tesla faces a wrongful death lawsuit in Illinois over Autopilot",
-     "url": "https://seekingalpha.com/news/4686053-tesla-faces-a-wrongful-death-lawsuit-in-illinois-over-autopilot",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Livemint",
-     "title": "Tesla's Autopilot detected truck 11 seconds before fatal crash but allegedly failed to act, lawsuit claims",
-     "url": "https://www.livemint.com/auto-news/teslas-autopilot-detected-truck-11-seconds-before-fatal-crash-but-allegedly-failed-to-act-lawsuit-claims-11797999510514.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "GuruFocus",
-     "title": "Tesla (TSLA) Sued Over Fatal Crash Linked to FSD System",
-     "url": "https://www.gurufocus.com/news/9268589/tesla-tsla-sued-over-fatal-crash-linked-to-fsd-system",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Oninvest",
-     "title": "Achilles' Heel: Tesla Faces Lawsuit Over Fatal Crash Involving Autopilot",
-     "url": "https://en.oninvest.com/article/achilles-heel-tesla-faces-lawsuit-over-fatal-crash-involving-autopilot",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Yahoo Finance",
-     "title": "Tesla sued after roof sheared off, doctor decapitated in autopilot crash",
-     "url": "https://finance.yahoo.com/video/tesla-sued-roof-sheared-off-053346573.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "FOX One",
-     "title": "Watch Tesla sued after roof sheared off, doctor decapitated in autopilot crash - FBN",
-     "url": "https://www.fox.com/watch/clip/6410078193112/tesla-sued-after-roof-sheared-off-doctor-decapitated-in-autopilot-crash",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Economic Times",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://m.economictimes.com/tech/technology/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/amp_articleshow/136969930.cms",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "헤럴드경제",
-     "title": "Tesla sued again over Autopilot death; family says truck detected 11 seconds before crash",
-     "url": "https://mbiz.heraldcorp.com/article/10978613",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "news.sbs.co.kr",
-     "title": "Family of Driver Killed in Tesla Autopilot Crash Files Lawsuit",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008906763",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "ACKO Drive",
-     "title": "Tesla Sued Over Fatal Crash, Family Alleges Autopilot Failure",
-     "url": "https://ackodrive.com/news/tesla-sued-over-fatal-crash-family-alleges-autopilot-failure/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "BigGo Finance",
-     "title": "Tesla Sued Over Fatal Autopilot Crash: Vehicle Detected Truck 11 Seconds Before Impact but Never Braked",
-     "url": "https://finance.biggo.com/news/9320bf70-d32a-481c-8d07-425b2a19dfdb",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Fox Business",
-     "title": "Tesla sued after roof sheared off, doctor decapitated in autopilot crash",
-     "url": "https://www.foxbusiness.com/video/6410078193112",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "New York Post",
-     "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
-     "url": "https://nypost.com/2026/12/23/business/tesla-sued-over-2025-fatal-crash-of-illinois-doctor-syed-imam-due-to-driver-assistance/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Reuters on MSN",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.msn.com/en-us/news/other/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/ar-AA2kdlMv",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBytes",
-     "title": "Tesla faces fresh safety lawsuit over fatal Autopilot crash",
-     "url": "https://www.newsbytesapp.com/news/auto/tesla-faces-fresh-safety-lawsuit-over-fatal-autopilot-crash/story",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "FourWeekMBA",
-     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash With a Truck",
-     "url": "https://fourweekmba.com/ai-tesla-sued-over-fatal-2025-autopilot-crash-with-a-truck/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Times of India",
-     "title": "Illinois doctor was killed in Tesla Autopilot crash in 2025. His widow now sues Elon Musk's company, alle",
-     "url": "https://timesofindia.indiatimes.com/world/us/illinois-doctor-was-killed-in-tesla-autopilot-crash-in-2025-his-widow-now-sues-elon-musks-company-alleges-safety-system-failed-to-stop-car/articleshow/136976640.cms",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Mirror US - News, Sports, Celebrities and Showbiz",
-     "title": "Illinois doctor decapitated when Tesla on autopilot drove under truck at 'highway speed,' lawsuit claims",
-     "url": "https://www.themirror.com/news/us-news/illinois-octor-decapitated-tesla-autopilot-2141081",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "AOL.co.uk",
-     "title": "Illinois doctor decapitated when Tesla on autopilot drove under truck at 'highway speed,' lawsuit claims",
-     "url": "https://www.aol.co.uk/articles/illinois-octor-decapitated-tesla-autopilot-091916000.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "IDNFinancials",
-     "title": "Tesla faces new lawsuit following fatal Autopilot crash",
-     "url": "https://www.idnfinancials.com/news/73659/tesla-faces-new-lawsuit-following-fatal-autopilot-crash",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Reuters",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "TipRanks",
-     "title": "Tesla sued over fatal crash tied to driver assistance software, Reuters reports",
-     "url": "https://www.tipranks.com/news/the-fly/tesla-sued-over-fatal-crash-tied-to-driver-assistance-software-reuters-reports-thefly-news",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "CBT News",
-     "title": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
-     "url": "https://www.cbtnews.com/tesla-wrongful-death-lawsuit-autopilot/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Digg",
-     "title": "Tesla sued over alleged Autopilot failure in fatal Illinois truck crash",
-     "url": "https://digg.com/world-business/i6yg7buo",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "https://www.businesstimes-bd.com/",
-     "title": "Tesla Faces Wrongful Death Lawsuit Over Fatal 2025 Autopilot Crash",
-     "url": "https://www.businesstimes-bd.com/technology/13435",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Kalkine India",
-     "title": "Tesla (NASDAQ: TSLA) Faces Lawsuit Over a Fatal Autopilot Crash Into a Crossing Truck",
-     "url": "https://www.kalkine.co.in/article/consumer/tesla-nasdaq-tsla-faces-lawsuit-over-a-fatal-autopilot-crash-into-a-crossing-truck",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Seeking Alpha",
-     "title": "Tesla faces a wrongful death lawsuit in Illinois over Autopilot (TSLA)",
-     "url": "https://seekingalpha.com/news/4686053-tesla-faces-a-wrongful-death-lawsuit-in-illinois-over-autopilot",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Hill",
-     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
-     "url": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Hoodline",
-     "title": "Peoria Doctor's Widow Sues Tesla, Says Autopilot Watched Semi for 11 Seconds, Never Braked",
-     "url": "https://hoodline.com/2026/12/peoria-doctor-s-widow-sues-tesla-says-autopilot-watched-semi-for-11-seconds-never-braked/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Lufkin Daily News",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://lufkindailynews.com/news_reuters/business/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/article_75547c00-c063-59b6-95a8-14de5e100de3.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "GuruFocus",
-     "title": "Tesla (TSLA) Faces Wrongful Death Suit Over Autopilot Crash",
-     "url": "https://www.gurufocus.com/news/9269103/tesla-tsla-faces-wrongful-death-suit-over-autopilot-crash",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBytes",
-     "title": "Widow sues Tesla over fatal Autopilot crash in 2025",
-     "url": "https://www.newsbytesapp.com/news/world/widow-sues-tesla-over-fatal-autopilot-crash-in-2025/tldr",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "marketscreener.com",
-     "title": "Tesla Added to Wrongful-Death Lawsuit Over Fatal Autopilot Crash in Illinois",
-     "url": "https://www.marketscreener.com/news/tesla-added-to-wrongful-death-lawsuit-over-fatal-autopilot-crash-in-illinois-ce7959dadf81f127",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "CEO Economy",
-     "title": "Tesla sued over fatal 2025 Illinois crash linked to Autopilot, Reuters reports",
-     "url": "https://ceoeconomy.com/article/tesla-sued-over-fatal-2025-illinois-crash-linked-to-autopilot-reuters",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Car Complaints",
-     "title": "Lawsuit Blames Tesla's Autopilot For Death of Syed Imam",
-     "url": "https://www.carcomplaints.com/news/2026/lawsuit-tesla-autopilot-death-of-syed-imam.shtml",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "CTV News",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-     "url": "https://www.ctvnews.ca/sci-tech/article/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The News International",
-     "title": "Tesla sued over fatal 2025 autopilot crash after allegedly spotting semi-truck",
-     "url": "https://www.thenews.com.pk/latest/1428793-tesla-sued-over-fatal-2025-autopilot-crash-after-allegedly-spotting-semi-truck",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsNation",
-     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
-     "url": "https://www.newsnationnow.com/business/tech/tesla-autopilot-crash-illinois-doctor-decapitated/amp/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Audacy",
-     "title": "Tesla on autopilot drives underneath truck, kills driver",
-     "url": "https://www.audacy.com/national/news/clone-tesla-on-autopilot-drives-underneath-truck-kills-driver",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "TechSpot",
-     "title": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
-     "url": "https://www.techspot.com/news/115085-tesla-sued-over-fatal-autopilot-crash-crossing-semi.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "BigGo Finance",
-     "title": "Tesla Faces Another Fatal Accident Lawsuit: Autopilot Detected Semi-Truck 11 Seconds Early but Failed to Brake",
-     "url": "https://finance.biggo.com/news/20426dff-37ed-451f-a034-078831657849",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "AOL.com",
-     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
-     "url": "https://www.aol.com/articles/tesla-faces-lawsuit-over-fatal-212520000.html",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "The Korea Daily",
-     "title": "Tesla Autopilot Lawsuit — Family Sues After Fatal Truck Collision",
-     "url": "https://en.koreadaily.com/tesla-autopilot-lawsuit/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "tippinsights",
-     "title": "Tesla Faces Wrongful-Death Lawsuit Over Fatal 2025 Autopilot Crash",
-     "url": "https://tippinsights.com/tesla-faces-wrongful-death-lawsuit-over-fatal-2025-autopilot-crash/",
-     "published": "2026-12-23",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NeoTeo",
-     "title": "Tesla added to Illinois wrongful-death lawsuit over Autopilot",
-     "url": "https://www.neoteo.com/en/tesla-added-to-illinois-wrongful-death-lawsuit-over-autopilot",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Tekedia",
-     "title": "Waymo faces proposed $2.5m California penalty as Tesla confronts new Autopilot wrongful-death lawsuit",
-     "url": "https://www.tekedia.com/waymo-faces-proposed-2-5m-california-penalty-as-tesla-confronts-new-autopilot-wrongful-death-lawsuit/",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "TechJuice",
-     "title": "Tesla Faces Lawsuit After Autopilot Crash Kills Father of Three",
-     "url": "https://www.techjuice.pk/tesla-faces-lawsuit-after-autopilot-crash-kills-father-of-three/",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "ProPakistani",
-     "title": "Tesla Sued Over Autopilot Crash That Killed Pakistani-Origin Doctor in US",
-     "url": "https://propakistani.pk/2026/12/24/tesla-sued-over-autopilot-crash-that-killed-pakistani-origin-doctor-in-us/",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Autoblog on MSN",
-     "title": "Tesla sued over fatal crash after allegedly detecting truck 11 seconds earlier",
-     "url": "https://www.msn.com/en-us/autos/self-driving-cars/tesla-sued-over-fatal-crash-after-allegedly-detecting-truck-11-seconds-earlier/ar-AA2khk9E",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "NewsBreak: Local News & Alerts",
-     "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
-     "url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash",
-     "published": "2026-12-24",
-     "read_by_coder": "full_text"
-    },
-    {
-     "publisher": "Seoul Economic Daily",
-     "title": "Tesla Sued After Autopilot Crash: \"Truck Detected, No Braking\"",
-     "url": "https://en.sedaily.com/world/2026/12/24/tesla-sued-after-autopilot-crash-truck-detected-no-braking",
-     "published": "2026-12-24",
-     "read_by_coder": "full_text"
-    },
-    {
-     "publisher": "Gotrade",
-     "title": "Tesla (TSLA) Faces Autopilot Lawsuit Over Fatal 2025 Crash",
-     "url": "https://www.heygotrade.com/en/news/tesla-tsla-autopilot-lawsuit-fatal-illinois-crash/",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "UrduPoint",
-     "title": "Pakistani-American Doctor Syed Imam Killed in Tesla Autopilot Crash; Wife Sues Company",
-     "url": "https://www.urdupoint.com/en/world/syed-imam-wife-sues-tesla-autopilot-crash-2319694.html",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "CTV News",
-     "title": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
-     "url": "https://www.ctvnews.ca/video/2026/12/24/family-of-us-doctor-killed-in-crash-while-using-tesla-autopilot-files-lawsuit/",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "shattered.io",
-     "title": "Tesla Autopilot Lawsuit: Truck Seen 11.2 Seconds Out",
-     "url": "https://shattered.io/tesla-sued-fatal-autopilot-crash-truck-detected-11-2-seconds-dec-24/",
-     "published": "2026-12-24",
-     "read_by_coder": "full_text"
-    },
-    {
-     "publisher": "International Business Times UK",
-     "title": "Tesla Sued Over Doctor's Decapitation as Autopilot Allegedly Detected Truck 11 Seconds Before Fatal Crash",
-     "url": "https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825",
-     "published": "2026-12-24",
-     "read_by_coder": "not_read"
-    },
-    {
-     "publisher": "Pasquale Pillitteri",
-     "title": "Doctor dies as Tesla on Autopilot hits a truck, lawsuit follows",
-     "url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
-     "published": "2026-12-24",
-     "read_by_coder": "full_text"
-    },
-    {
-     "publisher": "shattered.io",
-     "title": "Imam Tesla Autopilot Lawsuit: 11 Seconds, $243M Verdict",
-     "url": "https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/",
-     "published": "2026-12-24",
      "read_by_coder": "full_text"
     }
    ]

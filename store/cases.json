@@ -26011,7 +26011,7 @@
     ]
    },
    "case_id": "SDI-00087",
-   "code_attempts": 11,
+   "code_attempts": 12,
    "coding": {
     "claims": [
      {
@@ -26138,8 +26138,8 @@
    "key": "k502",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": "Just two weeks ago, Tesla was celebrating another expansion of its Robotaxi service in Texas, bringing autonomous transportation to more communities north of Austin. Residents in the newly added areas could request a ride without…",
-   "source_summary_publisher": "Yahoo Autos",
+   "source_summary": "A cyclist in Miami stopped a driverless Tesla Cybercab by placing his bicycle against its hood. Tom Terasovic called the police, saying he was concerned that the autonomous vehicle could put pedestrians and other road users at risk.",
+   "source_summary_publisher": "Asianet Newsable",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FY0hkVmduSjRyWDJwaWVFNVdaWFh2MEpDSXpOSV81UHBGWkZvQjg2akxheEM3SkZySm83YWxUSVBoTHVrYVNQWnZiblNaUEJWWWE2ZmNJSVFKQWVCX1VYbWYxc2RqNkE4dmwtcU1Lc25CX3BF?oc=5",
@@ -27166,10 +27166,46 @@
      "summary": "Federal safety regulators are seeking additional information about an incident involving an unoccupied autonomous vehicle.",
      "title": "Tesla Halts Cybercab Service Following Texas Crash",
      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-following-texas-111902045.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZXoxR1R5ZUE3YkVXRElTMVBQNERwNEJDT3lvcTlmN2pxMzR0VEMwZTlHN3c3TkZlNF9IR25IR2Zhc0UySXFyQjgzcGl6ZkR6ZWdWc3c4WXpMcl9FdHZyRXlxblR4a0VQYmxTNjVrOVFCSXpJZ3JBWVhlRl9yT0xiSV9RZGtDTmYtOEJHR1NNTkJrWHFzVmR6ekVSZTBpWkdvY3pPSU15ci1sdzBnenp4Tk5lcDhsaU1fdHBMN1NoTV92VEpnM2NqSDdfY0x2VkNoQmVSZ21fWQ?oc=5",
+     "published": "2026-12-19T01:11:07Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "Tesla Robotaxi service is blocked in Round Rock and Pflugerville after a Cybercab hit a guardrail on December 15, with key crash details still unconfirmed.",
+     "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail",
+     "url": "https://www.newsbreak.com/gadget-review-324582152/5076351351877-tesla-blocks-robotaxi-service-in-texas-after-cybercab-crashes-into-guardrail"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNVkJTV2ducHp6MlpiNUxZb0EwNF90bTlTdEFEaTFGaXFKVDlTVGd1OWNvZy1TMDg4TWRkSHNEaGYyRkE0UzdjanZ3SFVoNGZ5MDRpd0ljNGh1VE13V3ZzYTRTSVN1WHdCTXZCRlZRSEJabFdkQ3NxamVkRUpTYkVaWnBKdEMxbEI0blBSQVBLQlpxQ0p5N2F5dEVkenFBVGQ4MlUtVXB0X3hPbXpPWFZUTFpSRWR2dVNGZUd3WVFlb3dJbjh0SXMxQU1ZTGhKanJ3RGdNQUc4NVZHOTRxUVl1MS1aWDhJYXRHZGdYeTMtNy1ZN0h1S3JDWlF4QzFEaHp3aUtfSkZCLTJwWlZsd0xTTVlhVDVJMkRnMnMwbjFINEtWRzNQQjlwX3puUzZEbTJkN1BEZDlTTmpqZkhPTlUwOTFUS1dyczlrWTVkc2V5MlJ2bmhqQzlKMUZKMlItTHlERVhGRkhGX2FPX0hCNGtxZzRGNTdyNGFzbHpjVXd5R25OSG1pN044NGtvNVR0MlRqNlVBYUlVemYxT1Jja1VpYw?oc=5",
+     "published": "2026-12-21T20:14:15Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "",
+     "title": "A Tesla Cybercab veered off the road and onto the Beachwalk in Miami Beach on Wednesday morning. Miami Beach police said no one was injured in the incident, which happened around 10 a.m. near Ocean Drive and 13th Street. Tom Taras",
+     "url": "https://www.newsbreak.com/random-videos--347796597/5083697866635-a-tesla-cybercab-veered-off-the-road-and-onto-the-beachwalk-in-miami-beach-on-wednesday-morning-miami-beach-police-said-no-one-was-injured-in-the-incident-which-happened-around-10-a-m-near-ocean-drive-and-13th-street-tom-taras"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSGI5cXlIRnFsLUZvRVB3cW9fekhtUlFUUmRHQjNXZzIzQ3Rib1lETXFXSEdRYjFCamV0SldhVDZfN3VVXy1Za2piWkM5U3JoV2ltRS11SlpQdFJqYU9FbTNjZTFrMnZwbHpLcF9VQWJoUHc0cy1PMDBzU3FtUGlyQWlOenR3cjdUdXhKSFFMeUJUM0VwQUxaVVFGcU41bTRpVzBLbDVjYURUZl9HYWlob2pRY2NIQ3VhRFQ0MEpGYllQYmhRYXZ2YVRXeGhkRjBQRlVBMFpKejVxSExYR0pSZkZKM0tZdS1UcWpONURDQ3hmdG1vSmhNRVJqWXo0NGdNTFM1VDJOd1NGUG4tc1QxOUloN1htaUVFTXJyVWI0dWI?oc=5",
+     "published": "2026-12-23T11:34:08Z",
+     "publisher": "GuruFocus",
+     "resolved": true,
+     "summary": "Federal safety regulators are seeking additional information about an incident involving an unoccupied autonomous vehicle.",
+     "title": "Tesla Halts Cybercab Service Following Texas Crash",
+     "url": "https://www.gurufocus.com/news/9263921/tesla-halts-cybercab-service-following-texas-crash?utm_source=yahoo_finance&utm_medium=syndication&utm_campaign=headlines&r=caf6fe0e0db70d936033da5461e60141"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU1Ic1M4Z1h2V3d1RURvcUxNUVZ2aWMzOHd5MVpjdENMb3A2cUk3YzJMeVJ2X3hLX2JVbXhkZl9TVl8xZ1Njekx2SGw3SnlEUjlaMW1HWW1qUV9ySkhnTkpRdUJBYVRTNy1kQ3hwRmFlOE9GemxtaUFXWC1nVU83MGVQNWV4ZnkxQzlweExlbDRxMkJxY3lkQk5Jd2RoUVFLZ1FBYk1xTW9LVERf0gGyAUFVX3lxTE5DTnJTNnc0enNVMWNfNGFoM2pFQ2I2bGNqM2lUOVBCZXNPOEpTNHIwQ3VGQlRMZVAwdlo0UjJ3dTFDdVNjSEVSSnJXejRHVkxFeGJHYWFaLTI3UmM5S3hyaUNlZzYzUW0zZW9uTlJQaFBORTM1dDIwaGo1Mm9VdjlGMXc3VGpjNHQtOXhqLWpybWtnR1dGRGVNZUxGYTNQVXoyYVZTa196QVZvTktSc0RvRlE?oc=5",
+     "published": "2026-12-20T14:20:29Z",
+     "publisher": "Asianet Newsable",
+     "resolved": true,
+     "summary": "A cyclist in Miami stopped a driverless Tesla Cybercab by placing his bicycle against its hood. Tom Terasovic called the police, saying he was concerned that the autonomous vehicle could put pedestrians and other road users at risk.",
+     "title": "Viral Video: Cyclist Blocks Driverless Tesla Cybercab In Miami! (WATCH)",
+     "url": "https://newsable.asianetnews.com/world/cyclist-blocks-driverless-tesla-cybercab-in-miami-articleshow-x6uymeo"
     }
    ],
    "status": "published",
-   "updated": "2026-12-23T17:21:20Z"
+   "updated": "2026-12-25T17:16:22Z"
   },
   {
    "added": "2026-12-14T01:56:27Z",
@@ -28719,9 +28755,9 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Covers several incidents; not split into cases. The reports focus on Cybercab sales and safety news while discussing the Round Rock crash alongside other crash incidents.",
+   "exclusion_reason": "Not about one identifiable incident. The reports mainly cover Tesla’s Cybercab rollout and regulatory scrutiny, with the Round Rock crash as background.",
    "headline": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
    "headline_publisher": "BigGo Finance",
    "key": "k566",
@@ -28764,10 +28800,19 @@
      "summary": "Tesla has invited a small group of customers to buy its steering-wheel-free Cybercab for $29,990 before taxes, The Wall Street Journal reported. \"Hail your car and use it for errands, commuting and ...",
      "title": "Tesla Invites Select Buyers To Purchase $29,990 Cybercab Amid Crash Concerns",
      "url": "https://www.ndtv.com/feature/tesla-invites-select-buyers-to-purchase-29-990-cybercab-amid-crash-concerns-12489755"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qWGRQZ1BtZlBZcHlJdHBQemlrYnQ3RVE4YmRtcnVNeUJsX1Nkd2JCZEhNQUE3eFFldXhQNC01YUlGaDZMSFNVSndaQmZVbE9UY3h2aUFsX3RibEFpS2NBUE4tYkRTUDJuVVFDQ1BUZG5JcDhZUDZXVVpuZU1HZw?oc=5",
+     "published": "2026-12-23T18:36:21Z",
+     "publisher": "AOL.ca",
+     "resolved": true,
+     "summary": "Tesla's push into driverless transportation has faced regulatory scrutiny over the safety of vehicles operating without conventional controls.",
+     "title": "Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe",
+     "url": "https://www.aol.ca/articles/elon-musk-tesla-delivers-first-183612000.html"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-20T15:42:36Z"
+   "updated": "2026-12-25T17:16:26Z"
   },
   {
    "added": "2026-12-21T19:50:00Z",
@@ -28941,63 +28986,56 @@
     ]
    },
    "case_id": "SDI-00093",
-   "code_attempts": 4,
+   "code_attempts": 5,
    "coding": {
     "claims": [
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The lawsuit says Autopilot was engaged when the crash happened.",
-      "quote": "According to the lawsuit, filed December 21, 2026, Autopilot was engaged",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
+      "paraphrase": "The lawsuit alleges Autopilot was engaged during the crash.",
+      "quote": "According to the complaint, his 2025 Model 3 was traveling at highway speed with Autopilot engaged.",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology",
       "topic": "automation_engaged"
      },
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The complaint alleges the system detected the truck but did not warn, brake, or steer to avoid it.",
-      "quote": "the vision system detected the truck 11.2 seconds before the crash",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
+      "paraphrase": "The complaint alleges the system did not warn, brake, or take action to avoid or reduce the crash.",
+      "quote": "never issued a forward collision warning, never engaged automatic emergency braking, and took no action to avoid or lessen the crash",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology",
       "topic": "automation_performance"
      },
      {
       "claimant": "police",
-      "paraphrase": "Police attributed the crash to the truck driver not stopping completely or yielding before entering the highway.",
-      "quote": "Police named the truck as the cause of the crash",
+      "paraphrase": "Police attributed the crash to the truck driver failing to stop fully and yield.",
+      "quote": "Police named the truck as the cause of the crash, since its driver hadn't come to a complete stop before pulling onto the highway and hadn't yielded.",
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
       "topic": "cause_or_responsibility"
      },
      {
-      "claimant": "news_outlet",
-      "paraphrase": "Coverage reports that footage showed the Tesla traveling about 84 mph where the speed limit was 55 mph.",
-      "quote": "Front camera footage analyzed by Bloomberg shows the Model 3 doing about 84 mph (135 km/h) on a stretch with a 55 mph limit",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck",
-      "topic": "driver_behavior"
-     },
-     {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The family's lawyer said Tesla bears substantial responsibility.",
-      "quote": "we also believe that Tesla bears a great deal of responsibility.",
+      "paraphrase": "A family attorney said Tesla bore substantial responsibility.",
+      "quote": "we also believe that Tesla bears a great deal of responsibility",
       "source_url": "https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/",
       "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-24T17:18:39Z",
+    "coded_at": "2026-12-25T17:15:39Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "civil_litigation": {
-      "quote": "added Tesla to the lawsuit on Monday",
-      "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-     },
-     "collision_with": {
-      "quote": "a semi pulling out of a nearby truck stop began turning left across his lane.",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-     },
-     "coverage_stage": {
       "quote": "The widow of Dr. [name] has taken Tesla to court",
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
+     "collision_with": {
+      "quote": "a semi-truck making a left turn crossed into his path",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+     },
+     "coverage_stage": {
+      "quote": "The lawsuit’s key allegation is that Tesla’s system saw the truck coming",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+     },
      "driver_seat_occupied": {
-      "quote": "Dr. [name]... was driving home",
+      "quote": "was driving home after seeing patients at a hospital in Macomb",
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "engagement_claimed_by": {
@@ -29009,39 +29047,23 @@
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "fatalities": {
-      "quote": "[name] died at the scene.",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-     },
-     "incident_date": {
-      "quote": "on May 15, 2025",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-     },
-     "incident_type": {
-      "quote": "The Model 3, a 2025 model bought three months earlier, went under the trailer.",
+      "quote": "[name] died at the scene",
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "location_city": {
-      "quote": "on US 67 near Monmouth",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+      "quote": "northbound U.S. 67 near Monmouth",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
      },
      "location_country": {
-      "quote": "U.S. 67 near Monmouth",
-      "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-     },
-     "location_state_region": {
-      "quote": "in Illinois on May 15, 2025",
+      "quote": "the first known death in the United States tied to the technology",
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "persons_harmed": {
-      "quote": "[name] died at the scene.",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
-     },
-     "police_action": {
-      "quote": "He was issued a traffic citation",
-      "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
+      "quote": "drove beneath the trailer, decapitating him and killing him instantly",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
      },
      "regulator_involved": {
-      "quote": "The agency said it is in contact with Tesla and local authorities.",
+      "quote": "The agency said it is in contact with Tesla and local authorities",
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "responsibility_attributed_to": {
@@ -29049,37 +29071,29 @@
       "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "road_type": {
-      "quote": "began turning left across his lane",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+      "quote": "crossing a rural highway",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
      },
      "system_named": {
-      "quote": "equipped with the latest hardware supporting Tesla's Full Self-Driving (FSD) software",
-      "source_url": "https://en.sedaily.com/world/2026/12/24/tesla-sued-after-autopilot-crash-truck-detected-no-braking"
+      "quote": "Autopilot was engaged",
+      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
      },
      "vehicle_make": {
-      "quote": "a Tesla Model 3",
-      "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
+      "quote": "Tesla Model 3",
+      "source_url": "https://shattered.io/tesla-sued-fatal-autopilot-crash-truck-detected-11-2-seconds-dec-24/"
      },
      "vehicle_model": {
-      "quote": "a Tesla Model 3",
-      "source_url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
+      "quote": "his 2025 Model 3",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
      },
      "vehicle_model_year": {
-      "quote": "The Model 3, a 2025 model bought three months earlier",
-      "source_url": "https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck"
+      "quote": "his 2025 Model 3",
+      "source_url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
      }
     },
-    "narrative": "The reports say a Tesla Model 3 went beneath a semi-truck trailer on U.S. 67 near Monmouth on May 15, 2025, and the driver died. The lawsuit alleges Autopilot was engaged and that the system detected the truck but did not warn, brake, or steer to avoid it. Police attributed the crash to the truck driver failing to stop completely and yield; coverage also reports footage showing the Tesla at about 84 mph in a 55 mph zone.",
+    "narrative": "The reports say a Tesla Model 3 went beneath a semi-trailer crossing U.S. 67 near Monmouth, Illinois, on May 15, 2025, and the driver died. The lawsuit alleges Autopilot was engaged and that the system detected the truck but did not warn or brake; the reports do not describe that as an established finding. Police attributed the crash to the truck driver’s failure to stop fully and yield. The reports also say NHTSA was in contact with Tesla and local authorities.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
-     {
-      "basis": "full_text",
-      "url": "https://www.newsbreak.com/fox-32-chicago-287734257/5085932146823-tesla-sued-after-illinois-doctor-decapitated-in-autopilot-crash"
-     },
-     {
-      "basis": "full_text",
-      "url": "https://en.sedaily.com/world/2026/12/24/tesla-sued-after-autopilot-crash-truck-detected-no-braking"
-     },
      {
       "basis": "full_text",
       "url": "https://shattered.io/tesla-sued-fatal-autopilot-crash-truck-detected-11-2-seconds-dec-24/"
@@ -29091,10 +29105,18 @@
      {
       "basis": "full_text",
       "url": "https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+     },
+     {
+      "basis": "summary",
+      "url": "https://www.msn.com/en-us/news/other/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/ar-AA2kk57N"
      }
     ],
     "text_basis": "full_text",
-    "unsupported_values_removed": 0,
+    "unsupported_values_removed": 3,
     "values": {
      "civil_litigation": "lawsuit_filed",
      "collision_with": [
@@ -29107,26 +29129,20 @@
      ],
      "engagement_status": "alleged_in_legal_filing",
      "fatalities": 1,
-     "incident_date": "2025-05-15",
-     "incident_type": "collision",
      "location_city": "Monmouth",
      "location_country": "United States",
-     "location_state_region": "Illinois",
      "persons_harmed": [
       "subject_vehicle_driver"
      ],
-     "police_action": "citation_issued",
      "regulator_involved": [
       "nhtsa"
      ],
      "responsibility_attributed_to": [
-      "automation_or_manufacturer",
       "other_road_user"
      ],
-     "road_type": "highway_or_freeway",
+     "road_type": "rural_road",
      "system_named": [
-      "autopilot",
-      "full_self_driving"
+      "autopilot"
      ],
      "vehicle_make": "Tesla",
      "vehicle_model": "Model 3",
@@ -29134,8 +29150,8 @@
     }
    },
    "exclusion_reason": null,
-   "headline": "Widow Sues Tesla, Alleging an Autopilot Tracked a Crossing Semi for 11 Seconds and Never Braked Before Killing an Illinois Doctor",
-   "headline_publisher": "Auto Spies",
+   "headline": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+   "headline_publisher": "uInterview",
    "key": "k571",
    "maker": "Tesla",
    "needs_coding": false,
@@ -30185,10 +30201,97 @@
      "summary": "Tesla sued over fatal 2025 crash tied to driver-assistance technology ...",
      "title": "Tesla sued over 2025 crash that killed US doctor after driver-assistance tech failure",
      "url": "https://www.msn.com/en-ae/news/world/tesla-sued-over-2025-crash-that-killed-us-doctor-after-driver-assistance-tech-failure/ar-AA2kaxhL"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4wdmlZeXp0VXFoMjFWWl9tNU9XZXJnUGgwUVRVZ1YzZHJZZllsdk0ybnozSTVZVE01TnI4?oc=5",
+     "published": "2026-12-23T16:59:22Z",
+     "publisher": "Howl.link",
+     "resolved": true,
+     "summary": "By Nandan Mandayam and Abhirup Roy Dec 23 (Reuters) - The family of an Illinois doctor killed in a 2025 crash has sued Tesla, alleging the company's driver-assistance software failed to warn or brake ...",
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "url": "https://t.co/qneaOU6nrS"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdk9Id3J2SnVhT0l3dVB4ejdRQmVsN21CbDZOeE1qb050dEtTcFhxLTBMTHh3Tngtbmc3UTlzU01RaW05NjgteG9HR19kaTJsLWttTGplWktTRFJLa2Z0QURfS256ZzI3WEdrMG1kYlQxNS1pMVVOeWR4aW5qcFZDbW1R?oc=5",
+     "published": "2026-12-23T22:14:59Z",
+     "publisher": "AOL.co.uk",
+     "resolved": true,
+     "summary": "“Tesla needs to be held to account for knowingly using the unsuspecting driving public as human guinea pigs for their dangerous cars and for prioritizing profits over human lives.” ...",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://www.aol.co.uk/articles/tesla-faces-lawsuit-over-fatal-212520000.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pcVA3UEh0RmdrQ0htV0xrMFE1RUxUNlYtdW5ldGhjSDktenBaeGlHUnQzTE0wa1RBTVZzNmxUUmlNYnBHS3U2UkczX09jTDlLejJHMjZpSjkyR2toWUVhY1dlOUJURTlkRXE0ZkFwTVR1OVRma2ZCNlJucmlsZw?oc=5",
+     "published": "2026-12-23T22:14:59Z",
+     "publisher": "AOL.ca",
+     "resolved": true,
+     "summary": "An Illinois family is suing automaker Tesla, alleging its driver-assistance technology is responsible for a fatal crash in 2025 involving a tractor trailer on the highway. The family of Dr.",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://www.aol.ca/articles/tesla-faces-lawsuit-over-fatal-212520000.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0hGTlIwMjVXNkFPUml5YnhUU0liMUVyUDFZM05pYWRnSHE5cW9UQndsVVh4TG5YUFJIU1RyUVJlWXJ5b2FIMDdDNW0tcWRwQ2tEVnJ5dXR5bXgtbVZNV1pkTzVtVjU4cnpjek91LWpKS29mV1cya2FaaXdKcGVvVDJlVk1MR2pHOE95bVRKZ3hFY0RYVUFnX1AzREVtcjQ3RVRwcUlkeWhja3Q1Z3BBTDZSdk15b0lUTUN5WtIBvAFBVV95cUxNT0hGTlIwMjVXNkFPUml5YnhUU0liMUVyUDFZM05pYWRnSHE5cW9UQndsVVh4TG5YUFJIU1RyUVJlWXJ5b2FIMDdDNW0tcWRwQ2tEVnJ5dXR5bXgtbVZNV1pkTzVtVjU4cnpjek91LWpKS29mV1cya2FaaXdKcGVvVDJlVk1MR2pHOE95bVRKZ3hFY0RYVUFnX1AzREVtcjQ3RVRwcUlkeWhja3Q1Z3BBTDZSdk15b0lUTUN5Wg?oc=5",
+     "published": "2026-12-24T21:21:05Z",
+     "publisher": "KSN.com",
+     "resolved": true,
+     "summary": "“Tesla needs to be held to account for knowingly using the unsuspecting driving public as human guinea pigs for their dangerous cars and for prioritizing profits over human lives.”",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.ksn.com/news/national-world/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/amp/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdWdPVGV5a3ZQbjB3Q0JxOVRmNy1DcmtPLWJtZjFlTExwdmdFcUtMUGR3NWFNcEdDOENhNjlMLWQzUzhyNkhTSFBhWlZEcG1TMFM0YTZnMElUd1ZFcmRPVjhHVzBjQU1UT08xTG05Ui1ZU3JudVpDSXZCanlSTUxWdncxRkdxTzAydUl4Y3VTNGJRYXNTRUhMV01ZUG1nR0FSSmJLRXJXc3pneHl2NXFZ?oc=5",
+     "published": "2026-12-25T02:27:27Z",
+     "publisher": "https://www.nxsmediawire.com/",
+     "resolved": true,
+     "summary": "“Tesla needs to be held to account for knowingly using the unsuspecting driving public as human guinea pigs for their dangerous cars and for prioritizing profits over human lives.” ...",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.nxsmediawire.com/news/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/"
+    },
+    {
+     "published": "2026-12-25T07:41:39Z",
+     "publisher": "YourErie on MSN",
+     "resolved": true,
+     "summary": "“Tesla needs to be held to account for knowingly using the unsuspecting driving public as human guinea pigs for their dangerous cars and for prioritizing profits over human lives.” ...",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.msn.com/en-us/news/other/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/ar-AA2kk57N"
+    },
+    {
+     "published": "2026-12-24T12:39:00Z",
+     "publisher": "uInterview",
+     "resolved": true,
+     "summary": "The widow of Illinois doctor Syed Imam is suing Tesla, alleging Autopilot detected a crossing semi 11 seconds before a fatal 2025 crash but never braked.",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+     "url": "https://uinterview.com/news/tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNd3pkMXRwNjlzUWxnal9oWWQwa212c1hXemJVYURpMUJnSUVSYkN6UmhLNmtmSnR0ZUNzc0pNY1FaVUV3R3hmYlFHOVE3cktWblR6bGhISFA3VU4tUEtuai1IalZEOC1jX0RMakZvWmNLd1lLc1MxOTNkZWlGcjRaZENYVTBiMWYzMG1GRTgxN0NEdGxZVEJZQlE0LWh5cHNkT3kwbGhMblZzcTBOVHIxTXJaUFRZenZTa1RPXzdWdXBiZ2ppd3ZwUUVibXlVOXZKTS1reTB3SEdqYnpTX3VHM2h2dF9wQklIWFU4Rnc3cnYzSkdlYURxQUlYNVJSU2FQamdnQWtYRzRFVkZsYnlGVDNKMUFKVWpNcVBTb3hZcFVvdmU0ZjBWc1oySmJBUQ?oc=5",
+     "published": "2026-12-25T02:22:12Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+     "url": "https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology"
+    },
+    {
+     "published": "2026-12-25T02:45:00Z",
+     "publisher": "FreightWire on MSN",
+     "resolved": true,
+     "summary": "Dr. Syed Imam died in a crash involving a truck and his Tesla, leading to a wrongful death suit against Tesla and the truck driver.",
+     "title": "Another Tesla crash? Widow says autopilot saw the semi 11 seconds before impact — but never hit the brakes",
+     "url": "https://www.msn.com/en-us/news/other/another-tesla-crash-widow-says-autopilot-saw-the-semi-11-seconds-before-impact-but-never-hit-the-brakes/ar-AA2kjTTM"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGLXd5Qy04TjJJNS1Ob001cjdvdnZtQ0JxTFR6UVA3Qy1hUTE3Wk1fQkp2bElDcktiY1ZxSUVEZ2dIbHFzU3A3RVh0Z3lrSE9kSUxUcDNVS2lMLTU0VHoxeFl6OFhoY1k?oc=5",
+     "published": "2026-12-25T02:50:55Z",
+     "publisher": "IMDb",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+     "url": "https://www.imdb.com/news/ni66167117/?ref_=nmnw_art_perm"
     }
    ],
    "status": "published",
-   "updated": "2026-12-24T17:18:39Z"
+   "updated": "2026-12-25T17:15:39Z"
   },
   {
    "added": "2026-12-22T17:34:32Z",
@@ -30417,57 +30520,57 @@
     ]
    },
    "case_id": "SDI-00095",
-   "code_attempts": 2,
+   "code_attempts": 3,
    "coding": {
     "claims": [
      {
       "claimant": "driver",
-      "paraphrase": "The driver initially claimed the Tesla was in a self-driving mode.",
-      "quote": "his initial claim was that the car was in some kind of self-driving mode",
+      "paraphrase": "The driver initially claimed the Tesla was in some kind of self-driving mode.",
+      "quote": "CHP says his initial claim was that the car was in some kind of self-driving mode",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/",
       "topic": "automation_engaged"
      },
      {
       "claimant": "police",
-      "paraphrase": "A CHP sergeant said the officer died because of an impaired driver.",
-      "quote": "Barclay also said [name] “lost his life due to an impaired driver.",
+      "paraphrase": "A CHP sergeant attributed the officer's death to an impaired driver.",
+      "quote": "[name] “lost his life due to an impaired driver.",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/",
-      "topic": "driver_behavior"
+      "topic": "cause_or_responsibility"
      },
      {
       "claimant": "police",
-      "paraphrase": "The CHP commissioner said heavy fog was a factor; another account described it as a possible factor.",
-      "quote": "Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.",
+      "paraphrase": "The CHP commissioner said heavy fog was a factor.",
+      "quote": "the fog was very heavy at the time and that it was a factor.",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/",
       "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-23T17:22:22Z",
+    "coded_at": "2026-12-25T17:16:04Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "collision_with": {
-      "quote": "a passing Tesla struck and killed him",
+      "quote": "As [name] attempted to wake the occupants, a passing Tesla struck and killed him.",
       "source_url": "https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/"
      },
      "coverage_stage": {
-      "quote": "The crash remains under investigation",
-      "source_url": "https://woodradio.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/"
+      "quote": "investigators have not confirmed whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",
+      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "criminal_charges": {
-      "quote": "He faces charges of felony hit-and-run, driving under the influence, and vehicular manslaughter while intoxicated.",
-      "source_url": "https://woodradio.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/"
+      "quote": "He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",
+      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "driver_condition_mentioned": {
-      "quote": "arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated",
+      "quote": "He was later arrested on suspicion of DUI",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "engagement_claimed_by": {
-      "quote": "The Tesla’s driver ... initial claim was that the car was in some kind of self-driving mode",
+      "quote": "CHP says his initial claim was that the car was in some kind of self-driving mode",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "engagement_status": {
-      "quote": "his initial claim was that the car was in some kind of self-driving mode",
+      "quote": "CHP says his initial claim was that the car was in some kind of self-driving mode",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "fatalities": {
@@ -30475,12 +30578,12 @@
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "incident_date": {
-      "quote": "on Sunday, December 20",
+      "quote": "when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California.",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "incident_type": {
-      "quote": "a passing Tesla struck and killed him",
-      "source_url": "https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/"
+      "quote": "when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California.",
+      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
      "injuries": {
       "quote": "A woman riding in the Tesla was taken to a hospital with possible injuries.",
@@ -30506,6 +30609,10 @@
       "quote": "Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      },
+     "road_type": {
+      "quote": "on westbound Highway 4",
+      "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
+     },
      "system_named": {
       "quote": "whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
@@ -30523,7 +30630,7 @@
       "source_url": "https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/"
      }
     },
-    "narrative": "A Tesla Model 3 struck and killed a CHP officer on westbound Highway 4 near Railroad Avenue in Pittsburg on December 20, 2026. The driver initially claimed the car was in a self-driving mode, but investigators had not confirmed whether an automated mode was engaged. The driver was arrested on suspicion of DUI and other offenses; a woman riding in the Tesla was taken to a hospital with possible injuries. CHP officials cited driver impairment and heavy fog as factors under consideration.",
+    "narrative": "A Tesla Model 3 struck and killed a CHP officer on westbound Highway 4 near Railroad Avenue in Pittsburg on December 20, 2026. CHP said the driver initially claimed the car was in some kind of self-driving mode, but investigators had not confirmed whether an automated mode was engaged. The driver was arrested on suspicion of DUI and other offenses; a woman riding in the Tesla was taken to a hospital with possible injuries. CHP officials also cited impairment and heavy fog as factors.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -30544,17 +30651,17 @@
      },
      {
       "basis": "full_text",
-      "url": "https://1430kasi.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/"
+      "url": "https://www.flyingpenguin.com/ca-tesla-autopilot-kills-one-chp-officer/"
      }
     ],
     "text_basis": "full_text",
-    "unsupported_values_removed": 1,
+    "unsupported_values_removed": 0,
     "values": {
      "collision_with": [
       "pedestrian"
      ],
-     "coverage_stage": "initial_report",
-     "criminal_charges": "Felony hit-and-run; driving under the influence; vehicular manslaughter while intoxicated",
+     "coverage_stage": "follow_up_investigation",
+     "criminal_charges": "Suspected DUI; felony hit-and-run; DUI causing injury; vehicular manslaughter while intoxicated",
      "driver_condition_mentioned": [
       "alcohol_or_drugs"
      ],
@@ -30570,13 +30677,14 @@
      "location_state_region": "California",
      "persons_harmed": [
       "subject_vehicle_passenger",
-      "pedestrian"
+      "emergency_or_road_worker"
      ],
      "police_action": "arrest_made",
      "responsibility_attributed_to": [
       "driver",
       "road_or_weather_conditions"
      ],
+     "road_type": "highway_or_freeway",
      "system_named": [
       "autopilot",
       "full_self_driving",
@@ -30592,7 +30700,7 @@
    "headline_publisher": "ABC7 Bay Area",
    "key": "k576",
    "maker": "Tesla",
-   "needs_coding": true,
+   "needs_coding": false,
    "source_summary": "A Tesla driver claims the vehicle was in self-driving mode when it struck and killed CHP Officer Karson Wheeler in Contra Costa County. The driver, Axel Ortega Reyes, was arrested for DUI and hit-and-run.",
    "source_summary_publisher": "Newsradio WOOD 1300 and 106.9 FM",
    "sources": [
@@ -30678,7 +30786,7 @@
     }
    ],
    "status": "published",
-   "updated": "2026-12-24T17:17:58Z"
+   "updated": "2026-12-25T17:16:04Z"
   },
   {
    "added": "2026-12-22T17:34:32Z",
@@ -31054,10 +31162,224 @@
    ],
    "status": "excluded",
    "updated": "2026-12-24T17:17:45Z"
+  },
+  {
+   "added": "2026-12-25T17:15:01Z",
+   "auto": {
+    "location": null,
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The headline refers to a Cybercab crash and a separate Beachwalk stop.",
+   "headline": "Tesla faces fresh scrutiny after Cybercab crash and Beachwalk stop",
+   "headline_publisher": "Softonic",
+   "key": "k610",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUtaRzZzdFhKYUc2YU42SUllYWRGRHVhRDdVbktLLU52aWVHSFFsMmhPVldpVllRSE01RUNlUGszUnhuNjViTnloYmxKN0h1SzI3NkVEOWkwcGN4dTJRc2tuQXhDQUhoVEZWTktGajl0aGZJNjIweWtiblFFdlZRXzNjTGNBSVdmckp0eHFLdlpuUVM2bWNVbXFJdWM0c3gy?oc=5",
+     "published": "2026-12-22T14:46:31Z",
+     "publisher": "Softonic",
+     "resolved": true,
+     "summary": "",
+     "title": "Tesla faces fresh scrutiny after Cybercab crash and Beachwalk stop",
+     "url": "https://en.softonic.com/articles/tesla-faces-fresh-scrutiny-after-cybercab-crash-and-beachwalk-stop"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-25T17:15:20Z"
+  },
+  {
+   "added": "2026-12-25T17:15:02Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report summarizes many crash reports rather than focusing on one identifiable event.",
+   "headline": "Robotaxis Racked Up 1,375 NHTSA Crash Reports in 2026, Up 32%. In 677 of Them, the Driverless Car Was Just Sitting There",
+   "headline_publisher": "The Auto Wire",
+   "key": "k611",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "NHTSA data shows self-driving car companies filed 1,375 crash reports for 2026 so far, up 32% from 2025. Waymo filed 1,113. One report involved a death.",
+   "source_summary_publisher": "The Auto Wire",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUkF3QmJsQ2czRF85THBUR2pmS3NPYzBjN3pJZS1FbEhVa3hZLW1DWUNrNlkxS082UGpFeVZMYkJWQ2xVNzNJUWYwdkZlUEpEbUN3WmtwU2t1NHM5QjZCVGktSUltNkw4WnVvcFNYVzl3b0RKcHRkMkhBVW84blNJc0tvUGR6NWxXTk1LY1Vhcy02YVRfenBWYllXZk5Bci1MRFBhSFp6ekROSm1Dd05YeUljTU1venhhbEstU3o0eUpnelFPTlFYNzdYSnZxYnZPMi1TQ3ZhbzRseE9tWFNnNHdpM1ZtZk1raEhLd2hESW1pZw?oc=5",
+     "published": "2026-12-24T00:04:37Z",
+     "publisher": "The Auto Wire",
+     "resolved": true,
+     "summary": "NHTSA data shows self-driving car companies filed 1,375 crash reports for 2026 so far, up 32% from 2025. Waymo filed 1,113. One report involved a death.",
+     "title": "Robotaxis Racked Up 1,375 NHTSA Crash Reports in 2026, Up 32%. In 677 of Them, the Driverless Car Was Just Sitting There",
+     "url": "https://theautowire.com/2026/12/23/robotaxi-companies-filed-1375-crash-reports-with-nhtsa-for-2026-so-far-up-32-in-677-the-driverless-car-was-stopped-or-parked/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-25T17:15:12Z"
+  },
+  {
+   "added": "2026-12-25T17:15:02Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The headline refers to a death and an Autopilot feature but gives no place or incident date to identify the event.",
+   "headline": "Family sues Tesla after autopilot feature results in death of husband",
+   "headline_publisher": "NewsBreak: Local News & Alerts",
+   "key": "k613",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla says autopilot can handle some driving tasks, but it is not a substitute for attentive driving.",
+   "source_summary_publisher": "NewsBreak: Local News & Alerts",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTG1NNklOX09jVTNxSWprVHBKVGVTTU05NXhRa21IYTltcVVsakhrc2tFSFpwWG9PRFRUcGNmbnQzMkxwM0RDYjc3UldDM21xa3NXcURVZE1WR0VpcG0zdmdLR085RVJadl8zTklrZi1RUzVPTVpJMWVFLWl6Q203V0llaHdMRnZweXgyWDg1anFzTE15SzYtal9vTGJtb2NDWDNJdUhEd291Q0h0OFZqbF8wRDlCZTJGaDFyRDA0b28?oc=5",
+     "published": "2026-12-24T13:09:45Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "Tesla says autopilot can handle some driving tasks, but it is not a substitute for attentive driving.",
+     "title": "Family sues Tesla after autopilot feature results in death of husband",
+     "url": "https://www.newsbreak.com/whas11-524556/5089126610892-family-sues-tesla-after-autopilot-feature-results-in-death-of-husband"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-25T17:15:15Z"
+  },
+  {
+   "added": "2026-12-25T17:15:02Z",
+   "auto": {
+    "location": null,
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report is about a product delivery and subscription pricing, not an identifiable incident.",
+   "headline": "Tesla (NASDAQ: TSLA) Cybercab Hits Private Hands For The First Time, With A $99 Subscription Target In Sight",
+   "headline_publisher": "Foreign Policy Journal",
+   "key": "k614",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "At $30,000 upfront and $300 a month, Tesla's fully autonomous Cybercab is already being pitched as a credible rival to the growing household cost of app-based…",
+   "source_summary_publisher": "Foreign Policy Journal",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ245V01YeE9NYkhHc0tkYWtrQlBvNEZPenU2ZUlLV1ltSTI3WTR1S0JGVU4zMGg2YktWZWVDX1FQMjkzT3Z5M3liWEZ6VHZ2U1lVY05JSDBqT0xRTF9wcGI0bmRDTENxRVdsQXBmN0lHSVp1T1gzY0RxcEptTGRzR3Ytdk5ncnVTb1NmdWY2d1FBR1RXREVVTUItdXduMU9ZUjJjX253S3k3YWFsNXdCX0ZDU0RMUkZyRUU1UEtvLW5nQi04OTNkWUpzNHhMaHBhSWh2eXJ6X3NHZUFZM0xfdzgyZjdHc3c?oc=5",
+     "published": "2026-12-24T22:02:00Z",
+     "publisher": "Foreign Policy Journal",
+     "resolved": true,
+     "summary": "At $30,000 upfront and $300 a month, Tesla's fully autonomous Cybercab is already being pitched as a credible rival to the growing household cost of app-based…",
+     "title": "Tesla (NASDAQ: TSLA) Cybercab Hits Private Hands For The First Time, With A $99 Subscription Target In Sight",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/24/tesla-nasdaq-tsla-cybercab-hits-private-hands-for-the-first-time-with-a-99-subscription-target-in-sight/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-25T17:15:17Z"
+  },
+  {
+   "added": "2026-12-25T17:15:02Z",
+   "auto": {
+    "location": null,
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "autopilot",
+      "label": "Autopilot mentioned in coverage"
+     },
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     },
+     {
+      "key": "fatality",
+      "label": "Fatality mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The reports discuss Cybercab delivery and legal issues, including a hypothetical crash, rather than one identifiable incident.",
+   "headline": "EXPLAINED | Tesla Cybercab: Who Is Responsible When a Driverless Car Crashes?",
+   "headline_publisher": "Open Magazine",
+   "key": "k615",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla has delivered its first Cybercab to a private customer. In Texas, the software can be the legal operator, the owner can get the traffic ticket and the carmaker could still face a claim for damages.",
+   "source_summary_publisher": "Open Magazine",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjJMc2VnNXJUSXI2RmtEUXdvWG1GUHR5bVFqRHQzcnNtMEQ3dnZ0TGpHYk5pNUxSaEM5aEVGVk9HX2U4SmJnbFN5MEkzZlJ3SUpCR21rM04yQkNPOG1mS3c5V3o0UUJpSDBxNndKTVllRllkei1nT29ONUg3ZUVYdjFLOU9VVElGVmt3UVNtVUpUOGRUdXdHQ3ZQa29NdFJIaHhJNFRfZC1PZXlXb1NR?oc=5",
+     "published": "2026-12-25T04:51:06Z",
+     "publisher": "Open Magazine",
+     "resolved": true,
+     "summary": "Tesla has delivered its first Cybercab to a private customer. In Texas, the software can be the legal operator, the owner can get the traffic ticket and the carmaker could still face a claim for damages.",
+     "title": "EXPLAINED | Tesla Cybercab: Who Is Responsible When a Driverless Car Crashes?",
+     "url": "https://openthemagazine.com/business/explained-tesla-cybercab-who-is-responsible-when-a-driverless-car-crashes"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JNElQQjRDNkw3TGNKV25aY3BSOUdLZTZJbzFUYmQ4NmJKaERWRkF5S0FhOFhuakpDVk52d29CZW1scEJGLXc3Y3ktUW10eDM3TUZXeUtnSQ?oc=5",
+     "published": "2026-12-24T08:00:00Z",
+     "publisher": "OECD AI Policy Observatory",
+     "resolved": true,
+     "summary": "Tesla delivered its first fully autonomous Cybercab, lacking steering wheel and pedals, to a private customer in Austin, Texas, as US regulators review its safety compliance.",
+     "title": "Tesla's Fully Autonomous Cybercab Delivery and Fatal Autopilot Crash Lawsuit",
+     "url": "https://oecd.ai/en/incidents/2026-12-24-b5f0"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-25T17:15:09Z"
   }
  ],
  "next_id": 98,
- "next_key": 609,
+ "next_key": 616,
  "retired": [
   {
    "case_id": "SDI-00061",
