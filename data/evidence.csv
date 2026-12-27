@@ -1,24 +1,24 @@
 case_id,variable,value,quote,source_url
-SDI-00095,incident_date,2026-12-20,"when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,incident_type,collision,"when a Tesla Model 3 hit him on westbound Highway 4 near Railroad Avenue in Pittsburg, California.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,collision_with,pedestrian,"As [name] attempted to wake the occupants, a passing Tesla struck and killed him.",https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
-SDI-00095,vehicle_make,Tesla,a Tesla Model 3 hit him,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,vehicle_model,Model 3,a Tesla Model 3 hit him,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,location_city,Pittsburg,"near Railroad Avenue in Pittsburg, California",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,location_state_region,California,"near Railroad Avenue in Pittsburg, California",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,road_type,highway_or_freeway,on westbound Highway 4,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,incident_date,2026-12-20,"on Sunday, December 20",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,incident_type,collision,A passing Tesla struck and killed him.,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
+SDI-00095,collision_with,passenger_vehicle; pedestrian,when it hit both the CHP officer and the stopped car that was in the slow lane of westbound Hwy 4.,https://www.flyingpenguin.com/ca-tesla-autopilot-kills-one-chp-officer/
+SDI-00095,vehicle_make,Tesla,a Tesla Model 3,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,vehicle_model,Model 3,a Tesla Model 3,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,location_city,Pittsburg,"near Railroad Avenue in Pittsburg, California.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,location_state_region,California,"near Railroad Avenue in Pittsburg, California.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,road_type,highway_or_freeway,westbound Highway 4,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,time_of_day,night,at about 3:41 a.m.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,system_named,autopilot; full_self_driving; unspecified,"whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,engagement_status,claimed,CHP says his initial claim was that the car was in some kind of self-driving mode,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,engagement_claimed_by,driver,CHP says his initial claim was that the car was in some kind of self-driving mode,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,driver_condition_mentioned,alcohol_or_drugs,He was later arrested on suspicion of DUI,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,fatalities,1,was killed at about 3:41 a.m.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,system_named,autopilot; full_self_driving; unspecified,"Investigators have not confirmed whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,engagement_status,claimed,The driver claimed the Tesla was operating in a self-driving mode when the crash occurred.,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
+SDI-00095,engagement_claimed_by,driver,The driver claimed the Tesla was operating in a self-driving mode when the crash occurred.,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
+SDI-00095,driver_seat_occupied,yes,The driver claimed the Tesla was operating in a self-driving mode when the crash occurred.,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
+SDI-00095,driver_condition_mentioned,alcohol_or_drugs,contacted him and determined he was under the influence,https://www.flyingpenguin.com/ca-tesla-autopilot-kills-one-chp-officer/
+SDI-00095,fatalities,1,A passing Tesla struck and killed him.,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/
 SDI-00095,injuries,1,A woman riding in the Tesla was taken to a hospital with possible injuries.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
 SDI-00095,persons_harmed,subject_vehicle_passenger; emergency_or_road_worker,A woman riding in the Tesla was taken to a hospital with possible injuries.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,police_action,arrest_made,He was later arrested on suspicion of DUI,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,criminal_charges,Suspected DUI; felony hit-and-run; DUI causing injury; vehicular manslaughter while intoxicated,"He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,responsibility_attributed_to,driver; road_or_weather_conditions,Duryee told the Chronicle the fog was very heavy at the time and that it was a factor.,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
-SDI-00095,coverage_stage,follow_up_investigation,"investigators have not confirmed whether the Model 3 was in Full Self-Driving, Autopilot or any other automated mode",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,police_action,arrest_made,"He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,criminal_charges,DUI; felony hit-and-run; DUI causing injury; vehicular manslaughter while intoxicated,"He was later arrested on suspicion of DUI, felony hit-and-run, DUI causing injury and vehicular manslaughter while intoxicated.",https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/
+SDI-00095,coverage_stage,initial_report,The crash remains under investigation,https://www.iheart.com/content/2026-12-22-driver-claims-tesla-was-self-driving-in-fatal-chp-crash/
 SDI-00094,incident_date,2026-12-17,on Wednesday,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
 SDI-00094,incident_type,near_miss_or_erratic_driving,It almost hit a young mom with a baby in a stroller.,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
 SDI-00094,vehicle_make,Tesla,a Tesla Cybercab,https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/
@@ -981,25 +981,25 @@ SDI-00034,injuries,4,The Tesla's driver and three passengers were taken to a hos
 SDI-00034,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger; other_vehicle_occupant,The Tesla's driver and three passengers were taken to a hospital with moderate injuries.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,police_action,investigating,The investigation remains open.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,coverage_stage,follow_up_investigation,This is part of an ongoing Electrek investigation matching reported crashes to Tesla’s redacted NHTSA data.,https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/
-SDI-00093,incident_date,2025-05-15,"on May 15, 2025",https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,incident_type,collision,A semi-truck making a left turn crossed into his path.,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,collision_with,truck_or_bus,A semi-truck making a left turn crossed into his path.,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,vehicle_make,Tesla,his 2025 Model 3,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,vehicle_model,Model 3,his 2025 Model 3,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,vehicle_model_year,2025,his 2025 Model 3,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,location_city,Monmouth,near Monmouth,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,location_state_region,Illinois,"near Monmouth, Illinois",https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
-SDI-00093,location_country,United States,U.S. 67 near Monmouth,https://shattered.io/imam-tesla-autopilot-lawsuit-243-million-verdict-precedent-11-seconds-dec-24/
-SDI-00093,road_type,rural_road,crossing a rural highway,https://www.newsbreak.com/uinterview-314663526/5090108843779-tesla-sued-over-fatal-2025-autopilot-crash-that-decapitated-illinois-doctor-lawsuit-says-elon-musk-misrepresented-safety-of-autopilot-technology
-SDI-00093,system_named,autopilot,with Autopilot engaged,https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
-SDI-00093,engagement_status,alleged_in_legal_filing,An amended complaint filed on 21 December 2026 in Will County Circuit Court alleges that [name] was driving his 2025 Model 3 with Autopilot engaged when the crash happened,https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
-SDI-00093,driver_seat_occupied,yes,He was heading north on US 67 near Monmouth,https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck
-SDI-00093,fatalities,1,[name] died at the scene.,https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck
-SDI-00093,persons_harmed,subject_vehicle_driver,[name] died at the scene.,https://pasqualepillitteri.it/en/news/46454/doctor-dies-as-tesla-on-autopilot-hits-a-truck
-SDI-00093,civil_litigation,lawsuit_filed,An amended complaint filed on 21 December 2026 in Will County Circuit Court,https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
-SDI-00093,regulator_involved,nhtsa,The National Highway Traffic Safety Administration is gathering information about the crash,https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
-SDI-00093,responsibility_attributed_to,automation_or_manufacturer; other_road_user,The police report reportedly attributed the collision to truck driver [name],https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
-SDI-00093,coverage_stage,legal_proceeding,Tesla is facing a harrowing wrongful-death lawsuit,https://www.ibtimes.co.uk/tesla-lawsuit-model-3-detected-truck-fatal-crash-1840825
+SDI-00093,incident_date,2025-05-15,"on May 15, 2025",https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,incident_type,collision,The collision that followed sheared off the top of the Tesla,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,collision_with,truck_or_bus,when a 2016 Volvo VNL semi entered the intersection,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,vehicle_make,Tesla,on his Tesla Model 3,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,vehicle_model,Model 3,on his Tesla Model 3,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,location_city,Monmouth,"on U.S. 67 near Monmouth, Illinois",https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,location_state_region,Illinois,"near Monmouth, Illinois",https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,location_country,United States,heading north on U.S. 67,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,road_type,intersection,a 2016 Volvo VNL semi entered the intersection,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,system_named,autopilot,with Autopilot engaged on his Tesla Model 3,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,engagement_status,alleged_in_legal_filing,with Autopilot engaged on his Tesla Model 3,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,engagement_claimed_by,plaintiff_or_plaintiff_lawyer,according to the lawsuit and a press release from lawyers representing Imam's estate,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,driver_seat_occupied,yes,"was heading north on U.S. 67 near Monmouth, Illinois",https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,fatalities,1,killing its driver,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,persons_harmed,subject_vehicle_driver,killing its driver,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,civil_litigation,lawsuit_filed,"The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court",https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,regulator_involved,nhtsa,NHTSA says it's in contact with Tesla and police,https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims
+SDI-00093,responsibility_attributed_to,automation_or_manufacturer,This action seeks to hold Tesla accountable for foisting their dangerous vehicles on an unususpecting public,https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
+SDI-00093,coverage_stage,legal_proceeding,"The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court",https://www.aol.co.uk/articles/dad-3-tesla-autopilot-careens-200036000.html
 SDI-00037,incident_date,2025-04-14,"Around 3 p.m. on Monday, April 14, 2025",https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,incident_type,collision,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,collision_with,fixed_object,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
