@@ -28994,118 +28994,118 @@
     ]
    },
    "case_id": "SDI-00093",
-   "code_attempts": 8,
+   "code_attempts": 9,
    "coding": {
     "claims": [
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The complaint says Autopilot was engaged at the time of the collision.",
-      "quote": "with Autopilot engaged",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/",
+      "paraphrase": "The family's lawyers say Autopilot was activated during the collision.",
+      "quote": "Dr [name] was travelling in the vehicle with Tesla's Autopilot system activated.",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443",
       "topic": "automation_engaged"
      },
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The lawsuit alleges the vehicle did not brake, steer or warn the driver before impact.",
-      "quote": "it did not brake, steer or warn the driver",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/",
+      "paraphrase": "The family's lawyers allege the system detected the truck but did not brake or steer away.",
+      "quote": "Despite detecting the potential danger, the system did not apply the brakes or steer the car away.",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443",
       "topic": "automation_performance"
      },
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The plaintiff's attorney said the driver tried to swerve and brake shortly before impact.",
-      "quote": "attempted to swerve and apply the brakes manually less than a second before the crash",
+      "paraphrase": "An attorney for the plaintiffs said the car could have warned, braked, or steered away but did not.",
+      "quote": "had every chance to warn him, brake, or steer away, and it did nothing.",
       "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims",
-      "topic": "driver_behavior"
+      "topic": "automation_performance"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-28T20:51:05Z",
+    "coded_at": "2026-12-29T18:04:21Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "civil_litigation": {
-      "quote": "The family of an Illinois doctor killed in a 2025 crash has sued Tesla",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court, adds Tesla as a defendant.",
+      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      "collision_with": {
       "quote": "A 2016 Volvo VNL semitruck entered the intersection in his path.",
       "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      "coverage_stage": {
-      "quote": "The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court",
-      "source_url": "https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims"
+      "quote": "The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court, adds Tesla as a defendant.",
+      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      "driver_seat_occupied": {
-      "quote": "was driving north on US Route 67",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "His hands were also on the steering wheel",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "engagement_claimed_by": {
-      "quote": "with Autopilot engaged",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "The family's lawyers claim that the vehicle's Autopilot system detected a truck 11 seconds before the collision",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "engagement_status": {
-      "quote": "according to the complaint filed in Illinois’ Will County Circuit Court",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "fatalities": {
-      "quote": "killing its driver",
-      "source_url": "https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims"
+      "quote": "The car went underneath the truck's trailer, its roof was torn off and Dr [name] died at the scene.",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "incident_date": {
-      "quote": "The collision happened on May 15, 2025",
+      "quote": "The collision happened on May 15, 2025, on U.S. 67 near Monmouth.",
+      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+     },
+     "incident_type": {
+      "quote": "A 2016 Volvo VNL semitruck entered the intersection in his path.",
       "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      "location_city": {
-      "quote": "near Monmouth",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "on U.S. 67 near Monmouth",
+      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+     },
+     "location_country": {
+      "quote": "in the US state of Illinois",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "location_state_region": {
-      "quote": "in Illinois’ Will County Circuit Court",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "on U.S. 67 near Monmouth, Illinois",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "persons_harmed": {
-      "quote": "killing its driver",
-      "source_url": "https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims"
+      "quote": "Dr [name] died at the scene.",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "regulator_involved": {
       "quote": "NHTSA says it's in contact with Tesla and police",
-      "source_url": "https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims"
-     },
-     "responsibility_attributed_to": {
-      "quote": "alleging the company’s driver-assistance software failed to warn or brake",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      "road_type": {
-      "quote": "entered the intersection",
-      "source_url": "https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims"
+      "quote": "on U.S. 67 near Monmouth",
+      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      "system_named": {
-      "quote": "with Autopilot engaged",
-      "source_url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "quote": "with Tesla's Autopilot system activated",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "vehicle_make": {
-      "quote": "on his Tesla Model 3",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "a Tesla Model 3",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "vehicle_model": {
-      "quote": "on his Tesla Model 3",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "a Tesla Model 3",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      }
     },
-    "narrative": "The reports say a Tesla Model 3 collided with a tractor-trailer at an intersection on U.S. 67 near Monmouth, Illinois, on May 15, 2025; the driver was killed. The lawsuit alleges Autopilot was engaged and that the vehicle did not warn, brake or steer to avoid the collision. The plaintiff's attorney said the driver tried to swerve and brake shortly before impact.",
+    "narrative": "The reports say a Tesla Model 3 collided with a crossing semitruck on U.S. 67 near Monmouth, Illinois, on May 15, 2025; the driver died. The family's lawyers allege Autopilot was engaged and that the system detected the truck but did not warn or steer the car away. Tesla was added as a defendant in an amended lawsuit; the allegations have not been tested in court.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
-     {
-      "basis": "full_text",
-      "url": "https://www.newsbreak.com/law-crime-520571/5091235122186-dad-of-3-on-tesla-autopilot-careens-under-a-crossing-tractor-trailer-at-highway-speed-after-cameras-detected-the-semitruck-11-2-seconds-before-impact-lawsuit-claims"
-     },
      {
       "basis": "full_text",
       "url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
      },
      {
       "basis": "full_text",
-      "url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
+      "url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      {
       "basis": "full_text",
@@ -29113,11 +29113,15 @@
      },
      {
       "basis": "full_text",
-      "url": "https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/"
+      "url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://www.newsbreak.com/news/5095597670805-tesla-sued-over-fatal-illinois-crash-allegedly-tied-to-autopilot-detection-failure"
      }
     ],
     "text_basis": "full_text",
-    "unsupported_values_removed": 1,
+    "unsupported_values_removed": 0,
     "values": {
      "civil_litigation": "lawsuit_filed",
      "collision_with": [
@@ -29131,7 +29135,9 @@
      "engagement_status": "alleged_in_legal_filing",
      "fatalities": 1,
      "incident_date": "2025-05-15",
+     "incident_type": "collision",
      "location_city": "Monmouth",
+     "location_country": "United States",
      "location_state_region": "Illinois",
      "persons_harmed": [
       "subject_vehicle_driver"
@@ -29139,10 +29145,7 @@
      "regulator_involved": [
       "nhtsa"
      ],
-     "responsibility_attributed_to": [
-      "automation_or_manufacturer"
-     ],
-     "road_type": "intersection",
+     "road_type": "highway_or_freeway",
      "system_named": [
       "autopilot"
      ],
@@ -30530,10 +30533,28 @@
      "summary": "Tesla Autopilot lawsuit claims cameras saw a semi 11.2 seconds before a fatal Illinois crash. What is alleged, what is unconfirmed, and what comes next.",
      "title": "Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out",
      "url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1ZZSm1JQTRhd2JzMEtPb3ZVZlJVeFM1NWk1N2lzc1dVVGNKRVVER3I5SjZKMVprUTdlS1hFQWxWY0dqdnhFYUhtN0ZpT0xkRnNFUENTOUFCRkZuTDA0T0VZc2doQlZ5RmwxZmt1aWNNN1NpeHZwelI2TnFpUU1wajhNeGhab3o2dGZSWGVXMERCWjBaQlV4T1dTNTJwRk1yZm1jY9IBqgFBVV95cUxNUFU2LUVzRDB4cVhFN1lnN1ZOV2VkTHJvOUJxUVdaV2FkZzVQcm5NUGxoM2trT0V0Zmh5aVFHOE9XUy1RXzBiRWxHdkx0d3RKakl2eTJNRDVJZXlMSGRWZ0J1dlVjU1dRREtBRlpXSWFKZ21vTDFJZ2hicV8tdTRxZ0FacmFwRjNsT2dsUFhfeEZ2MVRMRkF6eVUyeXEtVDl3SUJZc2dZOVc2QQ?oc=5",
+     "published": "2026-12-25T13:39:26Z",
+     "publisher": "KXAN Austin",
+     "resolved": true,
+     "summary": "“Tesla needs to be held to account for knowingly using the unsuspecting driving public as human guinea pigs for their dangerous cars and for prioritizing profits over human lives.” ...",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.kxan.com/news/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGNXUl9BMVpua3dzejh1Ykxob2c3U2M3WkFtcmc4bXlRblV1dzFIUnlIRFFnQkxoTl9OVzhmcHpyMFgyazYzOE9tZmQxd1VncmhIS0k2OEhSTVFGY2haTEFCdXY0WjZEc1I2dUs5ZEF1VGF5UGVPUlIzcl83WU1Fa2g2c1RkU2pPUnRpbEF6azRTM1M2dndsN1h4RndmZzZLWUVCNWRlb3FPY0pURnlWNUhyMFZPYXZ0aVFZb0cweHNhOFFMYXc?oc=5",
+     "published": "2026-12-29T01:35:33Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": true,
+     "summary": "Monday, December 28th, 2026 — The family of an Illinois physician killed in a May 2025 highway collision has sued Tesla, alleging the automaker's driver-as…",
+     "title": "Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure",
+     "url": "https://www.newsbreak.com/news/5095597670805-tesla-sued-over-fatal-illinois-crash-allegedly-tied-to-autopilot-detection-failure"
     }
    ],
    "status": "published",
-   "updated": "2026-12-28T20:51:05Z"
+   "updated": "2026-12-29T18:04:21Z"
   },
   {
    "added": "2026-12-22T17:34:32Z",
@@ -31822,7 +31843,7 @@
     ]
    },
    "case_id": "SDI-00098",
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": {
     "claims": [
      {
@@ -31884,8 +31905,8 @@
    "key": "k622",
    "maker": "Tesla",
    "needs_coding": false,
-   "source_summary": null,
-   "source_summary_publisher": null,
+   "source_summary": "A completed police report from Round Rock, Texas has shed new light on a December 15 incident in which a Tesla Cybercab operating without any occupants struck a crash barrier while attempting a lane change.",
+   "source_summary_publisher": "BASENOR",
    "sources": [
     {
      "feed_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTJ4NGJvblFibjdjWUFtRUpxNWtiTXZ2UHByYlpFbl9hajZBRnNJalNpVDM4cmNCSkJ1MlMwMV9IN0RxX0dsRmxWN3VxN1lDUlZGa0sweU03WXRsbnZxSjZPZTZXUm4ybnJoSjJDOHEtWk95WmJXaTlkTDNBaXp3QkNzcnpTSkZyZUl1Nm1ub1htYkRFVnVONFpuWDJmeWZXQzZpZ0lqdF9Sd2p2?oc=5",
@@ -31895,14 +31916,127 @@
      "summary": "",
      "title": "Tesla Cybercab Made Unsafe Lane Change in Texas Crash, Police Report Says",
      "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmwxSDBGQnY1RXVlN2F3YXJDcllVZkQtLVJzZ3QyeFM0cHRUZXpvdTBsWWRCSlF6QjFkZUxvS2dBYjNhLUkyaVhQSUZfdkx1T05pUnpSMUpUWDM0QWFaODlRakZoY2QzZ0RiLXRXMTdtS1dXbjhwUndrNWF2UldWT3BMQ3l2R0ZfRTZ3QWlHS3RKM2l5M05Rc0M1SkZJbXZQVTNEUGEzTTBNMktUNERzNVRR?oc=5",
+     "published": "2026-12-29T03:19:12Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "Police report excerpts say a Tesla Cybercab made an unsafe lane change in a Round Rock, Texas crash on Dec. 15. No injuries, and fault is unsettled.",
+     "title": "Tesla Cybercab Crash: Unsafe Lane Change, 0 Injuries",
+     "url": "https://shattered.io/tesla-cybercab-unsafe-lane-change-round-rock-police-report-one-factor-zero-injuries-dec-29/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGxGVmxCX1VvUHhfNWlQWjJOUm5BTGNPU3NiQk9tck9IMjR1RmN1XzBXNllaX081YW8xeWk5M2lOYnJteEtKeHI2NWtsanJUR29ieUtwVDNpWVUyZkUyZUFvN1NXdnQ4R1g1V1A0SU54SC1WeF95cGdZbWhZSlhCclNMUmhGQ09yZFNTcWlId0hKUTJKOGhIWjROQV9PVHkz?oc=5",
+     "published": "2026-12-29T05:19:13Z",
+     "publisher": "shattered.io",
+     "resolved": true,
+     "summary": "A Tesla Cybercab with no occupants hit a barrier in Round Rock, Texas. Police excerpts cite an unsafe lane change. See what is confirmed.",
+     "title": "Cybercab Unsafe Lane Change: 1 Crash, 0 Injuries in Texas",
+     "url": "https://shattered.io/tesla-cybercab-unsafe-lane-change-round-rock-texas-crash-police-report-dec-29/"
+    },
+    {
+     "published": "2026-12-28T02:25:00Z",
+     "publisher": "TESLARATI",
+     "resolved": true,
+     "summary": "The Round Rock Cybercab police report lists an unsafe lane change before the barrier crash.",
+     "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
+     "url": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlBOZXdxSDJrNzF4SXd4UVhyNjExZGhZSWEybzV0bnRiU2NFQThTc0pWVEIxbUx5Mm5hbFZFN0RCQVNHUGR6TVNGVTdhNkhqVjlBRzJCTmg4LUxsdmNuZ0JVdzZqbk5uOWJFenFCdVBpZ2hJZXY2ajRVRlV0QjM0R2NUeEEwOGhxazIyaXFPd0JTNXB2UEMzenk0MzJ1NWxuRm5mWGVR?oc=5",
+     "published": "2026-12-29T02:22:28Z",
+     "publisher": "BASENOR",
+     "resolved": true,
+     "summary": "A completed police report from Round Rock, Texas has shed new light on a December 15 incident in which a Tesla Cybercab operating without any occupants struck a crash barrier while attempting a lane change.",
+     "title": "Police Report Details December 15 Cybercab Crash in Round Rock, Texas",
+     "url": "https://www.basenor.com/blogs/news/police-report-details-december-15-cybercab-crash-in-round-rock-texas"
     }
    ],
    "status": "published",
-   "updated": "2026-12-28T20:50:45Z"
+   "updated": "2026-12-29T18:04:39Z"
+  },
+  {
+   "added": "2026-12-29T18:03:48Z",
+   "auto": {
+    "location": "Miami",
+    "model": "Tesla Cybercab",
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The article is a broad Tesla news roundup that mentions separate Cybercab events alongside regulatory and business news.",
+   "headline": "Tesla CEO Elon Musk dismisses cyclist stunts around Cybercab in Miami",
+   "headline_publisher": "scanx.trade",
+   "key": "k624",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Elon Musk stated cyclists circling a Cybercab will get bored faster than the car. EU authorities approved the expansion of Tesla's Full Self-Driving technology. FSD Supervised is priced at €99/month in Europe with release by January 2027.",
+   "source_summary_publisher": "scanx.trade",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFdxZU9wV3ZOZURydDg5aFdHX1lUaDV5SFhFOFlWWjZrMkY3NE0zdWsyVmhoNDZsRmJITmIyQUNzSjg3LVMxTFBtSmN5V083Y0l6WlJyT1RiRm04R1dBcF9RcWdGZnpzTVdnMGhRWmM1S1NPVHBGVk1ubGZOeUNTMHl2NlZDd3hkRWhkZWpKYi1tUWlvZUt3dWtmZWFSTUZhQ0d5SW5PbUJUYjFxM3FqZHlLTk9ibjQycHNFNGcxVkM?oc=5",
+     "published": "2026-12-28T14:35:58Z",
+     "publisher": "scanx.trade",
+     "resolved": true,
+     "summary": "Elon Musk stated cyclists circling a Cybercab will get bored faster than the car. EU authorities approved the expansion of Tesla's Full Self-Driving technology. FSD Supervised is priced at €99/month in Europe with release by January 2027.",
+     "title": "Tesla CEO Elon Musk dismisses cyclist stunts around Cybercab in Miami",
+     "url": "https://scanx.trade/stock-market-news/companies/tesla-ceo-elon-musk-dismisses-cyclist-stunts-around-cybercab-miami/58956650"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-29T18:04:04Z"
+  },
+  {
+   "added": "2026-12-29T18:03:48Z",
+   "auto": {
+    "location": "Saudi Arabia",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The report covers planned FSD trials and a product rollout, not a specific incident.",
+   "headline": "Tesla says FSD is headed for Saudi Arabia as trials begin",
+   "headline_publisher": "Drive Tesla Canada",
+   "key": "k626",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Tesla is preparing to launch FSD (Supervised) in Saudi Arabia as supervised trials begin in Riyadh, with subscriptions priced at SAR 419 per month.",
+   "source_summary_publisher": "Drive Tesla Canada",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FbWJiMGpuZVp5VjhZbWI4ZGpOU3FtQjJIUng4ZUNnSmlkTVI2VjBicEZWSDFBbFdJdG51ZUpiRGZEc1ZzRkNYQTZveXVjTG1sRTUwZ2RjclAtMDFfcXBlcHpMWU5XQ0hYRmNVdFJHUkVfWERZb1E?oc=5",
+     "published": "2026-12-29T17:11:51Z",
+     "publisher": "Drive Tesla Canada",
+     "resolved": true,
+     "summary": "Tesla is preparing to launch FSD (Supervised) in Saudi Arabia as supervised trials begin in Riyadh, with subscriptions priced at SAR 419 per month.",
+     "title": "Tesla says FSD is headed for Saudi Arabia as trials begin",
+     "url": "https://driveteslacanada.ca/news/tesla-fsd-supervised-saudi-arabia/"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-29T18:03:54Z"
   }
  ],
  "next_id": 99,
- "next_key": 623,
+ "next_key": 627,
  "retired": [
   {
    "case_id": "SDI-00061",
