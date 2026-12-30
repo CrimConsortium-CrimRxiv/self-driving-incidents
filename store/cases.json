@@ -32033,10 +32033,46 @@
    ],
    "status": "excluded",
    "updated": "2026-12-29T18:03:54Z"
+  },
+  {
+   "added": "2026-12-30T17:45:44Z",
+   "auto": {
+    "location": "Austin",
+    "model": null,
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Covers several incidents; not split into cases. The report summarizes crashes involving multiple robotaxi operators and vehicles.",
+   "headline": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes",
+   "headline_publisher": "Yahoo",
+   "key": "k627",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "Two Zoox autonomous vehicles and a Waymo robotaxi wait at a traffic light on East 12th Street in downtown Austin. The latest federal report includes crashes involving both companies' vehicles. (Jay ...",
+   "source_summary_publisher": "Yahoo",
+   "sources": [
+    {
+     "published": "2026-12-29T11:42:00Z",
+     "publisher": "Yahoo",
+     "resolved": true,
+     "summary": "Two Zoox autonomous vehicles and a Waymo robotaxi wait at a traffic light on East 12th Street in downtown Austin. The latest federal report includes crashes involving both companies' vehicles. (Jay ...",
+     "title": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes",
+     "url": "https://www.yahoo.com/news/articles/avride-tesla-waymo-zoox-vehicles-194216478.html"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-30T17:45:48Z"
   }
  ],
  "next_id": 99,
- "next_key": 627,
+ "next_key": 628,
  "retired": [
   {
    "case_id": "SDI-00061",
