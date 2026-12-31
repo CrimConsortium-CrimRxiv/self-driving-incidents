@@ -1,4 +1,16 @@
 case_id,variable,value,quote,source_url
+SDI-00099,incident_date,2026-12-28,"on Monday, December 28",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
+SDI-00099,incident_type,driver_asleep_or_absent,shows a woman seemingly asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,vehicle_make,Tesla,a Tesla driver traveling eastbound on I-80 in Sacramento,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
+SDI-00099,location_city,Sacramento,eastbound I-80 in Sacramento,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,location_state_region,California,"Interstate 80 in Sacramento, California",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
+SDI-00099,road_type,highway_or_freeway,eastbound I-80,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,system_named,full_self_driving,Tesla’s Full Self-Driving (Supervised) system,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
+SDI-00099,engagement_status,claimed,said the woman was most likely using the car's autonomous driving feature,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,engagement_claimed_by,witness,the man who filmed the video said the woman was most likely using the car's autonomous driving feature,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,driver_seat_occupied,yes,the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,driver_condition_mentioned,asleep_or_drowsy,shows a woman seemingly asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,coverage_stage,initial_report,A viewer-captured video shows a Tesla driver,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
 SDI-00098,incident_type,collision,Texas Crash,https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/
 SDI-00098,vehicle_make,Tesla,Tesla Cybercab,https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/
 SDI-00098,vehicle_model,Cybercab,Tesla Cybercab,https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/
@@ -984,24 +996,21 @@ SDI-00034,injuries,4,The Tesla's driver and three passengers were taken to a hos
 SDI-00034,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger; other_vehicle_occupant,The Tesla's driver and three passengers were taken to a hospital with moderate injuries.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,police_action,investigating,The investigation remains open.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,coverage_stage,follow_up_investigation,This is part of an ongoing Electrek investigation matching reported crashes to Tesla’s redacted NHTSA data.,https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/
-SDI-00093,incident_date,2025-05-15,"The collision happened on May 15, 2025, on U.S. 67 near Monmouth.",https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
-SDI-00093,incident_type,collision,A 2016 Volvo VNL semitruck entered the intersection in his path.,https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
-SDI-00093,collision_with,truck_or_bus,A 2016 Volvo VNL semitruck entered the intersection in his path.,https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
+SDI-00093,incident_date,2025-05-15,"Reports place the crash on May 15, 2025",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,incident_type,collision,the car struck the trailer at highway speed.,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,collision_with,truck_or_bus,a crossing semi-trailer 11.2 seconds before impact,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,vehicle_make,Tesla,a Tesla Model 3,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,vehicle_model,Model 3,a Tesla Model 3,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,location_city,Monmouth,on U.S. 67 near Monmouth,https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
-SDI-00093,location_state_region,Illinois,"on U.S. 67 near Monmouth, Illinois",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,location_city,Monmouth,"near Monmouth, Illinois.",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,location_state_region,Illinois,"near Monmouth, Illinois.",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,location_country,United States,in the US state of Illinois,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,road_type,highway_or_freeway,on U.S. 67 near Monmouth,https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
-SDI-00093,system_named,autopilot,with Tesla's Autopilot system activated,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
+SDI-00093,system_named,autopilot,with Tesla's Autopilot system activated.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
 SDI-00093,engagement_status,alleged_in_legal_filing,The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,engagement_claimed_by,plaintiff_or_plaintiff_lawyer,The family's lawyers claim that the vehicle's Autopilot system detected a truck 11 seconds before the collision,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,driver_seat_occupied,yes,His hands were also on the steering wheel,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,fatalities,1,"The car went underneath the truck's trailer, its roof was torn off and Dr [name] died at the scene.",https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,persons_harmed,subject_vehicle_driver,Dr [name] died at the scene.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,civil_litigation,lawsuit_filed,"The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court, adds Tesla as a defendant.",https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
-SDI-00093,regulator_involved,nhtsa,NHTSA says it's in contact with Tesla and police,https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
-SDI-00093,coverage_stage,legal_proceeding,"The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court, adds Tesla as a defendant.",https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims
+SDI-00093,engagement_claimed_by,plaintiff_or_plaintiff_lawyer,The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,driver_seat_occupied,yes,was driving a Tesla Model 3.,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,fatalities,1,following his death in a car crash in the US state of Illinois.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
+SDI-00093,civil_litigation,lawsuit_filed,has filed a lawsuit against Tesla over the fatal accident.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
+SDI-00093,coverage_stage,legal_proceeding,A wrongful-death lawsuit in Illinois claims,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00037,incident_date,2025-04-14,"Around 3 p.m. on Monday, April 14, 2025",https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,incident_type,collision,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,collision_with,fixed_object,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/

@@ -1906,7 +1906,7 @@
    "headline_publisher": "Yahoo Finance",
    "key": "k10",
    "maker": "Tesla",
-   "needs_coding": false,
+   "needs_coding": true,
    "source_summary": "\"Tesla has been denying any responsibility for this crash since the day it happened, through litigation, through trial and even after we got the verdict,\" said plaintiff's attorney Adam Boumel, co-founder of Poses Boumel.",
    "source_summary_publisher": "Law.com",
    "sources": [
@@ -2069,10 +2069,19 @@
      "summary": "Tesla was found partly to blame in a lawsuit over a deadly crash involving Autopilot. Elon Musk's automaker plans to appeal the verdict.",
      "title": "Tesla must pay over $242M in damages after being found partly at fault for deadly Autopilot crash",
      "url": "https://www.businessinsider.com/tesla-federal-trial-verdict-deadly-autopilot-crash-florida-2025-8"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ0EtbnBxS3RZY3JfR2R6XzlSeTFYR0hwLXN0Z2RheXJ4eU9wY0RRSlZKVzRObXF6RnliOGVYU0h4NVB2eDc4M3hEbnFZZnRrejQ4eThiZWdvT0hqVFRLNnVyaGY1OHRKYkhXZlJCbDJGeWFwYVlkbkF3?oc=5",
+     "published": "2026-12-29T10:00:00Z",
+     "publisher": "Mashable",
+     "resolved": true,
+     "summary": "Plaintiffs plan to use testimony from Tesla autopilot engineers.",
+     "title": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+     "url": "https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial"
     }
    ],
    "status": "published",
-   "updated": "2026-12-22T17:37:24Z"
+   "updated": "2026-12-31T17:55:55Z"
   },
   {
    "added": "2026-11-22T17:09:35Z",
@@ -26011,7 +26020,7 @@
     ]
    },
    "case_id": "SDI-00087",
-   "code_attempts": 13,
+   "code_attempts": 14,
    "coding": {
     "claims": [
      {
@@ -27210,10 +27219,18 @@
      "summary": "Round Rock police are investigating a Tesla Cybercab crash that happened Tuesday. A preliminary investigation indicates the vehicle took \"evasive action\" to avoid a potential collision. It was ...",
      "title": "Round Rock Police Are Investigating a Tesla Cybercab Crash",
      "url": "https://www.msn.com/en-us/news/other/round-rock-police-are-investigating-a-tesla-cybercab-crash/vi-AA2jQEOT"
+    },
+    {
+     "published": "2026-12-17T07:14:19Z",
+     "publisher": "Yahoo Finance on MSN",
+     "resolved": true,
+     "summary": "Tesla's burgeoning robotaxi network hit a setback in Texas this week.",
+     "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+     "url": "https://www.msn.com/en-us/news/other/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas/ar-AA2jMj9B"
     }
    ],
    "status": "published",
-   "updated": "2026-12-28T20:51:44Z"
+   "updated": "2026-12-31T17:56:30Z"
   },
   {
    "added": "2026-12-14T01:56:27Z",
@@ -28994,97 +29011,78 @@
     ]
    },
    "case_id": "SDI-00093",
-   "code_attempts": 9,
+   "code_attempts": 10,
    "coding": {
     "claims": [
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The family's lawyers say Autopilot was activated during the collision.",
-      "quote": "Dr [name] was travelling in the vehicle with Tesla's Autopilot system activated.",
-      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443",
+      "paraphrase": "The complaint alleges that Autopilot was engaged when the truck crossed the Tesla’s path.",
+      "quote": "The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/",
       "topic": "automation_engaged"
      },
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The family's lawyers allege the system detected the truck but did not brake or steer away.",
-      "quote": "Despite detecting the potential danger, the system did not apply the brakes or steer the car away.",
-      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443",
-      "topic": "automation_performance"
-     },
-     {
-      "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "An attorney for the plaintiffs said the car could have warned, braked, or steered away but did not.",
-      "quote": "had every chance to warn him, brake, or steer away, and it did nothing.",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims",
+      "paraphrase": "The lawsuit alleges that the car did not warn or brake, and did not steer to avoid the collision.",
+      "quote": "The lawsuit then alleges the car did not warn the driver, did not brake and did not steer to avoid the collision.",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/",
       "topic": "automation_performance"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-29T18:04:21Z",
+    "coded_at": "2026-12-31T17:56:17Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "civil_litigation": {
-      "quote": "The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court, adds Tesla as a defendant.",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "has filed a lawsuit against Tesla over the fatal accident.",
+      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "collision_with": {
-      "quote": "A 2016 Volvo VNL semitruck entered the intersection in his path.",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "a crossing semi-trailer 11.2 seconds before impact",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "coverage_stage": {
-      "quote": "The amended complaint, filed Dec. 21, 2026, in Will County Circuit Court, adds Tesla as a defendant.",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "A wrongful-death lawsuit in Illinois claims",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "driver_seat_occupied": {
-      "quote": "His hands were also on the steering wheel",
-      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
+      "quote": "was driving a Tesla Model 3.",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "engagement_claimed_by": {
-      "quote": "The family's lawyers claim that the vehicle's Autopilot system detected a truck 11 seconds before the collision",
-      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
+      "quote": "The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "engagement_status": {
       "quote": "The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged",
       "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "fatalities": {
-      "quote": "The car went underneath the truck's trailer, its roof was torn off and Dr [name] died at the scene.",
+      "quote": "following his death in a car crash in the US state of Illinois.",
       "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "incident_date": {
-      "quote": "The collision happened on May 15, 2025, on U.S. 67 near Monmouth.",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "Reports place the crash on May 15, 2025",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "incident_type": {
-      "quote": "A 2016 Volvo VNL semitruck entered the intersection in his path.",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "the car struck the trailer at highway speed.",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "location_city": {
-      "quote": "on U.S. 67 near Monmouth",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
+      "quote": "near Monmouth, Illinois.",
+      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
      "location_country": {
       "quote": "in the US state of Illinois",
       "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "location_state_region": {
-      "quote": "on U.S. 67 near Monmouth, Illinois",
+      "quote": "near Monmouth, Illinois.",
       "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      },
-     "persons_harmed": {
-      "quote": "Dr [name] died at the scene.",
-      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
-     },
-     "regulator_involved": {
-      "quote": "NHTSA says it's in contact with Tesla and police",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
-     },
-     "road_type": {
-      "quote": "on U.S. 67 near Monmouth",
-      "source_url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
-     },
      "system_named": {
-      "quote": "with Tesla's Autopilot system activated",
+      "quote": "with Tesla's Autopilot system activated.",
       "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
      },
      "vehicle_make": {
@@ -29096,13 +29094,9 @@
       "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
      }
     },
-    "narrative": "The reports say a Tesla Model 3 collided with a crossing semitruck on U.S. 67 near Monmouth, Illinois, on May 15, 2025; the driver died. The family's lawyers allege Autopilot was engaged and that the system detected the truck but did not warn or steer the car away. Tesla was added as a defendant in an amended lawsuit; the allegations have not been tested in court.",
+    "narrative": "The reports describe a May 15, 2025 crash near Monmouth, Illinois, in which a Tesla Model 3 went beneath a semi-trailer and the driver died. The lawsuit alleges Autopilot was engaged and that the car detected the truck but did not warn or act to avoid the collision. The reports state that these details are allegations, not findings by a court.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
-     {
-      "basis": "full_text",
-      "url": "https://www.newsbreak.com/nerdy-digest-325136183/5091243781219-tesla-cameras-saw-a-semitruck-11-2-seconds-before-a-fatal-autopilot-crash-lawsuit-claims"
-     },
      {
       "basis": "full_text",
       "url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
@@ -29110,6 +29104,10 @@
      {
       "basis": "full_text",
       "url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://thedailyrecord.com/2026/12/28/tesla-sued-over-fatal-crash-tied-to-driver-assistance-technology/"
      },
      {
       "basis": "full_text",
@@ -29139,13 +29137,6 @@
      "location_city": "Monmouth",
      "location_country": "United States",
      "location_state_region": "Illinois",
-     "persons_harmed": [
-      "subject_vehicle_driver"
-     ],
-     "regulator_involved": [
-      "nhtsa"
-     ],
-     "road_type": "highway_or_freeway",
      "system_named": [
       "autopilot"
      ],
@@ -30551,10 +30542,19 @@
      "summary": "Monday, December 28th, 2026 — The family of an Illinois physician killed in a May 2025 highway collision has sued Tesla, alleging the automaker's driver-as…",
      "title": "Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure",
      "url": "https://www.newsbreak.com/news/5095597670805-tesla-sued-over-fatal-illinois-crash-allegedly-tied-to-autopilot-detection-failure"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWdDWm5nM2E4cWxKdC01UE9ZOVNWMWxZOXkxeUQ5ZlBSMXVtSzRXQlMzMXdrUl9ScjBJUUplWF9lc2JkemMzTE1CU1ZuQXBrVURETkY3WmtJa2hCSkN1ZGY1MllQUVM3UHoyR2JHQXlOX3hId1g1dmJpRkpfR21JQUZ2WE01Y3ZjNTh3X3owOWJtY19LSFNZdm1qVlZWQW5IY0lvX3J3?oc=5",
+     "published": "2026-12-28T10:01:13Z",
+     "publisher": "Maryland Daily Record",
+     "resolved": true,
+     "summary": "A lawsuit against Tesla alleges its driver-assistance software failed to warn or brake after detecting a semi-truck crossing the car's path.",
+     "title": "Tesla sued over fatal crash tied to driver-assistance technology",
+     "url": "https://thedailyrecord.com/2026/12/28/tesla-sued-over-fatal-crash-tied-to-driver-assistance-technology/"
     }
    ],
    "status": "published",
-   "updated": "2026-12-29T18:04:21Z"
+   "updated": "2026-12-31T17:56:17Z"
   },
   {
    "added": "2026-12-22T17:34:32Z",
@@ -32047,9 +32047,9 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Covers several incidents; not split into cases. The report summarizes crashes involving multiple robotaxi operators and vehicles.",
+   "exclusion_reason": "Covers several incidents; not split into cases. The reports summarize multiple robotaxi crashes and incidents rather than focusing on one event.",
    "headline": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes",
    "headline_publisher": "Yahoo",
    "key": "k627",
@@ -32065,14 +32065,242 @@
      "summary": "Two Zoox autonomous vehicles and a Waymo robotaxi wait at a traffic light on East 12th Street in downtown Austin. The latest federal report includes crashes involving both companies' vehicles. (Jay ...",
      "title": "Avride, Tesla, Waymo and Zoox vehicles among 25 Austin robotaxi crashes",
      "url": "https://www.yahoo.com/news/articles/avride-tesla-waymo-zoox-vehicles-194216478.html"
+    },
+    {
+     "published": "2026-12-30T06:23:00Z",
+     "publisher": "Yahoo",
+     "resolved": true,
+     "summary": "Austin accounted for 25 of 36 Texas robotaxi crashes reported to federal regulators in the four weeks ending Nov. 16.Tesla reported 12 Austin crashes during that period, bringing its citywide total ...",
+     "title": "Avride, Tesla, Waymo, Zoox Report New Crashes to Federal Regulators",
+     "url": "https://www.yahoo.com/news/videos/avride-tesla-waymo-zoox-report-142316029.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmFzem9PM0d0eUtrUnlyRnNXeEp0MTdxdFMtZFhGX2F5ZUg1YlVUa0R0ZEFRdlJPa3hpX3A0TW9vcURSM082d0xQU0N2eUpMVGZwbDgxMHM4dHcyX29zcjN4dk1xM1Q5dWk2OWpDT0RzZC0wTmJtN1JRWlJLeGU2d1hVSmxLS3Mzal9nZ3BIWFVMa3c?oc=5",
+     "published": "2026-12-30T18:30:00Z",
+     "publisher": "EVXL.co",
+     "resolved": true,
+     "summary": "Federal data lists 25 robotaxi crashes in Austin in four weeks: 12 for Tesla, 11 for Waymo. The counts don't show fault or miles driven.",
+     "title": "Tesla and Waymo Account for 23 of Austin's 25 Robotaxi Crash Reports",
+     "url": "https://evxl.co/2026/12/30/austin-robotaxi-crashes-tesla-waymo-avride-zoox-november-2026/"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-30T17:45:48Z"
+   "updated": "2026-12-31T17:55:57Z"
+  },
+  {
+   "added": "2026-12-31T17:55:19Z",
+   "auto": {
+    "location": "Irvine",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The reports cover a general police warning, not a specific incident involving an automated-driving feature.",
+   "headline": "“AI Isn’t Taking the Rap”: Irvine Police Warn Self-Driving Teslas Won’t Save You From a DUI",
+   "headline_publisher": "Gadget Review",
+   "key": "k629",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "The Irvine Police Department is reminding motorists that getting behind the wheel while intoxicated is still illegal, even if their vehicle is equipped with self-driving technology. In a post shared ...",
+   "source_summary_publisher": "KTLA",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEc5MHRoX2FncjFuUXc0SlBQVzFETXhrTmRVQVE5eTJYbDRjVG9iQUk4NlFwVDNoM0RTUEJBcTgzNEFOVmZoX21vek1qU2FFSk9uSlI3ckQtZUdpVmp2UDNJeWQ1OGpsQU9OMlR0TFJEWWNTdTA0M3BwSkZsYTVzb2FKWVR0U21nNm85Sk9fOEZWMW9TWTdDeEwxazZaZW12NVlPdEZUcjMxRWlQOUJ3?oc=5",
+     "published": "2026-12-30T00:43:37Z",
+     "publisher": "New Santa Ana",
+     "resolved": true,
+     "summary": "The Irvine Police Department (IPD) is reminding motorists that self-driving technology is no excuse for getting behind the wheel after drinking alcohol. Even vehicles equipped with sophisticated…",
+     "title": "Irvine Police warn that self-driving cars won’t protect drunk drivers from DUI arrests",
+     "url": "https://newsantaana.com/irvine-police-warn-that-self-driving-cars-wont-protect-drunk-drivers-from-dui-arrests/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalFXYU5iZmNNSkp5ZkJPenJYUzY4bjcwSDFDTHBXTlJwUUlvSEhsaGM0MDVOVjlsR0E5TlFXV21Jekt5RFVTYl84VVhPbVNxcVRvdFE3Sjh6SXU5MFNDaWR0aTVvbVhabkxMXzhXSEtzLXhUc1paazdLQzVQOHBDNGhrUTY1ZmZCSGRMcWJXRkRkclhxRS1yX1duTXFxcE9Wc19FaWZmYmV4Ykliem1icWljU09VcEZOdTNCSnJ30gHDAUFVX3lxTE5CLWhRMTVTek4zeE80a3c0MEdKb3MwaHhxMVZhaWdKN2ZDV3A1OGdtSl9pZ3pWVGJLYXZGYTYySUFDdVREU054bTg0S21hZEo5QnZYektIZWFqajFtOVNOOUV6Q1lveU9hSXc2eFpGa29TbFo4bUl1RW9IY2dQanBpRmhFYldsd0tQN29WcE9mREktSzZQMFlrWXMwcnh5R016aFJBa1RKS3BhRk02cExhWlBYa1pFcnRFQjFLYzhBc3VKQQ?oc=5",
+     "published": "2026-12-30T16:53:16Z",
+     "publisher": "KTLA",
+     "resolved": true,
+     "summary": "The Irvine Police Department is reminding motorists that getting behind the wheel while intoxicated is still illegal, even if their vehicle is equipped with self-driving technology. In a post shared ...",
+     "title": "‘AI isn’t taking the rap for your bar tab’: Irvine police warn against self-driving DUIs",
+     "url": "https://ktla.com/news/orange-county/ai-isnt-taking-the-rap-for-your-bar-tab-irvine-police-warn-against-self-driving-duis/"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVdtWjJmQUJYQ2VkSC13WmhTU2pRWFI5RGViQnJDbTNnclZGMURHX0pnZklKdVB3cUZVQ3llaTVQdnQ1WGRJcXRYb2o5c2gwWHVuVVJKU0N0S01sM1F3SU02NHFjMWxvRHlIVjdjTmVnWkhZemw4NV81cXFnMTM2ZzAzcVFfVVZJM05wU1RIUVFySmZfNlFMbXRHSXJYbkR1cWdQSWpUcTREektiZmNBRnVSSk8tUQ?oc=5",
+     "published": "2026-12-31T15:26:44Z",
+     "publisher": "Gadget Review",
+     "resolved": true,
+     "summary": "Tesla Full Self-Driving requires an alert, sober driver; California DUI laws apply regardless of which vehicle features are active.",
+     "title": "“AI Isn’t Taking the Rap”: Irvine Police Warn Self-Driving Teslas Won’t Save You From a DUI",
+     "url": "https://www.gadgetreview.com/ai-isnt-taking-the-rap-irvine-police-warn-self-driving-teslas-wont-save-you-from-a-dui"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2026-12-31T17:55:25Z"
+  },
+  {
+   "added": "2026-12-31T17:55:19Z",
+   "auto": {
+    "location": "Sacramento",
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": "SDI-00099",
+   "code_attempts": 1,
+   "coding": {
+    "claims": [
+     {
+      "claimant": "witness",
+      "paraphrase": "The person who recorded the footage thought the driver was probably using an automated-driving feature.",
+      "quote": "said the woman was most likely using the car's autonomous driving feature",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/",
+      "topic": "automation_engaged"
+     }
+    ],
+    "codebook_version": "0.1",
+    "coded_at": "2026-12-31T17:55:37Z",
+    "coder": "OpenAI gpt-6-luna",
+    "evidence": {
+     "coverage_stage": {
+      "quote": "A viewer-captured video shows a Tesla driver",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "driver_condition_mentioned": {
+      "quote": "shows a woman seemingly asleep in the driver's seat",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "driver_seat_occupied": {
+      "quote": "the driver's seat",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "engagement_claimed_by": {
+      "quote": "the man who filmed the video said the woman was most likely using the car's autonomous driving feature",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "engagement_status": {
+      "quote": "said the woman was most likely using the car's autonomous driving feature",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "incident_date": {
+      "quote": "on Monday, December 28",
+      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
+     },
+     "incident_type": {
+      "quote": "shows a woman seemingly asleep in the driver's seat",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "location_city": {
+      "quote": "eastbound I-80 in Sacramento",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "location_state_region": {
+      "quote": "Interstate 80 in Sacramento, California",
+      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
+     },
+     "road_type": {
+      "quote": "eastbound I-80",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     "system_named": {
+      "quote": "Tesla’s Full Self-Driving (Supervised) system",
+      "source_url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
+     },
+     "vehicle_make": {
+      "quote": "a Tesla driver traveling eastbound on I-80 in Sacramento",
+      "source_url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
+     }
+    },
+    "narrative": "Reports describe footage of a Tesla traveling eastbound on I-80 in Sacramento on December 28, with the driver appearing to have her eyes closed. The person who recorded it believed an automated-driving feature was in use, but reports say that was not confirmed.",
+    "review_status": "machine-coded, not yet reviewed",
+    "sources_read": [
+     {
+      "basis": "full_text",
+      "url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+     },
+     {
+      "basis": "full_text",
+      "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
+     }
+    ],
+    "text_basis": "full_text",
+    "unsupported_values_removed": 0,
+    "values": {
+     "coverage_stage": "initial_report",
+     "driver_condition_mentioned": [
+      "asleep_or_drowsy"
+     ],
+     "driver_seat_occupied": "yes",
+     "engagement_claimed_by": [
+      "witness"
+     ],
+     "engagement_status": "claimed",
+     "incident_date": "2026-12-28",
+     "incident_type": "driver_asleep_or_absent",
+     "location_city": "Sacramento",
+     "location_state_region": "California",
+     "road_type": "highway_or_freeway",
+     "system_named": [
+      "full_self_driving"
+     ],
+     "vehicle_make": "Tesla"
+    }
+   },
+   "exclusion_reason": null,
+   "headline": "Tesla Driver Appears to Fall Asleep on Sacramento Freeway, Sparking Debate Over Self-Driving Technology",
+   "headline_publisher": "Yahoo Autos",
+   "key": "k632",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": "A motorist traveling along Interstate 80 in Sacramento, California, captured footage of a woman who appeared to be asleep behind the wheel of a moving Tesla. The witness believed the vehicle was operating with its…",
+   "source_summary_publisher": "Yahoo Autos",
+   "sources": [
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcU9SUGpHTjIteHVvZjhEY2ZHdFRRdVdsVXJUSXlTcExOSmNvVXE1R001bW00dER1UVBUdWl2NUc4cEtjSlZZUkZuOE9KNlRVWWZlcTZfWHIzYk8xV2t0S3VEQTZ4UmM3cHdwd3drYWxlZWI4dmt0c2UtZldBUGxJdHNpUUgzMUp1WUQ2T0hXemdZX01rUS05cldCS2hGY3ZE?oc=5",
+     "published": "2026-12-31T12:06:13Z",
+     "publisher": "Yahoo Autos",
+     "resolved": true,
+     "summary": "A motorist traveling along Interstate 80 in Sacramento, California, captured footage of a woman who appeared to be asleep behind the wheel of a moving Tesla. The witness believed the vehicle was operating with its…",
+     "title": "Tesla Driver Appears to Fall Asleep on Sacramento Freeway, Sparking Debate Over Self-Driving Technology",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjFyNGszYnd1T0JBOGpGOFpUVm1oYmt4NUVrWGwwMGdhM1ZTVzRScmZuc0VsNWhRWkh0OTdsRU10b2VXQ3dUb1RSYlJhN3FMbkdqYWdCcW1SU1BROWp6d0ltR3daSHZiUEkxSTFQZk5xblRTd2NXZlhEUmxIdk9JTTM2bXJFejZOQ2pFQzJRb2l2cURIZXdV?oc=5",
+     "published": "2026-12-30T19:07:51Z",
+     "publisher": "Gadget Review",
+     "resolved": true,
+     "summary": "Tesla Full Self-Driving requires constant driver supervision, and California law holds the person behind the wheel legally responsible regardless of the system name.",
+     "title": "Tesla Driver Appears Asleep on I-80, Raising Questions About FSD",
+     "url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
+    },
+    {
+     "feed_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlA2c2dqcHE0RG1uc1NLUVNJZE1BOGt3ZUltZnZwSFJxM2FZXzlNQkdTNDZ2ZTdsakttZjhnOElvMVFZWmVvWDRqQWprWUdFLWRHLVJ0eVhUSkNkc0tvWjlmSm0yQmJJRXI4cDQtTFJmNDhsUGRfLU9DMy02NUItVVpIcVR1YWNtbGJNeEhNVFJNblFiSmItaWlxY1B4c3FsTjVyTGlzU2hLdw?oc=5",
+     "published": "2026-12-30T19:56:16Z",
+     "publisher": "Hoodline",
+     "resolved": true,
+     "summary": "A Tesla driver was caught on camera appearing to sleep while cruising down I-80 in Sacramento.",
+     "title": "Sacramento Tesla Driver Filmed Asleep on I-80 as Self-Driving Scrutiny Grows",
+     "url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+    }
+   ],
+   "status": "published",
+   "updated": "2026-12-31T17:55:37Z"
   }
  ],
- "next_id": 99,
- "next_key": 628,
+ "next_id": 100,
+ "next_key": 633,
  "retired": [
   {
    "case_id": "SDI-00061",
