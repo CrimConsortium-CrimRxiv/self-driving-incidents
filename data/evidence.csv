@@ -1,16 +1,16 @@
 case_id,variable,value,quote,source_url
-SDI-00099,incident_date,2026-12-28,"on Monday, December 28",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
+SDI-00099,incident_date,2026-12-28,"On December 28, 2026",https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
 SDI-00099,incident_type,driver_asleep_or_absent,shows a woman seemingly asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
-SDI-00099,vehicle_make,Tesla,a Tesla driver traveling eastbound on I-80 in Sacramento,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
-SDI-00099,location_city,Sacramento,eastbound I-80 in Sacramento,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
-SDI-00099,location_state_region,California,"Interstate 80 in Sacramento, California",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
-SDI-00099,road_type,highway_or_freeway,eastbound I-80,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
-SDI-00099,system_named,full_self_driving,Tesla’s Full Self-Driving (Supervised) system,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
+SDI-00099,vehicle_make,Tesla,a Tesla driver traveling eastbound on I-80,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
+SDI-00099,location_city,Sacramento,in Sacramento,https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
+SDI-00099,location_state_region,California,"Sacramento, California",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
+SDI-00099,road_type,highway_or_freeway,eastbound I-80,https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html
+SDI-00099,system_named,full_self_driving,Full Self-Driving (Supervised) system,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
 SDI-00099,engagement_status,claimed,said the woman was most likely using the car's autonomous driving feature,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
 SDI-00099,engagement_claimed_by,witness,the man who filmed the video said the woman was most likely using the car's autonomous driving feature,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
-SDI-00099,driver_seat_occupied,yes,the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
-SDI-00099,driver_condition_mentioned,asleep_or_drowsy,shows a woman seemingly asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
-SDI-00099,coverage_stage,initial_report,A viewer-captured video shows a Tesla driver,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,driver_seat_occupied,yes,asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,driver_condition_mentioned,asleep_or_drowsy,a woman seemingly asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
+SDI-00099,coverage_stage,initial_report,The clip was shared with KRON4,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
 SDI-00098,incident_type,collision,Texas Crash,https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/
 SDI-00098,vehicle_make,Tesla,Tesla Cybercab,https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/
 SDI-00098,vehicle_model,Cybercab,Tesla Cybercab,https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/
@@ -1205,30 +1205,29 @@ SDI-00001,injuries,0,There were no injuries in the crash,https://finance.yahoo.c
 SDI-00001,police_action,investigating,"Washington State Patrol, the agency leading the investigation",https://finance.yahoo.com/news/tesla-autopilot-mode-crashes-parked-164900047.html
 SDI-00001,coverage_stage,initial_report,Authorities in Washington state are investigating a crash involving a Tesla vehicle,https://finance.yahoo.com/news/tesla-autopilot-mode-crashes-parked-164900047.html
 SDI-00005,incident_date,2019-04-25,"The crash happened on April 25, 2019, in Key Largo.",https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
-SDI-00005,incident_type,collision,the car ran a stop sign and a flashing red light at roughly 62 mph and struck a parked Chevrolet Tahoe,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
-SDI-00005,collision_with,passenger_vehicle,struck a parked Chevrolet Tahoe,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
+SDI-00005,incident_type,collision,The car ran a stop sign and a flashing red light at roughly 62 mph and struck a parked Chevrolet Tahoe.,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
+SDI-00005,collision_with,passenger_vehicle,struck a parked Chevrolet Tahoe.,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
 SDI-00005,vehicle_make,Tesla,a 2019 Model S with Autopilot engaged,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
 SDI-00005,vehicle_model,Model S,a 2019 Model S with Autopilot engaged,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
 SDI-00005,vehicle_model_year,2019,a 2019 Model S with Autopilot engaged,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
 SDI-00005,location_city,Key Largo,"The crash happened on April 25, 2019, in Key Largo.",https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
-SDI-00005,location_state_region,Florida,"in Key Largo, Florida.",https://electrek.co/2026/02/20/tesla-has-to-pay-historical-243-million-judgement-over-autopilot-crash-judge-says/
-SDI-00005,location_country,United States,The U.S. Court of Appeals for the Eleventh Circuit,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,road_type,intersection,continued toward a T-intersection,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,location_state_region,Florida,"The crash happened on April 25, 2019, in Key Largo.",https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
+SDI-00005,location_country,United States,"in Key Largo, Florida.",https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7
+SDI-00005,road_type,intersection,"continued toward a T-intersection, passed through a stop sign",https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
 SDI-00005,time_of_day,night,shortly after 9 p.m.,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,system_named,autopilot,with Autopilot engaged,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
-SDI-00005,engagement_status,claimed,"I've been using cruise control,"" he said, meaning Autopilot.",https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7
-SDI-00005,engagement_claimed_by,driver,"I've been using cruise control,"" he said, meaning Autopilot.",https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7
-SDI-00005,driver_seat_occupied,yes,[name] was driving a 2019 Model S,https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
-SDI-00005,driver_condition_mentioned,distracted; not_supervising,when he dropped his cellphone and looked down to retrieve it,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,fatalities,1,"[name], 22, was killed.",https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
-SDI-00005,injuries,1,"Her boyfriend, [name], was severely injured.",https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/
+SDI-00005,system_named,autopilot,"With Autopilot engaged, the vehicle continued toward a T-intersection",https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,engagement_status,disputed,Tesla contends that the autopilot feature was not fully activated at the time of the crash,https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial
+SDI-00005,engagement_claimed_by,driver,"I've been using cruise control,” he said, meaning Autopilot.",https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7
+SDI-00005,driver_seat_occupied,yes,[name] was driving his 2019 Tesla Model S on Card Sound Road near Key Largo,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,driver_condition_mentioned,distracted,he dropped his cellphone and looked down to retrieve it.,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,fatalities,1,The collision killed 22-year-old [name],https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,injuries,1,"seriously injured her boyfriend, [name].",https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
 SDI-00005,persons_harmed,pedestrian,"The impact sent the Tahoe into [name] and [name], who were standing nearby.",https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,police_action,citation_issued,[name] was cited for careless driving following the fatal crash.,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,criminal_charges,careless driving,[name] was cited for careless driving following the fatal crash.,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,police_action,citation_issued,was cited for careless driving following the fatal crash.,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
 SDI-00005,criminal_case_stage,plea,He pleaded no contest in January 2020,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
 SDI-00005,civil_litigation,verdict_for_plaintiff,A federal jury found Tesla 33% responsible for the crash in August 2025,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,responsibility_attributed_to,driver; automation_or_manufacturer,A federal jury found Tesla 33% responsible for the crash in August 2025,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
-SDI-00005,coverage_stage,legal_proceeding,Tesla's latest filing asks the appeals court to overturn the verdict entirely,https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,responsibility_attributed_to,driver; automation_or_manufacturer,"A federal jury found Tesla 33% responsible for the crash in August 2025, assigning the remaining 67% to driver [name].",https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html
+SDI-00005,coverage_stage,legal_proceeding,"The trial, set to begin today in Miami",https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial
 SDI-00081,incident_date,2018-05-11,The accident happened May 11 in the Salt Lake City suburb of South Jordan.,https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html
 SDI-00081,incident_type,collision,A Utah driver who slammed her Tesla into a stopped firetruck at a red light,https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html
 SDI-00081,collision_with,emergency_or_police_vehicle,slammed her Tesla into a stopped firetruck,https://www.hjnews.com/news/regional/utah-driver-sues-tesla-after-crashing-in-autopilot-mode/article_985d7fc2-bbaa-5136-a2d0-26719d401ba5.html

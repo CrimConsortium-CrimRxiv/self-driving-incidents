@@ -1696,40 +1696,40 @@
     ]
    },
    "case_id": "SDI-00005",
-   "code_attempts": 3,
+   "code_attempts": 4,
    "coding": {
     "claims": [
      {
       "claimant": "driver",
-      "paraphrase": "The driver told officers he had been using Autopilot.",
-      "quote": "I've been using cruise control,\" he said, meaning Autopilot.",
+      "paraphrase": "The driver said he had been using Autopilot, referring to it as cruise control.",
+      "quote": "I've been using cruise control,” he said, meaning Autopilot.",
       "source_url": "https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7",
       "topic": "automation_engaged"
      },
      {
-      "claimant": "news_outlet",
-      "paraphrase": "The driver looked down to retrieve a dropped phone before the crash.",
-      "quote": "when he dropped his cellphone and looked down to retrieve it",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html",
-      "topic": "driver_behavior"
+      "claimant": "manufacturer",
+      "paraphrase": "Tesla contended that Autopilot was not fully activated and attributed the crash to a distracted driver.",
+      "quote": "Tesla contends that the autopilot feature was not fully activated at the time of the crash",
+      "source_url": "https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial",
+      "topic": "automation_not_engaged"
      },
      {
       "claimant": "plaintiff_or_plaintiff_lawyer",
-      "paraphrase": "The plaintiffs argued that Tesla encouraged excessive trust in Autopilot and did not provide adequate safeguards.",
-      "quote": "The plaintiffs argue that the company encouraged excessive trust in Autopilot while failing to implement adequate safeguards.",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html",
-      "topic": "cause_or_responsibility"
+      "paraphrase": "The plaintiffs said the system detected the parked vehicle and a person but did not warn the driver or brake.",
+      "quote": "the autopilot system recognized the presence of the parked car and at least one person, but didn't activate its breaks or alert the driver to the obstacles.",
+      "source_url": "https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial",
+      "topic": "automation_performance"
      },
      {
       "claimant": "court_or_jury",
-      "paraphrase": "The jury found Tesla partly responsible for the crash.",
-      "quote": "A federal jury found Tesla 33% responsible for the crash in August 2025",
+      "paraphrase": "The jury assigned 33% of responsibility to Tesla and 67% to the driver.",
+      "quote": "A federal jury found Tesla 33% responsible for the crash in August 2025, assigning the remaining 67% to driver [name].",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html",
       "topic": "cause_or_responsibility"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-22T17:37:24Z",
+    "coded_at": "2027-01-01T18:15:31Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "civil_litigation": {
@@ -1737,84 +1737,80 @@
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "collision_with": {
-      "quote": "struck a parked Chevrolet Tahoe",
+      "quote": "struck a parked Chevrolet Tahoe.",
       "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
      },
      "coverage_stage": {
-      "quote": "Tesla's latest filing asks the appeals court to overturn the verdict entirely",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
+      "quote": "The trial, set to begin today in Miami",
+      "source_url": "https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial"
      },
      "criminal_case_stage": {
       "quote": "He pleaded no contest in January 2020",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
-     "criminal_charges": {
-      "quote": "[name] was cited for careless driving following the fatal crash.",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
-     },
      "driver_condition_mentioned": {
-      "quote": "when he dropped his cellphone and looked down to retrieve it",
+      "quote": "he dropped his cellphone and looked down to retrieve it.",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "driver_seat_occupied": {
-      "quote": "[name] was driving a 2019 Model S",
-      "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
+      "quote": "[name] was driving his 2019 Tesla Model S on Card Sound Road near Key Largo",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "engagement_claimed_by": {
-      "quote": "I've been using cruise control,\" he said, meaning Autopilot.",
+      "quote": "I've been using cruise control,” he said, meaning Autopilot.",
       "source_url": "https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7"
      },
      "engagement_status": {
-      "quote": "I've been using cruise control,\" he said, meaning Autopilot.",
-      "source_url": "https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7"
+      "quote": "Tesla contends that the autopilot feature was not fully activated at the time of the crash",
+      "source_url": "https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial"
      },
      "fatalities": {
-      "quote": "[name], 22, was killed.",
-      "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
+      "quote": "The collision killed 22-year-old [name]",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "incident_date": {
       "quote": "The crash happened on April 25, 2019, in Key Largo.",
       "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
      },
      "incident_type": {
-      "quote": "the car ran a stop sign and a flashing red light at roughly 62 mph and struck a parked Chevrolet Tahoe",
+      "quote": "The car ran a stop sign and a flashing red light at roughly 62 mph and struck a parked Chevrolet Tahoe.",
       "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
      },
      "injuries": {
-      "quote": "Her boyfriend, [name], was severely injured.",
-      "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
+      "quote": "seriously injured her boyfriend, [name].",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "location_city": {
       "quote": "The crash happened on April 25, 2019, in Key Largo.",
       "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
      },
      "location_country": {
-      "quote": "The U.S. Court of Appeals for the Eleventh Circuit",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
+      "quote": "in Key Largo, Florida.",
+      "source_url": "https://www.businessinsider.com/tesla-autopilot-failure-fatal-crash-missing-data-2026-7"
      },
      "location_state_region": {
-      "quote": "in Key Largo, Florida.",
-      "source_url": "https://electrek.co/2026/02/20/tesla-has-to-pay-historical-243-million-judgement-over-autopilot-crash-judge-says/"
+      "quote": "The crash happened on April 25, 2019, in Key Largo.",
+      "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
      },
      "persons_harmed": {
       "quote": "The impact sent the Tahoe into [name] and [name], who were standing nearby.",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "police_action": {
-      "quote": "[name] was cited for careless driving following the fatal crash.",
+      "quote": "was cited for careless driving following the fatal crash.",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "responsibility_attributed_to": {
-      "quote": "A federal jury found Tesla 33% responsible for the crash in August 2025",
+      "quote": "A federal jury found Tesla 33% responsible for the crash in August 2025, assigning the remaining 67% to driver [name].",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "road_type": {
-      "quote": "continued toward a T-intersection",
+      "quote": "continued toward a T-intersection, passed through a stop sign",
       "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "system_named": {
-      "quote": "with Autopilot engaged",
-      "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
+      "quote": "With Autopilot engaged, the vehicle continued toward a T-intersection",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      "time_of_day": {
       "quote": "shortly after 9 p.m.",
@@ -1833,7 +1829,7 @@
       "source_url": "https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/"
      }
     },
-    "narrative": "Reports describe a Tesla Model S with Autopilot engaged running a stop sign and striking a parked Chevrolet Tahoe at a Key Largo intersection on April 25, 2019. The impact sent the Tahoe into two people standing nearby, killing one and seriously injuring the other. The driver said he had been using Autopilot; Tesla argued driver distraction caused the crash, while the plaintiffs argued the company encouraged excessive trust in the system. A jury found Tesla partly responsible, and the judgment remains under appeal.",
+    "narrative": "On April 25, 2019, a Tesla Model S struck a parked Chevrolet Tahoe near a T-intersection in Key Largo. The collision killed one person and injured another who were standing nearby. The driver said he had been using Autopilot, while Tesla later argued that the feature was not fully activated and that the driver caused the crash. A jury found Tesla partly responsible, and later reports describe continued legal proceedings.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -1850,15 +1846,15 @@
      },
      {
       "basis": "full_text",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-said-fatal-autopilot-crash-113000478.html"
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
      },
      {
       "basis": "full_text",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-challenges-243-million-florida-121351394.html"
+      "url": "https://mashable.com/article/tesla-autonomous-vehicle-death-jury-trial"
      }
     ],
     "text_basis": "full_text",
-    "unsupported_values_removed": 1,
+    "unsupported_values_removed": 0,
     "values": {
      "civil_litigation": "verdict_for_plaintiff",
      "collision_with": [
@@ -1866,16 +1862,14 @@
      ],
      "coverage_stage": "legal_proceeding",
      "criminal_case_stage": "plea",
-     "criminal_charges": "careless driving",
      "driver_condition_mentioned": [
-      "distracted",
-      "not_supervising"
+      "distracted"
      ],
      "driver_seat_occupied": "yes",
      "engagement_claimed_by": [
       "driver"
      ],
-     "engagement_status": "claimed",
+     "engagement_status": "disputed",
      "fatalities": 1,
      "incident_date": "2019-04-25",
      "incident_type": "collision",
@@ -1906,7 +1900,7 @@
    "headline_publisher": "Yahoo Finance",
    "key": "k10",
    "maker": "Tesla",
-   "needs_coding": true,
+   "needs_coding": false,
    "source_summary": "\"Tesla has been denying any responsibility for this crash since the day it happened, through litigation, through trial and even after we got the verdict,\" said plaintiff's attorney Adam Boumel, co-founder of Poses Boumel.",
    "source_summary_publisher": "Law.com",
    "sources": [
@@ -2081,7 +2075,7 @@
     }
    ],
    "status": "published",
-   "updated": "2026-12-31T17:55:55Z"
+   "updated": "2027-01-01T18:15:31Z"
   },
   {
    "added": "2026-11-22T17:09:35Z",
@@ -32010,11 +32004,11 @@
     ]
    },
    "case_id": null,
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": null,
-   "exclusion_reason": "Not about one identifiable incident. The report covers planned FSD trials and a product rollout, not a specific incident.",
-   "headline": "Tesla says FSD is headed for Saudi Arabia as trials begin",
-   "headline_publisher": "Drive Tesla Canada",
+   "exclusion_reason": "Not about one identifiable incident. The reports cover FSD trials and a planned launch, not a specific incident.",
+   "headline": "Tesla Says FSD Is Coming Soon to Saudi Arabia as Riyadh Trials Begin",
+   "headline_publisher": "EVXL.co",
    "key": "k626",
    "maker": "Tesla",
    "needs_coding": false,
@@ -32029,10 +32023,18 @@
      "summary": "Tesla is preparing to launch FSD (Supervised) in Saudi Arabia as supervised trials begin in Riyadh, with subscriptions priced at SAR 419 per month.",
      "title": "Tesla says FSD is headed for Saudi Arabia as trials begin",
      "url": "https://driveteslacanada.ca/news/tesla-fsd-supervised-saudi-arabia/"
+    },
+    {
+     "published": "2026-12-29T18:00:00Z",
+     "publisher": "EVXL.co",
+     "resolved": false,
+     "summary": "",
+     "title": "Tesla Says FSD Is Coming Soon to Saudi Arabia as Riyadh Trials Begin",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmd1T3gtMk5lSkpCb2RueFBTZW0zUDhhRzhaYm93Mk9xVmgyRV9jSkY4TGExSF9uSnhkY2VUR1M2NGw4TEJLLVhXMkZGa0ZSaHZXdVF5cENoTlMyTWxVWEhzTTZxVGc5a2wxVUQ0bGEzaUd4b2w5bVRjSGFqX2s1ZUVscC1UcUVlaGxsZUxkbi01a3BFZjJz?oc=5"
     }
    ],
    "status": "excluded",
-   "updated": "2026-12-29T18:03:54Z"
+   "updated": "2027-01-01T18:15:37Z"
   },
   {
    "added": "2026-12-30T17:45:44Z",
@@ -32155,31 +32157,38 @@
     ]
    },
    "case_id": "SDI-00099",
-   "code_attempts": 1,
+   "code_attempts": 2,
    "coding": {
     "claims": [
      {
       "claimant": "witness",
-      "paraphrase": "The person who recorded the footage thought the driver was probably using an automated-driving feature.",
+      "paraphrase": "The person who filmed the video believed the driver was probably using an automated-driving feature.",
       "quote": "said the woman was most likely using the car's autonomous driving feature",
       "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/",
       "topic": "automation_engaged"
+     },
+     {
+      "claimant": "witness",
+      "paraphrase": "The footage appeared to show the driver with her eyes closed for an extended stretch.",
+      "quote": "shows a woman seemingly asleep in the driver's seat",
+      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/",
+      "topic": "driver_behavior"
      }
     ],
     "codebook_version": "0.1",
-    "coded_at": "2026-12-31T17:55:37Z",
+    "coded_at": "2027-01-01T18:15:06Z",
     "coder": "OpenAI gpt-6-luna",
     "evidence": {
      "coverage_stage": {
-      "quote": "A viewer-captured video shows a Tesla driver",
+      "quote": "The clip was shared with KRON4",
       "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
      },
      "driver_condition_mentioned": {
-      "quote": "shows a woman seemingly asleep in the driver's seat",
+      "quote": "a woman seemingly asleep in the driver's seat",
       "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
      },
      "driver_seat_occupied": {
-      "quote": "the driver's seat",
+      "quote": "asleep in the driver's seat",
       "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
      },
      "engagement_claimed_by": {
@@ -32191,35 +32200,35 @@
       "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
      },
      "incident_date": {
-      "quote": "on Monday, December 28",
-      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
+      "quote": "On December 28, 2026",
+      "source_url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
      },
      "incident_type": {
       "quote": "shows a woman seemingly asleep in the driver's seat",
       "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
      },
      "location_city": {
-      "quote": "eastbound I-80 in Sacramento",
-      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+      "quote": "in Sacramento",
+      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
      },
      "location_state_region": {
-      "quote": "Interstate 80 in Sacramento, California",
+      "quote": "Sacramento, California",
       "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
      },
      "road_type": {
       "quote": "eastbound I-80",
-      "source_url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+      "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
      },
      "system_named": {
-      "quote": "Tesla’s Full Self-Driving (Supervised) system",
+      "quote": "Full Self-Driving (Supervised) system",
       "source_url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
      },
      "vehicle_make": {
-      "quote": "a Tesla driver traveling eastbound on I-80 in Sacramento",
+      "quote": "a Tesla driver traveling eastbound on I-80",
       "source_url": "https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd"
      }
     },
-    "narrative": "Reports describe footage of a Tesla traveling eastbound on I-80 in Sacramento on December 28, with the driver appearing to have her eyes closed. The person who recorded it believed an automated-driving feature was in use, but reports say that was not confirmed.",
+    "narrative": "A video recorded on eastbound I-80 in Sacramento on December 28, 2026, appeared to show a woman with her eyes closed while driving a Tesla. The person who filmed it believed an automated-driving feature was in use, but the reports say that has not been confirmed. One report says no official investigation or citation connected to this incident had been reported.",
     "review_status": "machine-coded, not yet reviewed",
     "sources_read": [
      {
@@ -32233,6 +32242,14 @@
      {
       "basis": "full_text",
       "url": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html"
+     },
+     {
+      "basis": "headline",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX19ibkYyR3FTaUc3YXFQb1N0c0xkNDRZZWRHVWtlR1RmYlp3N0VSZ1l6bkJOUkRYTU5FYTdZdzFOTE94OXZ1OElkM1BnVHRZM1doX1ptSjJVRlpHalRMbHZoVVV0UllHQ0ozWHVyaXU4TmRDMkM5ZW1kaFl0Y2pQdXpWd0M2MWZwTHFBU3FGLUszcjNGY1FFNTlTTTBnVW9jdng3aWlEbzAwM0ZKZGZocU03VGNwRklkWXV3bWR4NGUwdERzWE5iLWZaRG1jUUg3TmdUUUg5Sm9QZjcxb0h3anFCY3BDRzlHaHZjWmRFVDZsdVpDbWp6SXhneTdXLUFPbEE?oc=5"
+     },
+     {
+      "basis": "headline",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzZHZnJHbFBobTFvdUpqRkFNeFo1Smp5bTZXRy1keHZCdU9vU0NheFNRZ0djNzF6WkI2ZVQxYmNDNWt1ZXRVaHZ4OUtMRGgtTnhXZWhhTHVCT1VMZm9tdDQ2cTBOUUVfTlBqZks0Z3BIbnBtSm1UOF9hUkdMT1NGT210NDhIdUR2d19adEJxcVJUS3dsb1d0TXBhTXVmVmV2a0NBZkg5djVDTkljTDR6Z3hhNlFFalQ5NWtN?oc=5"
      }
     ],
     "text_basis": "full_text",
@@ -32293,14 +32310,110 @@
      "summary": "A Tesla driver was caught on camera appearing to sleep while cruising down I-80 in Sacramento.",
      "title": "Sacramento Tesla Driver Filmed Asleep on I-80 as Self-Driving Scrutiny Grows",
      "url": "https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/"
+    },
+    {
+     "published": "2026-12-31T12:06:13Z",
+     "publisher": "AOL.com",
+     "resolved": false,
+     "summary": "",
+     "title": "Tesla Driver Appears to Fall Asleep on Sacramento Freeway, Sparking Debate Over Self-Driving Technology",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUxWT3BxcGdpc0tkOUVmVEJXSFE1SXU4WnllbktIa1BZcVM2MVR6QWdlVlJrMnljb1RYZ3BCZGZqNVVvNEpRM1EyQ3hXMS02QWZ0SjYwVVV2Q09TOTc1RGJJcmJNcjl6UUpQTFdZSVRGVG1rN29VV2FzbDU4RmpiWS1n?oc=5"
+    },
+    {
+     "published": "2026-12-31T12:40:18Z",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "resolved": false,
+     "summary": "",
+     "title": "Tesla Driver Appears to Fall Asleep on Sacramento Freeway, Sparking Debate Over Self-Driving Technology",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX19ibkYyR3FTaUc3YXFQb1N0c0xkNDRZZWRHVWtlR1RmYlp3N0VSZ1l6bkJOUkRYTU5FYTdZdzFOTE94OXZ1OElkM1BnVHRZM1doX1ptSjJVRlpHalRMbHZoVVV0UllHQ0ozWHVyaXU4TmRDMkM5ZW1kaFl0Y2pQdXpWd0M2MWZwTHFBU3FGLUszcjNGY1FFNTlTTTBnVW9jdng3aWlEbzAwM0ZKZGZocU03VGNwRklkWXV3bWR4NGUwdERzWE5iLWZaRG1jUUg3TmdUUUg5Sm9QZjcxb0h3anFCY3BDRzlHaHZjWmRFVDZsdVpDbWp6SXhneTdXLUFPbEE?oc=5"
+    },
+    {
+     "published": "2027-01-01T02:21:00Z",
+     "publisher": "CBS News",
+     "resolved": false,
+     "summary": "",
+     "title": "Woman appears to be asleep behind wheel of self-driving Tesla near Sacramento",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzZHZnJHbFBobTFvdUpqRkFNeFo1Smp5bTZXRy1keHZCdU9vU0NheFNRZ0djNzF6WkI2ZVQxYmNDNWt1ZXRVaHZ4OUtMRGgtTnhXZWhhTHVCT1VMZm9tdDQ2cTBOUUVfTlBqZks0Z3BIbnBtSm1UOF9hUkdMT1NGT210NDhIdUR2d19adEJxcVJUS3dsb1d0TXBhTXVmVmV2a0NBZkg5djVDTkljTDR6Z3hhNlFFalQ5NWtN?oc=5"
     }
    ],
    "status": "published",
-   "updated": "2026-12-31T17:55:37Z"
+   "updated": "2027-01-01T18:15:06Z"
+  },
+  {
+   "added": "2027-01-01T18:14:46Z",
+   "auto": {
+    "location": null,
+    "model": null,
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The post describes an FSD near-miss but gives no particular place or time to identify the event.",
+   "headline": "🇺🇸 HOLY SHIT 🤯 Tesla's FSD narrowly avoids a devastating highway pileup in one of the most INSANE demonstrations of autonomous driving yet. The system detects a crash unfolding to its right, slams on the brakes and simultaneously swerves left, squeezi",
+   "headline_publisher": "X",
+   "key": "k633",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "published": "2026-12-26T00:45:00Z",
+     "publisher": "X",
+     "resolved": false,
+     "summary": "",
+     "title": "🇺🇸 HOLY SHIT 🤯 Tesla's FSD narrowly avoids a devastating highway pileup in one of the most INSANE demonstrations of autonomous driving yet. The system detects a crash unfolding to its right, slams on the brakes and simultaneously swerves left, squeezi",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0dUdNY2o5R24td3hNMmRLaW8zXzl3RXVZR3pVeDdSSnI4MkliOEJaYXdBeldXYWJpemJKUF9ZRHpBSzFibEN0YTBlMDZyOHJ6VmR1bkwxYnFfWFN4MjNiYW1B?oc=5"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2027-01-01T18:14:56Z"
+  },
+  {
+   "added": "2027-01-01T18:14:46Z",
+   "auto": {
+    "location": "Austin",
+    "model": "Tesla Robotaxi",
+    "tags": [
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "case_id": null,
+   "code_attempts": 1,
+   "coding": null,
+   "exclusion_reason": "Not about one identifiable incident. The headline concerns a Robotaxi service-area expansion and gives too little information to identify or assess a specific crash.",
+   "headline": "Tesla Robotaxi Expansion Stalls After Texas Crash Splits Austin Service Area",
+   "headline_publisher": "scanx.trade",
+   "key": "k634",
+   "maker": "Tesla",
+   "needs_coding": false,
+   "source_summary": null,
+   "source_summary_publisher": null,
+   "sources": [
+    {
+     "published": "2026-12-28T18:47:03Z",
+     "publisher": "scanx.trade",
+     "resolved": false,
+     "summary": "",
+     "title": "Tesla Robotaxi Expansion Stalls After Texas Crash Splits Austin Service Area",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzVKM1dTd0pscGtraHV1cTM1NE1fSFdacjRtb05zWHlpRXpyWDU0V0lzX250Z1RiQlRUTUFEVEt0WGFFRFptNVhtRWQzOGQyMkJxdng3VWpfd1dqRTdvd3RVZVhtV25pWWlTLWVSZ01NTVdSSHpod1U0bzUyTkYtck1ucUprMVYxbVo2SHFXOURGMkRTNUNtY2NPWHcxdmhBTkxKOWF3V3BOdWpMUlNrMVFQR0hLbWc?oc=5"
+    }
+   ],
+   "status": "excluded",
+   "updated": "2027-01-01T18:14:52Z"
   }
  ],
  "next_id": 100,
- "next_key": 633,
+ "next_key": 635,
  "retired": [
   {
    "case_id": "SDI-00061",
