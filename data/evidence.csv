@@ -1,4 +1,14 @@
 case_id,variable,value,quote,source_url
+SDI-00100,incident_type,collision,hit the gold-coloured Cybercab head-on,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,collision_with,passenger_vehicle,a blue Tesla Model Y crossed the median and hit the gold-coloured Cybercab head-on,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,vehicle_make,Tesla,Tesla's Cybercab has been involved in a serious crash,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,vehicle_model,Cybercab,the gold-coloured Cybercab head-on,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,location_state_region,Nevada,during a snowstorm in the US state of Nevada,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,location_country,United States,in the US state of Nevada,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,system_named,robotaxi_or_driverless_service,the self-driving robotaxi,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,engagement_status,under_investigation,Whether the Cybercab was driving autonomously at the time is still unclear.,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,injuries,1,The test driver suffered a broken nose and other minor injuries.,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
+SDI-00100,coverage_stage,initial_report,"According to initial findings, a blue Tesla Model Y crossed the median",https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4
 SDI-00099,incident_date,2026-12-28,"On December 28, 2026",https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
 SDI-00099,incident_type,driver_asleep_or_absent,shows a woman seemingly asleep in the driver's seat,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/
 SDI-00099,vehicle_make,Tesla,a Tesla driver traveling eastbound on I-80,https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd
@@ -996,21 +1006,23 @@ SDI-00034,injuries,4,The Tesla's driver and three passengers were taken to a hos
 SDI-00034,persons_harmed,subject_vehicle_driver; subject_vehicle_passenger; other_vehicle_occupant,The Tesla's driver and three passengers were taken to a hospital with moderate injuries.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,police_action,investigating,The investigation remains open.,https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-self-driving-software-was-active-in-fatal-stop-sign-crash-44638246
 SDI-00034,coverage_stage,follow_up_investigation,This is part of an ongoing Electrek investigation matching reported crashes to Tesla’s redacted NHTSA data.,https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/
-SDI-00093,incident_date,2025-05-15,"Reports place the crash on May 15, 2025",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,incident_type,collision,the car struck the trailer at highway speed.,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,collision_with,truck_or_bus,a crossing semi-trailer 11.2 seconds before impact,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,incident_date,2025-05-15,"On May 15, 2025",https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
+SDI-00093,incident_type,collision,The car went beneath a semi-trailer,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,collision_with,truck_or_bus,The car went beneath a semi-trailer,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,vehicle_make,Tesla,a Tesla Model 3,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,vehicle_model,Model 3,a Tesla Model 3,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,location_city,Monmouth,"near Monmouth, Illinois.",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,location_city,Monmouth,"on U.S. 67 near Monmouth, Illinois.",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,location_state_region,Illinois,"near Monmouth, Illinois.",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,location_country,United States,in the US state of Illinois,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,system_named,autopilot,with Tesla's Autopilot system activated.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
+SDI-00093,location_country,United States,in the US state of Illinois.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
+SDI-00093,road_type,highway_or_freeway,May 2025 highway collision,https://www.newsbreak.com/news/5095597670805-tesla-sued-over-fatal-illinois-crash-allegedly-tied-to-autopilot-detection-failure
+SDI-00093,system_named,autopilot,while Autopilot was engaged,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,engagement_status,alleged_in_legal_filing,The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00093,engagement_claimed_by,plaintiff_or_plaintiff_lawyer,The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,driver_seat_occupied,yes,was driving a Tesla Model 3.,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
-SDI-00093,fatalities,1,following his death in a car crash in the US state of Illinois.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,civil_litigation,lawsuit_filed,has filed a lawsuit against Tesla over the fatal accident.,https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443
-SDI-00093,coverage_stage,legal_proceeding,A wrongful-death lawsuit in Illinois claims,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,driver_seat_occupied,yes,[name] was driving a Tesla Model 3.,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,fatalities,1,[name] died.,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,persons_harmed,subject_vehicle_driver,"[name] was driving a Tesla Model 3. The car went beneath a semi-trailer, and the top of the vehicle was sheared off. [name] died.",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,civil_litigation,lawsuit_filed,A wrongful-death lawsuit in Illinois claims,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
+SDI-00093,coverage_stage,legal_proceeding,The amended complaint adds Tesla as a defendant,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/
 SDI-00037,incident_date,2025-04-14,"Around 3 p.m. on Monday, April 14, 2025",https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,incident_type,collision,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/
 SDI-00037,collision_with,fixed_object,The car left the west side of the roadway and struck a guardrail,https://electrek.co/2026/09/10/tesla-driver-assist-i35-guardrail-pattonsburg/

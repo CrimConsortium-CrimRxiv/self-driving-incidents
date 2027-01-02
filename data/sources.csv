@@ -1,4 +1,5 @@
 case_id,publisher,title,url,published,read_by_coder
+SDI-00100,upday News,Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm,https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4,2027-01-02,full_text
 SDI-00099,Gadget Review,"Tesla Driver Appears Asleep on I-80, Raising Questions About FSD",https://www.gadgetreview.com/tesla-driver-appears-asleep-on-i-80-raising-questions-about-fsd,2026-12-30,full_text
 SDI-00099,Hoodline,Sacramento Tesla Driver Filmed Asleep on I-80 as Self-Driving Scrutiny Grows,https://hoodline.com/2026/12/sacramento-tesla-driver-filmed-asleep-on-i-80-as-self-driving-scrutiny-grows/,2026-12-30,full_text
 SDI-00099,Yahoo Autos,"Tesla Driver Appears to Fall Asleep on Sacramento Freeway, Sparking Debate Over Self-Driving Technology",https://autos.yahoo.com/ev-and-future-tech/articles/tesla-driver-appears-fall-asleep-120613279.html,2026-12-31,full_text
@@ -10,6 +11,8 @@ SDI-00098,Electric Vehicles,"Tesla Cybercab Made Unsafe Lane Change in Texas Cra
 SDI-00098,BASENOR,"Police Report Details December 15 Cybercab Crash in Round Rock, Texas",https://www.basenor.com/blogs/news/police-report-details-december-15-cybercab-crash-in-round-rock-texas,2026-12-29,not_read
 SDI-00098,shattered.io,"Tesla Cybercab Crash: Unsafe Lane Change, 0 Injuries",https://shattered.io/tesla-cybercab-unsafe-lane-change-round-rock-police-report-one-factor-zero-injuries-dec-29/,2026-12-29,not_read
 SDI-00098,shattered.io,"Cybercab Unsafe Lane Change: 1 Crash, 0 Injuries in Texas",https://shattered.io/tesla-cybercab-unsafe-lane-change-round-rock-texas-crash-police-report-dec-29/,2026-12-29,not_read
+SDI-00098,EVXL.co,"Cybercab Crash Report Cites Unsafe Lane Change, Tracker Says",https://evxl.co/2026/12/29/tesla-cybercab-round-rock-police-report-unsafe-lane-change/,2026-12-29,not_read
+SDI-00098,Not a Tesla App,Texas Cybercab Crash Report: Police Cite Unsafe Lane Change,https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change,2027-01-01,not_read
 SDI-00095,EVXL.co,CHP Officer Killed; DUI Suspect Claimed Tesla Was Self-Driving,https://evxl.co/2026/12/21/chp-officer-killed-tesla-model-3-dui-highway-4-self-driving-claim/,2026-12-21,not_read
 SDI-00095,ABC7 Bay Area,Karson Wheeler: CHP mourns officer killed in suspected Bay Area DUI crash as Tesla autopilot claim raises questions,https://abc7news.com/post/karson-wheeler-california-highway-patrol-holds-ceremony-honoring-officer-killed-contra-costa-county-suspected-dui-driver/20185414/,2026-12-22,full_text
 SDI-00095,iHeartRadio News on MSN,Driver claims Tesla was self-driving in fatal CHP crash,https://www.msn.com/en-us/news/other/driver-claims-tesla-was-self-driving-in-fatal-chp-crash/ar-AA2k7Lf8,2026-12-22,not_read
@@ -665,6 +668,7 @@ SDI-00093,WOWK-TV on MSN,Tesla faces lawsuit over fatal crash involving driver a
 SDI-00093,shattered.io,"Tesla Saw Semi 11.2 Seconds Before Fatal Crash, Suit Claims",https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/,2026-12-28,full_text
 SDI-00093,Maryland Daily Record,Tesla sued over fatal crash tied to driver-assistance technology,https://thedailyrecord.com/2026/12/28/tesla-sued-over-fatal-crash-tied-to-driver-assistance-technology/,2026-12-28,full_text
 SDI-00093,Moomoo,"Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",https://www.moomoo.com/community/feed/doctor-decapitated-after-tesla-autopilot-slammed-into-semi-after-tracking-117864212856838,2026-12-28,not_read
+SDI-00093,MyHighPlains.com,Tesla faces lawsuit over fatal crash involving driver assistance technology,https://www.myhighplains.com/news/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/,2026-12-28,not_read
 SDI-00093,shattered.io,Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out,https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/,2026-12-28,full_text
 SDI-00093,Sowetan,Tesla sued over fatal 2025 crash tied to driver-assistance tech,https://www.sowetan.co.za/motoring/2026-12-28-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/,2026-12-28,not_read
 SDI-00093,NewsBreak: Local News & Alerts,Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure,https://www.newsbreak.com/news/5095597670805-tesla-sued-over-fatal-illinois-crash-allegedly-tied-to-autopilot-detection-failure,2026-12-29,full_text

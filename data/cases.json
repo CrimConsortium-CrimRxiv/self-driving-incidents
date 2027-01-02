@@ -1,10 +1,136 @@
 {
  "dataset": "Self-Driving Incidents Explorer",
  "url": "https://selfdriving.crimconsortium.com/",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "codebook_version": "0.1",
  "license": "CC BY 4.0",
  "cases": [
+  {
+   "case_id": "SDI-00100",
+   "maker": "Tesla",
+   "url": "https://selfdriving.crimconsortium.com/cases/SDI-00100.html",
+   "first_reported": "2027-01-02",
+   "last_reported": "2027-01-02",
+   "sort_date": "2027-01-02",
+   "headline": "Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm",
+   "headline_publisher": "upday News",
+   "source_summary": "Nevada - Tesla's Cybercab has been involved in a serious crash: a test vehicle of the self-driving robotaxi was completely demolished during a snowstorm…",
+   "source_summary_publisher": "upday News",
+   "auto": {
+    "model": "Tesla Cybercab",
+    "location": "Nevada",
+    "tags": [
+     {
+      "key": "fsd",
+      "label": "Full Self-Driving mentioned in coverage"
+     },
+     {
+      "key": "robotaxi",
+      "label": "Robotaxi mentioned in coverage"
+     }
+    ]
+   },
+   "narrative": "The report says a blue Tesla Model Y crossed the median and hit a Cybercab head-on during a snowstorm in Nevada. The Cybercab's test driver suffered minor injuries, while the other car's driver was unhurt. The report says it is unclear whether the Cybercab was driving autonomously.",
+   "review_status": "machine-coded, not yet reviewed",
+   "coder": "OpenAI gpt-6-luna",
+   "coded_at": "2027-01-02T16:55:34Z",
+   "codebook_version": "0.1",
+   "text_basis": "full_text",
+   "unsupported_values_removed": 0,
+   "merged_ids": [],
+   "variables": {
+    "incident_date": null,
+    "incident_type": "collision",
+    "collision_with": [
+     "passenger_vehicle"
+    ],
+    "vehicle_make": "Tesla",
+    "vehicle_model": "Cybercab",
+    "vehicle_model_year": null,
+    "location_city": null,
+    "location_state_region": "Nevada",
+    "location_country": "United States",
+    "road_type": null,
+    "time_of_day": null,
+    "system_named": [
+     "robotaxi_or_driverless_service"
+    ],
+    "engagement_status": "under_investigation",
+    "engagement_claimed_by": null,
+    "driver_seat_occupied": null,
+    "driver_condition_mentioned": null,
+    "fatalities": null,
+    "injuries": 1,
+    "persons_harmed": null,
+    "police_action": null,
+    "criminal_charges": null,
+    "criminal_case_stage": null,
+    "civil_litigation": null,
+    "regulator_involved": null,
+    "responsibility_attributed_to": null,
+    "coverage_stage": "initial_report"
+   },
+   "evidence": {
+    "incident_type": {
+     "quote": "hit the gold-coloured Cybercab head-on",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "collision_with": {
+     "quote": "a blue Tesla Model Y crossed the median and hit the gold-coloured Cybercab head-on",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "vehicle_make": {
+     "quote": "Tesla's Cybercab has been involved in a serious crash",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "vehicle_model": {
+     "quote": "the gold-coloured Cybercab head-on",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "location_state_region": {
+     "quote": "during a snowstorm in the US state of Nevada",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "location_country": {
+     "quote": "in the US state of Nevada",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "system_named": {
+     "quote": "the self-driving robotaxi",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "engagement_status": {
+     "quote": "Whether the Cybercab was driving autonomously at the time is still unclear.",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "injuries": {
+     "quote": "The test driver suffered a broken nose and other minor injuries.",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    },
+    "coverage_stage": {
+     "quote": "According to initial findings, a blue Tesla Model Y crossed the median",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4"
+    }
+   },
+   "claims": [
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "Initial findings reported that a blue Tesla Model Y crossed the median and hit the Cybercab head-on.",
+     "quote": "According to initial findings, a blue Tesla Model Y crossed the median and hit the gold-coloured Cybercab head-on.",
+     "source_url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4",
+     "topic": "cause_or_responsibility"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "upday News",
+     "title": "Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm",
+     "url": "https://www.upday.com/uk/tesla-cybercab-wrecked-in-head-on-crash-during-nevada-snowstorm/j3gpbl4",
+     "published": "2027-01-02",
+     "read_by_coder": "full_text"
+    }
+   ]
+  },
   {
    "case_id": "SDI-00099",
    "maker": "Tesla",
@@ -184,7 +310,7 @@
    "maker": "Tesla",
    "url": "https://selfdriving.crimconsortium.com/cases/SDI-00098.html",
    "first_reported": "2026-12-28",
-   "last_reported": "2026-12-29",
+   "last_reported": "2027-01-01",
    "sort_date": "2026-12-28",
    "headline": "Tesla Cybercab Made Unsafe Lane Change in Texas Crash, Police Report Says",
    "headline_publisher": "Electric Vehicles",
@@ -303,6 +429,20 @@
      "title": "Cybercab Unsafe Lane Change: 1 Crash, 0 Injuries in Texas",
      "url": "https://shattered.io/tesla-cybercab-unsafe-lane-change-round-rock-texas-crash-police-report-dec-29/",
      "published": "2026-12-29",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "EVXL.co",
+     "title": "Cybercab Crash Report Cites Unsafe Lane Change, Tracker Says",
+     "url": "https://evxl.co/2026/12/29/tesla-cybercab-round-rock-police-report-unsafe-lane-change/",
+     "published": "2026-12-29",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "Not a Tesla App",
+     "title": "Texas Cybercab Crash Report: Police Cite Unsafe Lane Change",
+     "url": "https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change",
+     "published": "2027-01-01",
      "read_by_coder": "not_read"
     }
    ]
@@ -14343,10 +14483,10 @@
      }
     ]
    },
-   "narrative": "The reports describe a May 15, 2025 crash near Monmouth, Illinois, in which a Tesla Model 3 went beneath a semi-trailer and the driver died. The lawsuit alleges Autopilot was engaged and that the car detected the truck but did not warn or act to avoid the collision. The reports state that these details are allegations, not findings by a court.",
+   "narrative": "The reports describe a Tesla Model 3 going beneath a semi-trailer on U.S. 67 near Monmouth, Illinois, on May 15, 2025; the driver died. The lawsuit alleges Autopilot was engaged and that the system detected the truck but did not brake, steer away, or warn the driver. The reports say the allegations have not been established by a court.",
    "review_status": "machine-coded, not yet reviewed",
    "coder": "OpenAI gpt-6-luna",
-   "coded_at": "2026-12-31T17:56:17Z",
+   "coded_at": "2027-01-02T16:56:12Z",
    "codebook_version": "0.1",
    "text_basis": "full_text",
    "unsupported_values_removed": 0,
@@ -14363,7 +14503,7 @@
     "location_city": "Monmouth",
     "location_state_region": "Illinois",
     "location_country": "United States",
-    "road_type": null,
+    "road_type": "highway_or_freeway",
     "time_of_day": null,
     "system_named": [
      "autopilot"
@@ -14376,7 +14516,9 @@
     "driver_condition_mentioned": null,
     "fatalities": 1,
     "injuries": null,
-    "persons_harmed": null,
+    "persons_harmed": [
+     "subject_vehicle_driver"
+    ],
     "police_action": null,
     "criminal_charges": null,
     "criminal_case_stage": null,
@@ -14387,15 +14529,15 @@
    },
    "evidence": {
     "incident_date": {
-     "quote": "Reports place the crash on May 15, 2025",
-     "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
+     "quote": "On May 15, 2025",
+     "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
     },
     "incident_type": {
-     "quote": "the car struck the trailer at highway speed.",
+     "quote": "The car went beneath a semi-trailer",
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "collision_with": {
-     "quote": "a crossing semi-trailer 11.2 seconds before impact",
+     "quote": "The car went beneath a semi-trailer",
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "vehicle_make": {
@@ -14407,7 +14549,7 @@
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "location_city": {
-     "quote": "near Monmouth, Illinois.",
+     "quote": "on U.S. 67 near Monmouth, Illinois.",
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "location_state_region": {
@@ -14415,12 +14557,16 @@
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "location_country": {
-     "quote": "in the US state of Illinois",
+     "quote": "in the US state of Illinois.",
      "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
     },
+    "road_type": {
+     "quote": "May 2025 highway collision",
+     "source_url": "https://www.newsbreak.com/news/5095597670805-tesla-sued-over-fatal-illinois-crash-allegedly-tied-to-autopilot-detection-failure"
+    },
     "system_named": {
-     "quote": "with Tesla's Autopilot system activated.",
-     "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
+     "quote": "while Autopilot was engaged",
+     "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "engagement_status": {
      "quote": "The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged",
@@ -14431,36 +14577,47 @@
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "driver_seat_occupied": {
-     "quote": "was driving a Tesla Model 3.",
+     "quote": "[name] was driving a Tesla Model 3.",
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "fatalities": {
-     "quote": "following his death in a car crash in the US state of Illinois.",
-     "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
+     "quote": "[name] died.",
+     "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
+    },
+    "persons_harmed": {
+     "quote": "[name] was driving a Tesla Model 3. The car went beneath a semi-trailer, and the top of the vehicle was sheared off. [name] died.",
+     "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "civil_litigation": {
-     "quote": "has filed a lawsuit against Tesla over the fatal accident.",
-     "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443"
+     "quote": "A wrongful-death lawsuit in Illinois claims",
+     "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     },
     "coverage_stage": {
-     "quote": "A wrongful-death lawsuit in Illinois claims",
+     "quote": "The amended complaint adds Tesla as a defendant",
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/"
     }
    },
    "claims": [
     {
      "claimant": "plaintiff_or_plaintiff_lawyer",
-     "paraphrase": "The complaint alleges that Autopilot was engaged when the truck crossed the Tesla’s path.",
+     "paraphrase": "The complaint says Autopilot was engaged when the truck crossed into the Tesla’s path.",
      "quote": "The complaint says the truck crossed into the Tesla’s path while Autopilot was engaged",
      "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/",
      "topic": "automation_engaged"
     },
     {
      "claimant": "plaintiff_or_plaintiff_lawyer",
-     "paraphrase": "The lawsuit alleges that the car did not warn or brake, and did not steer to avoid the collision.",
-     "quote": "The lawsuit then alleges the car did not warn the driver, did not brake and did not steer to avoid the collision.",
-     "source_url": "https://shattered.io/tesla-autopilot-semi-11-2-seconds-syed-imam-lawsuit-dec-28/",
+     "paraphrase": "The family's lawyers allege the system detected the truck but did not brake, steer away, or warn the driver.",
+     "quote": "but failed to brake, steer away or warn the driver.",
+     "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443",
      "topic": "automation_performance"
+    },
+    {
+     "claimant": "news_outlet",
+     "paraphrase": "The report says the driver had his hands on the steering wheel before the truck came into the car's path.",
+     "quote": "His hands were also on the steering wheel when a large truck suddenly came into the car's path.",
+     "source_url": "https://pakistanmatters.pk/en/science/tesla-autopilot-detected-truck-11-seconds-before-crash-but-failed-to-react-27443",
+     "topic": "driver_behavior"
     }
    ],
    "sources": [
@@ -15553,6 +15710,13 @@
      "publisher": "Moomoo",
      "title": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
      "url": "https://www.moomoo.com/community/feed/doctor-decapitated-after-tesla-autopilot-slammed-into-semi-after-tracking-117864212856838",
+     "published": "2026-12-28",
+     "read_by_coder": "not_read"
+    },
+    {
+     "publisher": "MyHighPlains.com",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://www.myhighplains.com/news/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/",
      "published": "2026-12-28",
      "read_by_coder": "not_read"
     },
